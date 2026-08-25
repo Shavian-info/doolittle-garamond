@@ -1,0 +1,75 @@
+{
+glyphname = bulletoperator;
+layers = (
+{
+hints = (
+{
+horizontal = 1;
+place = "{150, 110}";
+type = Stem;
+},
+{
+place = "{45, 110}";
+type = Stem;
+}
+);
+layerId = "C031F9FA-A6EF-4931-8223-9B74B76ACA31";
+paths = (
+{
+closed = 1;
+nodes = (
+"70 260 OFFCURVE",
+"45 235 OFFCURVE",
+"45 205 CURVE SMOOTH",
+"45 175 OFFCURVE",
+"70 150 OFFCURVE",
+"100 150 CURVE SMOOTH",
+"130 150 OFFCURVE",
+"155 175 OFFCURVE",
+"155 205 CURVE SMOOTH",
+"155 235 OFFCURVE",
+"130 260 OFFCURVE",
+"100 260 CURVE SMOOTH"
+);
+}
+);
+width = 200;
+},
+{
+hints = (
+{
+horizontal = 1;
+place = "{150, 110}";
+type = Stem;
+},
+{
+place = "{104, 102}";
+type = Stem;
+}
+);
+layerId = m002;
+paths = (
+{
+closed = 1;
+nodes = (
+"144 260 OFFCURVE",
+"113 235 OFFCURVE",
+"104 205 CURVE SMOOTH",
+"95 175 OFFCURVE",
+"110 150 OFFCURVE",
+"138 150 CURVE SMOOTH",
+"166 150 OFFCURVE",
+"197 175 OFFCURVE",
+"206 205 CURVE SMOOTH",
+"215 235 OFFCURVE",
+"200 260 OFFCURVE",
+"172 260 CURVE SMOOTH"
+);
+}
+);
+width = 184;
+}
+);
+note = uni2219;
+unicode = 2219;
+}

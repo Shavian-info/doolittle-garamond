@@ -1,0 +1,140 @@
+{
+glyphname = semicolon.subs;
+layers = (
+{
+hints = (
+{
+horizontal = 1;
+place = "{-88, 22}";
+type = Stem;
+},
+{
+horizontal = 1;
+place = "{17, 53}";
+type = Stem;
+},
+{
+horizontal = 1;
+place = "{146, 78}";
+type = Stem;
+},
+{
+place = "{70, 47}";
+type = Stem;
+},
+{
+place = "{28, 78}";
+type = Stem;
+}
+);
+layerId = "C031F9FA-A6EF-4931-8223-9B74B76ACA31";
+paths = (
+{
+closed = 1;
+nodes = (
+"59 16 OFFCURVE",
+"70 5 OFFCURVE",
+"70 -9 CURVE SMOOTH",
+"70 -41 OFFCURVE",
+"55 -61 OFFCURVE",
+"27 -66 CURVE SMOOTH",
+"21 -67 OFFCURVE",
+"14 -70 OFFCURVE",
+"14 -77 CURVE SMOOTH",
+"14 -84 OFFCURVE",
+"22 -88 OFFCURVE",
+"29 -88 CURVE SMOOTH",
+"64 -88 OFFCURVE",
+"117 -49 OFFCURVE",
+"117 12 CURVE SMOOTH",
+"117 46 OFFCURVE",
+"101 70 OFFCURVE",
+"60 70 CURVE SMOOTH",
+"42 70 OFFCURVE",
+"24 61 OFFCURVE",
+"24 43 CURVE SMOOTH",
+"24 29 OFFCURVE",
+"26 19 OFFCURVE",
+"45 17 CURVE SMOOTH"
+);
+},
+{
+closed = 1;
+nodes = (
+"45 224 OFFCURVE",
+"28 207 OFFCURVE",
+"28 185 CURVE SMOOTH",
+"28 163 OFFCURVE",
+"45 146 OFFCURVE",
+"67 146 CURVE SMOOTH",
+"89 146 OFFCURVE",
+"106 163 OFFCURVE",
+"106 185 CURVE SMOOTH",
+"106 207 OFFCURVE",
+"89 224 OFFCURVE",
+"67 224 CURVE SMOOTH"
+);
+}
+);
+width = 148;
+},
+{
+hints = (
+{
+horizontal = 1;
+place = "{158, 66}";
+type = Stem;
+}
+);
+layerId = m002;
+paths = (
+{
+closed = 1;
+nodes = (
+"72 16 OFFCURVE",
+"77 1 OFFCURVE",
+"74 -9 CURVE SMOOTH",
+"61 -51 OFFCURVE",
+"25 -69 OFFCURVE",
+"-3 -74 CURVE SMOOTH",
+"-16 -76 OFFCURVE",
+"-18 -88 OFFCURVE",
+"-5 -88 CURVE SMOOTH",
+"-4 -88 LINE SMOOTH",
+"27 -87 OFFCURVE",
+"93 -49 OFFCURVE",
+"112 12 CURVE SMOOTH",
+"122 46 OFFCURVE",
+"109 70 OFFCURVE",
+"80 70 CURVE SMOOTH",
+"62 70 OFFCURVE",
+"43 59 OFFCURVE",
+"38 43 CURVE SMOOTH",
+"34 30 OFFCURVE",
+"42 19 OFFCURVE",
+"59 17 CURVE"
+);
+},
+{
+closed = 1;
+nodes = (
+"113 224 OFFCURVE",
+"95 209 OFFCURVE",
+"89 191 CURVE SMOOTH",
+"83 173 OFFCURVE",
+"93 158 OFFCURVE",
+"112 158 CURVE SMOOTH",
+"131 158 OFFCURVE",
+"150 173 OFFCURVE",
+"156 191 CURVE SMOOTH",
+"162 209 OFFCURVE",
+"151 224 OFFCURVE",
+"132 224 CURVE SMOOTH"
+);
+}
+);
+width = 136;
+}
+);
+note = semicolon.subs;
+}

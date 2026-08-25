@@ -1,0 +1,259 @@
+{
+glyphname = Omacronacute;
+layers = (
+{
+hints = (
+{
+horizontal = 1;
+place = "{803, 121}";
+type = Stem;
+},
+{
+place = "{290, 220}";
+type = Stem;
+},
+{
+horizontal = 1;
+place = "{723, 54}";
+type = Stem;
+},
+{
+place = "{233, 300}";
+type = Stem;
+},
+{
+horizontal = 1;
+place = "{-14, 39}";
+type = Stem;
+},
+{
+horizontal = 1;
+place = "{625, 39}";
+type = Stem;
+},
+{
+place = "{45, 97}";
+type = Stem;
+},
+{
+place = "{621, 97}";
+type = Stem;
+}
+);
+layerId = "C031F9FA-A6EF-4931-8223-9B74B76ACA31";
+paths = (
+{
+closed = 1;
+nodes = (
+"375 820 OFFCURVE",
+"484 853 OFFCURVE",
+"506 865 CURVE",
+"509 867 OFFCURVE",
+"510 871 OFFCURVE",
+"510 874 CURVE SMOOTH",
+"510 886 OFFCURVE",
+"494 924 OFFCURVE",
+"470 924 CURVE SMOOTH",
+"463 924 OFFCURVE",
+"456 921 OFFCURVE",
+"449 918 CURVE SMOOTH",
+"415 904 OFFCURVE",
+"312 840 OFFCURVE",
+"294 821 CURVE",
+"291 817 OFFCURVE",
+"290 814 OFFCURVE",
+"290 811 CURVE SMOOTH",
+"290 806 OFFCURVE",
+"297 803 OFFCURVE",
+"304 803 CURVE SMOOTH",
+"313 803 OFFCURVE",
+"323 806 OFFCURVE",
+"331 808 CURVE SMOOTH"
+);
+},
+{
+closed = 1;
+nodes = (
+"257 777 LINE SMOOTH",
+"238 777 OFFCURVE",
+"233 744 OFFCURVE",
+"233 735 CURVE SMOOTH",
+"233 729 OFFCURVE",
+"240 723 OFFCURVE",
+"247 723 CURVE SMOOTH",
+"502 723 LINE SMOOTH",
+"518 723 OFFCURVE",
+"533 745 OFFCURVE",
+"533 765 CURVE SMOOTH",
+"533 771 OFFCURVE",
+"526 777 OFFCURVE",
+"520 777 CURVE SMOOTH"
+);
+},
+{
+closed = 1;
+nodes = (
+"45 130 OFFCURVE",
+"205 -14 OFFCURVE",
+"382 -14 CURVE SMOOTH",
+"601 -14 OFFCURVE",
+"718 155 OFFCURVE",
+"718 335 CURVE SMOOTH",
+"718 532 OFFCURVE",
+"564 664 OFFCURVE",
+"390 664 CURVE SMOOTH",
+"166 664 OFFCURVE",
+"45 501 OFFCURVE",
+"45 320 CURVE SMOOTH"
+);
+},
+{
+closed = 1;
+nodes = (
+"535 625 OFFCURVE",
+"621 495 OFFCURVE",
+"621 305 CURVE SMOOTH",
+"621 134 OFFCURVE",
+"545 25 OFFCURVE",
+"395 25 CURVE SMOOTH",
+"247 25 OFFCURVE",
+"142 179 OFFCURVE",
+"142 350 CURVE SMOOTH",
+"142 490 OFFCURVE",
+"227 625 OFFCURVE",
+"375 625 CURVE SMOOTH"
+);
+}
+);
+width = 763;
+},
+{
+hints = (
+{
+horizontal = 1;
+place = "{803, 121}";
+type = Stem;
+},
+{
+place = "{430, 220}";
+type = Stem;
+},
+{
+horizontal = 1;
+place = "{723, 49}";
+type = Stem;
+},
+{
+place = "{373, 285}";
+type = Stem;
+},
+{
+horizontal = 1;
+place = "{-14, 35}";
+type = Stem;
+},
+{
+horizontal = 1;
+place = "{628, 36}";
+type = Stem;
+},
+{
+place = "{89, 82}";
+type = Stem;
+},
+{
+place = "{642, 82}";
+type = Stem;
+}
+);
+layerId = m002;
+paths = (
+{
+closed = 1;
+nodes = (
+"515 820 OFFCURVE",
+"624 853 OFFCURVE",
+"646 865 CURVE",
+"649 867 OFFCURVE",
+"650 871 OFFCURVE",
+"650 874 CURVE SMOOTH",
+"650 886 OFFCURVE",
+"634 924 OFFCURVE",
+"610 924 CURVE SMOOTH",
+"603 924 OFFCURVE",
+"596 921 OFFCURVE",
+"589 918 CURVE SMOOTH",
+"555 904 OFFCURVE",
+"452 840 OFFCURVE",
+"434 821 CURVE",
+"431 817 OFFCURVE",
+"430 814 OFFCURVE",
+"430 811 CURVE SMOOTH",
+"430 806 OFFCURVE",
+"437 803 OFFCURVE",
+"444 803 CURVE SMOOTH",
+"453 803 OFFCURVE",
+"463 806 OFFCURVE",
+"471 808 CURVE SMOOTH"
+);
+},
+{
+closed = 1;
+nodes = (
+"397 772 LINE SMOOTH",
+"378 772 OFFCURVE",
+"373 744 OFFCURVE",
+"373 735 CURVE SMOOTH",
+"373 729 OFFCURVE",
+"380 723 OFFCURVE",
+"387 723 CURVE SMOOTH",
+"627 723 LINE SMOOTH",
+"643 723 OFFCURVE",
+"658 740 OFFCURVE",
+"658 760 CURVE SMOOTH",
+"658 766 OFFCURVE",
+"651 772 OFFCURVE",
+"645 772 CURVE SMOOTH"
+);
+},
+{
+closed = 1;
+nodes = (
+"254 664 OFFCURVE",
+"89 456 OFFCURVE",
+"89 226 CURVE SMOOTH",
+"89 94 OFFCURVE",
+"197 -14 OFFCURVE",
+"329 -14 CURVE SMOOTH",
+"565 -14 OFFCURVE",
+"724 208 OFFCURVE",
+"724 444 CURVE SMOOTH",
+"724 571 OFFCURVE",
+"611 664 OFFCURVE",
+"484 664 CURVE SMOOTH"
+);
+},
+{
+closed = 1;
+nodes = (
+"564 628 OFFCURVE",
+"642 569 OFFCURVE",
+"642 484 CURVE SMOOTH",
+"642 284 OFFCURVE",
+"536 21 OFFCURVE",
+"336 21 CURVE SMOOTH",
+"245 21 OFFCURVE",
+"171 95 OFFCURVE",
+"171 186 CURVE SMOOTH",
+"171 386 OFFCURVE",
+"279 628 OFFCURVE",
+"479 628 CURVE SMOOTH"
+);
+}
+);
+width = 712;
+}
+);
+note = uni1E52;
+unicode = 1E52;
+}

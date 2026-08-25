@@ -1,0 +1,125 @@
+{
+glyphname = "de-cy.SRB";
+layers = (
+{
+layerId = "C031F9FA-A6EF-4931-8223-9B74B76ACA31";
+width = 600;
+},
+{
+hints = (
+{
+horizontal = 1;
+place = "{-287, 47}";
+type = Stem;
+},
+{
+horizontal = 1;
+place = "{-172, -20}";
+target = down;
+type = TopGhost;
+},
+{
+horizontal = 1;
+place = "{-14, 36}";
+type = Stem;
+},
+{
+horizontal = 1;
+place = "{383, 37}";
+type = Stem;
+},
+{
+place = "{24, 70}";
+type = Stem;
+},
+{
+place = "{375, 107}";
+type = Stem;
+},
+{
+horizontal = 1;
+place = "{428, -20}";
+target = down;
+type = TopGhost;
+}
+);
+layerId = m002;
+paths = (
+{
+closed = 1;
+nodes = (
+"93 176 OFFCURVE",
+"276 383 OFFCURVE",
+"338 383 CURVE SMOOTH",
+"364 383 OFFCURVE",
+"375 363 OFFCURVE",
+"375 337 CURVE SMOOTH",
+"375 281 OFFCURVE",
+"354 222 OFFCURVE",
+"318 175 CURVE SMOOTH",
+"266 107 OFFCURVE",
+"172 22 OFFCURVE",
+"119 22 CURVE SMOOTH",
+"100 22 OFFCURVE",
+"94 34 OFFCURVE",
+"94 61 CURVE"
+);
+},
+{
+closed = 1;
+nodes = (
+"266 -54 LINE SMOOTH",
+"228 -157 OFFCURVE",
+"187 -240 OFFCURVE",
+"75 -240 CURVE SMOOTH",
+"-5 -240 OFFCURVE",
+"-44 -172 OFFCURVE",
+"-59 -172 CURVE SMOOTH",
+"-70 -172 OFFCURVE",
+"-74 -189 OFFCURVE",
+"-74 -200 CURVE SMOOTH",
+"-74 -246 OFFCURVE",
+"-29 -287 OFFCURVE",
+"26 -287 CURVE SMOOTH",
+"158 -287 OFFCURVE",
+"271 -211 OFFCURVE",
+"316 -79 CURVE SMOOTH",
+"477 390 LINE SMOOTH",
+"482 404 OFFCURVE",
+"482 408 OFFCURVE",
+"482 414 CURVE SMOOTH",
+"482 419 OFFCURVE",
+"479 428 OFFCURVE",
+"474 428 CURVE SMOOTH",
+"464 428 OFFCURVE",
+"456 422 OFFCURVE",
+"447 407 CURVE SMOOTH",
+"434 385 LINE",
+"429 375 OFFCURVE",
+"427 372 OFFCURVE",
+"419 372 CURVE SMOOTH",
+"405 372 OFFCURVE",
+"399 420 OFFCURVE",
+"341 420 CURVE SMOOTH",
+"292 420 OFFCURVE",
+"223 386 OFFCURVE",
+"171 331 CURVE SMOOTH",
+"91 246 OFFCURVE",
+"24 131 OFFCURVE",
+"24 47 CURVE SMOOTH",
+"24 12 OFFCURVE",
+"53 -14 OFFCURVE",
+"84 -14 CURVE SMOOTH",
+"173 -14 OFFCURVE",
+"249 48 OFFCURVE",
+"317 136 CURVE",
+"321 140 OFFCURVE",
+"347 164 OFFCURVE",
+"333 126 CURVE SMOOTH"
+);
+}
+);
+width = 465;
+}
+);
+}

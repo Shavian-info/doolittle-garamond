@@ -1,0 +1,118 @@
+{
+glyphname = cedillacomb.cap;
+layers = (
+{
+hints = (
+{
+horizontal = 1;
+place = "{-275, 53}";
+type = Stem;
+},
+{
+place = "{126, 53}";
+type = Stem;
+}
+);
+layerId = "C031F9FA-A6EF-4931-8223-9B74B76ACA31";
+paths = (
+{
+closed = 1;
+nodes = (
+"27 -121 OFFCURVE",
+"36 -132 OFFCURVE",
+"53 -132 CURVE SMOOTH",
+"62 -132 OFFCURVE",
+"67 -129 OFFCURVE",
+"79 -129 CURVE SMOOTH",
+"114 -129 OFFCURVE",
+"126 -159 OFFCURVE",
+"126 -183 CURVE SMOOTH",
+"126 -212 OFFCURVE",
+"101 -222 OFFCURVE",
+"84 -222 CURVE SMOOTH",
+"35 -222 OFFCURVE",
+"29 -209 OFFCURVE",
+"21 -209 CURVE SMOOTH",
+"13 -209 OFFCURVE",
+"5 -220 OFFCURVE",
+"5 -243 CURVE SMOOTH",
+"5 -258 OFFCURVE",
+"15 -275 OFFCURVE",
+"50 -275 CURVE SMOOTH",
+"95 -275 OFFCURVE",
+"179 -227 OFFCURVE",
+"179 -159 CURVE SMOOTH",
+"179 -112 OFFCURVE",
+"141 -82 OFFCURVE",
+"113 -70 CURVE SMOOTH",
+"108 -68 OFFCURVE",
+"98 -61 OFFCURVE",
+"103 -54 CURVE",
+"144 8 LINE",
+"113 8 LINE",
+"33 -100 LINE SMOOTH",
+"30 -104 OFFCURVE",
+"27 -108 OFFCURVE",
+"27 -115 CURVE SMOOTH"
+);
+}
+);
+width = 0;
+},
+{
+hints = (
+{
+horizontal = 1;
+place = "{-273, 38}";
+type = Stem;
+},
+{
+place = "{64, 66}";
+type = Stem;
+},
+{
+place = "{123, 66}";
+type = Stem;
+}
+);
+layerId = m002;
+paths = (
+{
+closed = 1;
+nodes = (
+"64 -150 OFFCURVE",
+"123 -165 OFFCURVE",
+"123 -207 CURVE SMOOTH",
+"123 -217 OFFCURVE",
+"110 -235 OFFCURVE",
+"95 -235 CURVE SMOOTH",
+"33 -235 OFFCURVE",
+"30 -190 OFFCURVE",
+"18 -190 CURVE SMOOTH",
+"7 -190 OFFCURVE",
+"1 -202 OFFCURVE",
+"1 -210 CURVE SMOOTH",
+"1 -219 OFFCURVE",
+"21 -273 OFFCURVE",
+"70 -273 CURVE SMOOTH",
+"109 -273 OFFCURVE",
+"189 -226 OFFCURVE",
+"189 -179 CURVE SMOOTH",
+"189 -146 OFFCURVE",
+"130 -101 OFFCURVE",
+"130 -80 CURVE SMOOTH",
+"130 -62 OFFCURVE",
+"153 -24 OFFCURVE",
+"215 25 CURVE",
+"185 25 LINE",
+"127 -5 OFFCURVE",
+"64 -67 OFFCURVE",
+"64 -100 CURVE SMOOTH"
+);
+}
+);
+width = 0;
+}
+);
+note = uni0327.cap;
+}

@@ -1,0 +1,170 @@
+{
+glyphname = omacron.sc;
+layers = (
+{
+hints = (
+{
+horizontal = 1;
+place = "{-14, 36}";
+type = Stem;
+},
+{
+horizontal = 1;
+place = "{426, 32}";
+type = Stem;
+},
+{
+horizontal = 1;
+place = "{565, 55}";
+type = Stem;
+}
+);
+layerId = "C031F9FA-A6EF-4931-8223-9B74B76ACA31";
+paths = (
+{
+closed = 1;
+nodes = (
+"212 620 LINE SMOOTH",
+"193 620 OFFCURVE",
+"188 586 OFFCURVE",
+"188 577 CURVE SMOOTH",
+"188 571 OFFCURVE",
+"195 565 OFFCURVE",
+"202 565 CURVE SMOOTH",
+"397 565 LINE SMOOTH",
+"418 565 OFFCURVE",
+"428 586 OFFCURVE",
+"428 608 CURVE SMOOTH",
+"428 614 OFFCURVE",
+"421 620 OFFCURVE",
+"415 620 CURVE SMOOTH"
+);
+},
+{
+closed = 1;
+nodes = (
+"60 93 OFFCURVE",
+"169 -14 OFFCURVE",
+"302 -14 CURVE SMOOTH",
+"466 -14 OFFCURVE",
+"556 103 OFFCURVE",
+"556 226 CURVE SMOOTH",
+"556 360 OFFCURVE",
+"433 458 OFFCURVE",
+"302 458 CURVE SMOOTH",
+"175 458 OFFCURVE",
+"60 342 OFFCURVE",
+"60 222 CURVE SMOOTH"
+);
+},
+{
+closed = 1;
+nodes = (
+"400 426 OFFCURVE",
+"466 318 OFFCURVE",
+"466 217 CURVE SMOOTH",
+"466 138 OFFCURVE",
+"433 22 OFFCURVE",
+"318 22 CURVE SMOOTH",
+"206 22 OFFCURVE",
+"150 120 OFFCURVE",
+"150 237 CURVE SMOOTH",
+"150 332 OFFCURVE",
+"202 426 OFFCURVE",
+"296 426 CURVE SMOOTH"
+);
+}
+);
+width = 616;
+},
+{
+hints = (
+{
+horizontal = 1;
+place = "{564, 44}";
+type = Stem;
+},
+{
+place = "{261, 245}";
+type = Stem;
+},
+{
+horizontal = 1;
+place = "{-14, 35}";
+type = Stem;
+},
+{
+horizontal = 1;
+place = "{424, 36}";
+type = Stem;
+},
+{
+place = "{56, 82}";
+type = Stem;
+},
+{
+place = "{456, 82}";
+type = Stem;
+}
+);
+layerId = m002;
+paths = (
+{
+closed = 1;
+nodes = (
+"290 608 LINE SMOOTH",
+"274 608 OFFCURVE",
+"261 584 OFFCURVE",
+"261 573 CURVE SMOOTH",
+"261 568 OFFCURVE",
+"265 564 OFFCURVE",
+"270 564 CURVE SMOOTH",
+"470 564 LINE SMOOTH",
+"483 564 OFFCURVE",
+"506 581 OFFCURVE",
+"506 598 CURVE SMOOTH",
+"506 603 OFFCURVE",
+"502 608 OFFCURVE",
+"497 608 CURVE SMOOTH"
+);
+},
+{
+closed = 1;
+nodes = (
+"189 460 OFFCURVE",
+"56 315 OFFCURVE",
+"56 156 CURVE SMOOTH",
+"56 59 OFFCURVE",
+"141 -14 OFFCURVE",
+"238 -14 CURVE SMOOTH",
+"417 -14 OFFCURVE",
+"538 136 OFFCURVE",
+"538 307 CURVE SMOOTH",
+"538 395 OFFCURVE",
+"451 460 OFFCURVE",
+"355 460 CURVE SMOOTH"
+);
+},
+{
+closed = 1;
+nodes = (
+"406 424 OFFCURVE",
+"456 385 OFFCURVE",
+"456 329 CURVE SMOOTH",
+"456 198 OFFCURVE",
+"386 21 OFFCURVE",
+"248 21 CURVE SMOOTH",
+"187 21 OFFCURVE",
+"138 72 OFFCURVE",
+"138 133 CURVE SMOOTH",
+"138 264 OFFCURVE",
+"209 424 OFFCURVE",
+"347 424 CURVE SMOOTH"
+);
+}
+);
+width = 524;
+}
+);
+note = omacron.sc;
+}

@@ -1,0 +1,116 @@
+{
+glyphname = dieresisbelowcomb.cap;
+layers = (
+{
+hints = (
+{
+horizontal = 1;
+place = "{-205, 100}";
+type = Stem;
+},
+{
+place = "{5, 100}";
+type = Stem;
+},
+{
+place = "{200, 100}";
+type = Stem;
+}
+);
+layerId = "C031F9FA-A6EF-4931-8223-9B74B76ACA31";
+paths = (
+{
+closed = 1;
+nodes = (
+"27 -105 OFFCURVE",
+"5 -127 OFFCURVE",
+"5 -155 CURVE SMOOTH",
+"5 -183 OFFCURVE",
+"27 -205 OFFCURVE",
+"55 -205 CURVE SMOOTH",
+"83 -205 OFFCURVE",
+"105 -183 OFFCURVE",
+"105 -155 CURVE SMOOTH",
+"105 -127 OFFCURVE",
+"83 -105 OFFCURVE",
+"55 -105 CURVE SMOOTH"
+);
+},
+{
+closed = 1;
+nodes = (
+"222 -105 OFFCURVE",
+"200 -127 OFFCURVE",
+"200 -155 CURVE SMOOTH",
+"200 -183 OFFCURVE",
+"222 -205 OFFCURVE",
+"250 -205 CURVE SMOOTH",
+"278 -205 OFFCURVE",
+"300 -183 OFFCURVE",
+"300 -155 CURVE SMOOTH",
+"300 -127 OFFCURVE",
+"278 -105 OFFCURVE",
+"250 -105 CURVE SMOOTH"
+);
+}
+);
+width = 0;
+},
+{
+hints = (
+{
+horizontal = 1;
+place = "{-190, 100}";
+type = Stem;
+},
+{
+place = "{5, 94}";
+type = Stem;
+},
+{
+place = "{206, 94}";
+type = Stem;
+}
+);
+layerId = m002;
+paths = (
+{
+closed = 1;
+nodes = (
+"30 -90 OFFCURVE",
+"5 -118 OFFCURVE",
+"5 -151 CURVE SMOOTH",
+"5 -171 OFFCURVE",
+"21 -190 OFFCURVE",
+"42 -190 CURVE SMOOTH",
+"72 -190 OFFCURVE",
+"99 -163 OFFCURVE",
+"99 -133 CURVE SMOOTH",
+"99 -111 OFFCURVE",
+"84 -90 OFFCURVE",
+"63 -90 CURVE SMOOTH"
+);
+},
+{
+closed = 1;
+nodes = (
+"231 -90 OFFCURVE",
+"206 -118 OFFCURVE",
+"206 -151 CURVE SMOOTH",
+"206 -171 OFFCURVE",
+"222 -190 OFFCURVE",
+"243 -190 CURVE SMOOTH",
+"273 -190 OFFCURVE",
+"300 -163 OFFCURVE",
+"300 -133 CURVE SMOOTH",
+"300 -111 OFFCURVE",
+"285 -90 OFFCURVE",
+"264 -90 CURVE SMOOTH"
+);
+}
+);
+width = 0;
+}
+);
+note = uni0324.cap;
+}

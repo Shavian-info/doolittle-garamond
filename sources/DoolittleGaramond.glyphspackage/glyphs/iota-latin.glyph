@@ -1,0 +1,132 @@
+{
+glyphname = "iota-latin";
+layers = (
+{
+hints = (
+{
+horizontal = 1;
+place = "{-14, 46}";
+type = Stem;
+},
+{
+horizontal = 1;
+place = "{352, 25}";
+type = Stem;
+},
+{
+place = "{75, 70}";
+type = Stem;
+}
+);
+layerId = "C031F9FA-A6EF-4931-8223-9B74B76ACA31";
+paths = (
+{
+closed = 1;
+nodes = (
+"145 294 LINE SMOOTH",
+"145 339 OFFCURVE",
+"150 388 OFFCURVE",
+"154 429 CURVE",
+"154 432 OFFCURVE",
+"151 434 OFFCURVE",
+"147 434 CURVE SMOOTH",
+"139 434 OFFCURVE",
+"94 393 OFFCURVE",
+"27 377 CURVE SMOOTH",
+"23 376 OFFCURVE",
+"20 370 OFFCURVE",
+"20 365 CURVE SMOOTH",
+"20 359 OFFCURVE",
+"23 353 OFFCURVE",
+"28 352 CURVE SMOOTH",
+"62 345 OFFCURVE",
+"75 315 OFFCURVE",
+"75 279 CURVE SMOOTH",
+"75 70 LINE SMOOTH",
+"75 24 OFFCURVE",
+"111 -14 OFFCURVE",
+"157 -14 CURVE SMOOTH",
+"218 -14 OFFCURVE",
+"247 37 OFFCURVE",
+"247 45 CURVE SMOOTH",
+"247 53 OFFCURVE",
+"236 60 OFFCURVE",
+"231 54 CURVE SMOOTH",
+"223 44 OFFCURVE",
+"212 32 OFFCURVE",
+"182 32 CURVE SMOOTH",
+"165 32 OFFCURVE",
+"145 54 OFFCURVE",
+"145 76 CURVE SMOOTH"
+);
+}
+);
+width = 232;
+},
+{
+hints = (
+{
+horizontal = 1;
+place = "{-14, 46}";
+type = Stem;
+},
+{
+horizontal = 1;
+place = "{352, 25}";
+type = Stem;
+},
+{
+place = "{75, 70}";
+type = Stem;
+}
+);
+layerId = m002;
+paths = (
+{
+closed = 1;
+nodes = (
+"145 294 LINE SMOOTH",
+"145 339 OFFCURVE",
+"150 388 OFFCURVE",
+"154 429 CURVE",
+"154 432 OFFCURVE",
+"151 434 OFFCURVE",
+"147 434 CURVE SMOOTH",
+"139 434 OFFCURVE",
+"94 393 OFFCURVE",
+"27 377 CURVE SMOOTH",
+"23 376 OFFCURVE",
+"20 370 OFFCURVE",
+"20 365 CURVE SMOOTH",
+"20 359 OFFCURVE",
+"23 353 OFFCURVE",
+"28 352 CURVE SMOOTH",
+"62 345 OFFCURVE",
+"75 315 OFFCURVE",
+"75 279 CURVE SMOOTH",
+"75 70 LINE SMOOTH",
+"75 24 OFFCURVE",
+"111 -14 OFFCURVE",
+"157 -14 CURVE SMOOTH",
+"218 -14 OFFCURVE",
+"247 37 OFFCURVE",
+"247 45 CURVE SMOOTH",
+"247 53 OFFCURVE",
+"236 60 OFFCURVE",
+"231 54 CURVE SMOOTH",
+"223 44 OFFCURVE",
+"212 32 OFFCURVE",
+"182 32 CURVE SMOOTH",
+"165 32 OFFCURVE",
+"145 54 OFFCURVE",
+"145 76 CURVE SMOOTH"
+);
+}
+);
+width = 232;
+}
+);
+leftKerningGroup = m;
+note = uni0269;
+unicode = 0269;
+}

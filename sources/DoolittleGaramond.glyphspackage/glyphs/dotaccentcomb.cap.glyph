@@ -1,0 +1,74 @@
+{
+glyphname = dotaccentcomb.cap;
+layers = (
+{
+hints = (
+{
+horizontal = 1;
+place = "{695, 110}";
+type = Stem;
+},
+{
+place = "{5, 110}";
+type = Stem;
+}
+);
+layerId = "C031F9FA-A6EF-4931-8223-9B74B76ACA31";
+paths = (
+{
+closed = 1;
+nodes = (
+"30 805 OFFCURVE",
+"5 780 OFFCURVE",
+"5 750 CURVE SMOOTH",
+"5 720 OFFCURVE",
+"30 695 OFFCURVE",
+"60 695 CURVE SMOOTH",
+"90 695 OFFCURVE",
+"115 720 OFFCURVE",
+"115 750 CURVE SMOOTH",
+"115 780 OFFCURVE",
+"90 805 OFFCURVE",
+"60 805 CURVE SMOOTH"
+);
+}
+);
+width = 0;
+},
+{
+hints = (
+{
+horizontal = 1;
+place = "{700, 107}";
+type = Stem;
+},
+{
+place = "{5, 100}";
+type = Stem;
+}
+);
+layerId = m002;
+paths = (
+{
+closed = 1;
+nodes = (
+"32 807 OFFCURVE",
+"5 777 OFFCURVE",
+"5 742 CURVE SMOOTH",
+"5 721 OFFCURVE",
+"22 700 OFFCURVE",
+"44 700 CURVE SMOOTH",
+"76 700 OFFCURVE",
+"105 729 OFFCURVE",
+"105 761 CURVE SMOOTH",
+"105 785 OFFCURVE",
+"89 807 OFFCURVE",
+"67 807 CURVE SMOOTH"
+);
+}
+);
+width = 0;
+}
+);
+note = uni0307.cap;
+}

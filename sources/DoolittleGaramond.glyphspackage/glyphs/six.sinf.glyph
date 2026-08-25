@@ -1,0 +1,157 @@
+{
+glyphname = six.sinf;
+layers = (
+{
+hints = (
+{
+horizontal = 1;
+place = "{-152, 28}";
+type = Stem;
+},
+{
+horizontal = 1;
+place = "{36, 31}";
+type = Stem;
+},
+{
+horizontal = 1;
+place = "{170, 26}";
+type = Stem;
+},
+{
+place = "{26, 60}";
+type = Stem;
+},
+{
+place = "{215, 57}";
+type = Stem;
+}
+);
+layerId = "C031F9FA-A6EF-4931-8223-9B74B76ACA31";
+paths = (
+{
+closed = 1;
+nodes = (
+"118 108 OFFCURVE",
+"194 154 OFFCURVE",
+"236 170 CURVE",
+"240 172 OFFCURVE",
+"255 178 OFFCURVE",
+"255 186 CURVE SMOOTH",
+"255 191 OFFCURVE",
+"251 196 OFFCURVE",
+"247 196 CURVE",
+"174 178 OFFCURVE",
+"124 146 OFFCURVE",
+"94 118 CURVE SMOOTH",
+"72 97 OFFCURVE",
+"26 45 OFFCURVE",
+"26 -37 CURVE SMOOTH",
+"26 -104 OFFCURVE",
+"63 -152 OFFCURVE",
+"144 -152 CURVE SMOOTH",
+"228 -152 OFFCURVE",
+"272 -95 OFFCURVE",
+"272 -26 CURVE SMOOTH",
+"272 23 OFFCURVE",
+"236 67 OFFCURVE",
+"182 67 CURVE SMOOTH",
+"149 67 OFFCURVE",
+"119 55 OFFCURVE",
+"99 38 CURVE"
+);
+},
+{
+closed = 1;
+nodes = (
+"215 -87 OFFCURVE",
+"192 -124 OFFCURVE",
+"155 -124 CURVE SMOOTH",
+"116 -124 OFFCURVE",
+"86 -94 OFFCURVE",
+"86 -40 CURVE SMOOTH",
+"86 -1 OFFCURVE",
+"118 36 OFFCURVE",
+"155 36 CURVE SMOOTH",
+"198 36 OFFCURVE",
+"215 -12 OFFCURVE",
+"215 -48 CURVE SMOOTH"
+);
+}
+);
+width = 300;
+},
+{
+hints = (
+{
+horizontal = 1;
+place = "{-152, 20}";
+type = Stem;
+},
+{
+horizontal = 1;
+place = "{20, 42}";
+type = Stem;
+}
+);
+layerId = m002;
+paths = (
+{
+closed = 1;
+nodes = (
+"172 -104 OFFCURVE",
+"144 -132 OFFCURVE",
+"110 -132 CURVE SMOOTH",
+"74 -132 OFFCURVE",
+"51 -100 OFFCURVE",
+"69 -40 CURVE SMOOTH",
+"109 92 OFFCURVE",
+"214 149 OFFCURVE",
+"271 170 CURVE",
+"275 172 OFFCURVE",
+"288 177 OFFCURVE",
+"294 186 CURVE",
+"297 191 OFFCURVE",
+"293 196 OFFCURVE",
+"289 196 CURVE",
+"216 178 OFFCURVE",
+"159 146 OFFCURVE",
+"123 118 CURVE SMOOTH",
+"96 97 OFFCURVE",
+"35 43 OFFCURVE",
+"11 -40 CURVE SMOOTH",
+"-9 -105 OFFCURVE",
+"14 -152 OFFCURVE",
+"87 -152 CURVE SMOOTH",
+"165 -152 OFFCURVE",
+"230 -74 OFFCURVE",
+"248 -16 CURVE SMOOTH",
+"260 24 OFFCURVE",
+"257 62 OFFCURVE",
+"197 62 CURVE SMOOTH",
+"177 62 OFFCURVE",
+"137 39 OFFCURVE",
+"122 28 CURVE SMOOTH",
+"115 23 OFFCURVE",
+"110 18 OFFCURVE",
+"108 10 CURVE",
+"106 5 OFFCURVE",
+"107 0 OFFCURVE",
+"112 0 CURVE SMOOTH",
+"117 0 OFFCURVE",
+"122 4 OFFCURVE",
+"128 8 CURVE",
+"141 16 OFFCURVE",
+"154 20 OFFCURVE",
+"168 20 CURVE SMOOTH",
+"199 20 OFFCURVE",
+"199 -15 OFFCURVE",
+"189 -48 CURVE SMOOTH"
+);
+}
+);
+width = 300;
+}
+);
+note = six.sinf;
+}

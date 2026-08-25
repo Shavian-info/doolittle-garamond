@@ -1,0 +1,57 @@
+{
+glyphname = colontriangularhalfmod;
+layers = (
+{
+hints = (
+{
+horizontal = 1;
+place = "{250, 120}";
+type = Stem;
+},
+{
+place = "{35, 150}";
+type = Stem;
+}
+);
+layerId = "C031F9FA-A6EF-4931-8223-9B74B76ACA31";
+paths = (
+{
+closed = 1;
+nodes = (
+"110 250 LINE",
+"185 370 LINE",
+"35 370 LINE"
+);
+}
+);
+width = 220;
+},
+{
+hints = (
+{
+horizontal = 1;
+place = "{250, 120}";
+type = Stem;
+},
+{
+place = "{35, 150}";
+type = Stem;
+}
+);
+layerId = m002;
+paths = (
+{
+closed = 1;
+nodes = (
+"110 250 LINE",
+"185 370 LINE",
+"35 370 LINE"
+);
+}
+);
+width = 220;
+}
+);
+note = uni02D1;
+unicode = 02D1;
+}

@@ -1,0 +1,113 @@
+{
+glyphname = retroflexhookcomb;
+layers = (
+{
+hints = (
+{
+horizontal = 1;
+place = "{-288, 28}";
+type = Stem;
+},
+{
+horizontal = 1;
+place = "{-169, -20}";
+target = down;
+type = TopGhost;
+},
+{
+place = "{30, 65}";
+type = Stem;
+},
+{
+place = "{182, 72}";
+type = Stem;
+}
+);
+layerId = "C031F9FA-A6EF-4931-8223-9B74B76ACA31";
+paths = (
+{
+closed = 1;
+nodes = (
+"95 54 LINE",
+"30 54 LINE",
+"30 -104 LINE SMOOTH",
+"31 -211 OFFCURVE",
+"50 -288 OFFCURVE",
+"116 -288 CURVE SMOOTH",
+"188 -288 OFFCURVE",
+"254 -258 OFFCURVE",
+"254 -195 CURVE SMOOTH",
+"254 -182 OFFCURVE",
+"253 -169 OFFCURVE",
+"245 -169 CURVE SMOOTH",
+"224 -169 OFFCURVE",
+"182 -201 OFFCURVE",
+"182 -219 CURVE SMOOTH",
+"182 -238 OFFCURVE",
+"166 -260 OFFCURVE",
+"140 -260 CURVE SMOOTH",
+"102 -260 OFFCURVE",
+"95 -202 OFFCURVE",
+"95 -36 CURVE SMOOTH"
+);
+}
+);
+width = 0;
+},
+{
+hints = (
+{
+horizontal = 1;
+place = "{-288, 28}";
+type = Stem;
+},
+{
+horizontal = 1;
+place = "{-169, -20}";
+target = down;
+type = TopGhost;
+},
+{
+place = "{30, 65}";
+type = Stem;
+},
+{
+place = "{182, 72}";
+type = Stem;
+}
+);
+layerId = m002;
+paths = (
+{
+closed = 1;
+nodes = (
+"95 54 LINE",
+"30 54 LINE",
+"30 -104 LINE SMOOTH",
+"31 -211 OFFCURVE",
+"50 -288 OFFCURVE",
+"116 -288 CURVE SMOOTH",
+"188 -288 OFFCURVE",
+"254 -258 OFFCURVE",
+"254 -195 CURVE SMOOTH",
+"254 -182 OFFCURVE",
+"253 -169 OFFCURVE",
+"245 -169 CURVE SMOOTH",
+"224 -169 OFFCURVE",
+"182 -201 OFFCURVE",
+"182 -219 CURVE SMOOTH",
+"182 -238 OFFCURVE",
+"166 -260 OFFCURVE",
+"140 -260 CURVE SMOOTH",
+"102 -260 OFFCURVE",
+"95 -202 OFFCURVE",
+"95 -36 CURVE SMOOTH"
+);
+}
+);
+width = 0;
+}
+);
+note = uni0322;
+unicode = 0322;
+}

@@ -1,0 +1,74 @@
+{
+glyphname = periodcentered.CATuc;
+layers = (
+{
+hints = (
+{
+horizontal = 1;
+place = "{314, 100}";
+type = Stem;
+},
+{
+place = "{-131, 100}";
+type = Stem;
+}
+);
+layerId = "C031F9FA-A6EF-4931-8223-9B74B76ACA31";
+paths = (
+{
+closed = 1;
+nodes = (
+"-109 414 OFFCURVE",
+"-131 392 OFFCURVE",
+"-131 364 CURVE SMOOTH",
+"-131 336 OFFCURVE",
+"-109 314 OFFCURVE",
+"-81 314 CURVE SMOOTH",
+"-53 314 OFFCURVE",
+"-31 336 OFFCURVE",
+"-31 364 CURVE SMOOTH",
+"-31 392 OFFCURVE",
+"-53 414 OFFCURVE",
+"-81 414 CURVE SMOOTH"
+);
+}
+);
+width = 0;
+},
+{
+hints = (
+{
+horizontal = 1;
+place = "{274, 110}";
+type = Stem;
+},
+{
+place = "{-67, 102}";
+type = Stem;
+}
+);
+layerId = m002;
+paths = (
+{
+closed = 1;
+nodes = (
+"-27 384 OFFCURVE",
+"-58 359 OFFCURVE",
+"-67 329 CURVE SMOOTH",
+"-76 299 OFFCURVE",
+"-61 274 OFFCURVE",
+"-33 274 CURVE SMOOTH",
+"-5 274 OFFCURVE",
+"26 299 OFFCURVE",
+"35 329 CURVE SMOOTH",
+"44 359 OFFCURVE",
+"29 384 OFFCURVE",
+"1 384 CURVE SMOOTH"
+);
+}
+);
+width = 0;
+}
+);
+note = periodcentered.CATuc;
+}

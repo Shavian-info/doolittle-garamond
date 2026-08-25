@@ -1,0 +1,15 @@
+{
+glyphname = zerowidthnonjoiner;
+layers = (
+{
+layerId = "C031F9FA-A6EF-4931-8223-9B74B76ACA31";
+width = 0;
+},
+{
+layerId = m002;
+width = 0;
+}
+);
+note = uni200C;
+unicode = 200C;
+}

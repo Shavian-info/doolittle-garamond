@@ -1,0 +1,66 @@
+{
+glyphname = cedilla.sc;
+layers = (
+{
+layerId = "C031F9FA-A6EF-4931-8223-9B74B76ACA31";
+width = 600;
+},
+{
+hints = (
+{
+horizontal = 1;
+place = "{-288, 38}";
+type = Stem;
+},
+{
+place = "{-5, 59}";
+type = Stem;
+},
+{
+place = "{47, 59}";
+type = Stem;
+}
+);
+layerId = m002;
+paths = (
+{
+closed = 1;
+nodes = (
+"-5 -165 OFFCURVE",
+"47 -190 OFFCURVE",
+"47 -222 CURVE SMOOTH",
+"47 -237 OFFCURVE",
+"38 -250 OFFCURVE",
+"23 -250 CURVE SMOOTH",
+"6 -250 OFFCURVE",
+"-17 -234 OFFCURVE",
+"-34 -214 CURVE SMOOTH",
+"-38 -209 OFFCURVE",
+"-43 -205 OFFCURVE",
+"-50 -205 CURVE SMOOTH",
+"-61 -205 OFFCURVE",
+"-62 -217 OFFCURVE",
+"-62 -225 CURVE SMOOTH",
+"-62 -234 OFFCURVE",
+"-47 -288 OFFCURVE",
+"2 -288 CURVE SMOOTH",
+"41 -288 OFFCURVE",
+"106 -241 OFFCURVE",
+"106 -194 CURVE SMOOTH",
+"106 -161 OFFCURVE",
+"54 -116 OFFCURVE",
+"54 -95 CURVE SMOOTH",
+"54 -77 OFFCURVE",
+"77 -39 OFFCURVE",
+"139 10 CURVE",
+"109 10 LINE",
+"51 -20 OFFCURVE",
+"-5 -82 OFFCURVE",
+"-5 -115 CURVE SMOOTH"
+);
+}
+);
+width = 252;
+}
+);
+}

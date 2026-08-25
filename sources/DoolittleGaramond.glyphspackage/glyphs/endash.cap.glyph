@@ -1,0 +1,70 @@
+{
+glyphname = endash.cap;
+layers = (
+{
+hints = (
+{
+horizontal = 1;
+place = "{295, 54}";
+type = Stem;
+}
+);
+layerId = "C031F9FA-A6EF-4931-8223-9B74B76ACA31";
+paths = (
+{
+closed = 1;
+nodes = (
+"74 349 LINE SMOOTH",
+"55 349 OFFCURVE",
+"50 316 OFFCURVE",
+"50 307 CURVE SMOOTH",
+"50 301 OFFCURVE",
+"57 295 OFFCURVE",
+"64 295 CURVE SMOOTH",
+"469 295 LINE SMOOTH",
+"485 295 OFFCURVE",
+"500 317 OFFCURVE",
+"500 337 CURVE SMOOTH",
+"500 343 OFFCURVE",
+"493 349 OFFCURVE",
+"487 349 CURVE SMOOTH"
+);
+}
+);
+width = 550;
+},
+{
+hints = (
+{
+horizontal = 1;
+place = "{325, 54}";
+type = Stem;
+}
+);
+layerId = m002;
+paths = (
+{
+closed = 1;
+nodes = (
+"141 379 LINE SMOOTH",
+"123 379 OFFCURVE",
+"109 346 OFFCURVE",
+"106 337 CURVE SMOOTH",
+"104 331 OFFCURVE",
+"108 325 OFFCURVE",
+"115 325 CURVE SMOOTH",
+"492 325 LINE SMOOTH",
+"511 325 OFFCURVE",
+"522 346 OFFCURVE",
+"533 365 CURVE SMOOTH",
+"537 372 OFFCURVE",
+"532 379 OFFCURVE",
+"525 379 CURVE SMOOTH"
+);
+}
+);
+width = 509;
+}
+);
+note = endash.cap;
+}

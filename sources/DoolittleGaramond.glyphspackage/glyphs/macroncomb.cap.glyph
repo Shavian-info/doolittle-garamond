@@ -1,0 +1,78 @@
+{
+glyphname = macroncomb.cap;
+layers = (
+{
+hints = (
+{
+horizontal = 1;
+place = "{723, 54}";
+type = Stem;
+},
+{
+place = "{5, 300}";
+type = Stem;
+}
+);
+layerId = "C031F9FA-A6EF-4931-8223-9B74B76ACA31";
+paths = (
+{
+closed = 1;
+nodes = (
+"29 777 LINE SMOOTH",
+"10 777 OFFCURVE",
+"5 744 OFFCURVE",
+"5 735 CURVE SMOOTH",
+"5 729 OFFCURVE",
+"12 723 OFFCURVE",
+"19 723 CURVE SMOOTH",
+"274 723 LINE SMOOTH",
+"290 723 OFFCURVE",
+"305 745 OFFCURVE",
+"305 765 CURVE SMOOTH",
+"305 771 OFFCURVE",
+"298 777 OFFCURVE",
+"292 777 CURVE SMOOTH"
+);
+}
+);
+width = 0;
+},
+{
+hints = (
+{
+horizontal = 1;
+place = "{723, 49}";
+type = Stem;
+},
+{
+place = "{5, 285}";
+type = Stem;
+}
+);
+layerId = m002;
+paths = (
+{
+closed = 1;
+nodes = (
+"29 772 LINE SMOOTH",
+"10 772 OFFCURVE",
+"5 744 OFFCURVE",
+"5 735 CURVE SMOOTH",
+"5 729 OFFCURVE",
+"12 723 OFFCURVE",
+"19 723 CURVE SMOOTH",
+"259 723 LINE SMOOTH",
+"275 723 OFFCURVE",
+"290 740 OFFCURVE",
+"290 760 CURVE SMOOTH",
+"290 766 OFFCURVE",
+"283 772 OFFCURVE",
+"277 772 CURVE SMOOTH"
+);
+}
+);
+width = 0;
+}
+);
+note = uni0304.cap;
+}

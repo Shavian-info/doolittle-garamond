@@ -1,0 +1,150 @@
+{
+glyphname = theta.ipa;
+layers = (
+{
+hints = (
+{
+horizontal = 1;
+place = "{-14, 26}";
+type = Stem;
+},
+{
+horizontal = 1;
+place = "{331, 36}";
+type = Stem;
+},
+{
+horizontal = 1;
+place = "{674, 28}";
+type = Stem;
+},
+{
+place = "{39, 82}";
+type = Stem;
+},
+{
+place = "{389, 82}";
+type = Stem;
+}
+);
+layerId = "C031F9FA-A6EF-4931-8223-9B74B76ACA31";
+paths = (
+{
+closed = 1;
+nodes = (
+"112 702 OFFCURVE",
+"39 504 OFFCURVE",
+"39 338 CURVE SMOOTH",
+"39 190 OFFCURVE",
+"114 -14 OFFCURVE",
+"250 -14 CURVE SMOOTH",
+"398 -14 OFFCURVE",
+"471 202 OFFCURVE",
+"471 352 CURVE SMOOTH",
+"471 511 OFFCURVE",
+"396 702 OFFCURVE",
+"260 702 CURVE SMOOTH"
+);
+},
+{
+closed = 1;
+nodes = (
+"389 331 LINE",
+"388 182 OFFCURVE",
+"346 12 OFFCURVE",
+"267 12 CURVE SMOOTH",
+"182 12 OFFCURVE",
+"127 185 OFFCURVE",
+"121 331 CURVE"
+);
+},
+{
+closed = 1;
+nodes = (
+"121 367 LINE",
+"123 514 OFFCURVE",
+"163 674 OFFCURVE",
+"241 674 CURVE SMOOTH",
+"325 674 OFFCURVE",
+"380 510 OFFCURVE",
+"388 367 CURVE"
+);
+}
+);
+width = 510;
+},
+{
+hints = (
+{
+horizontal = 1;
+place = "{-14, 26}";
+type = Stem;
+},
+{
+horizontal = 1;
+place = "{331, 36}";
+type = Stem;
+},
+{
+horizontal = 1;
+place = "{674, 28}";
+type = Stem;
+},
+{
+place = "{39, 82}";
+type = Stem;
+},
+{
+place = "{389, 82}";
+type = Stem;
+}
+);
+layerId = m002;
+paths = (
+{
+closed = 1;
+nodes = (
+"112 702 OFFCURVE",
+"39 504 OFFCURVE",
+"39 338 CURVE SMOOTH",
+"39 190 OFFCURVE",
+"114 -14 OFFCURVE",
+"250 -14 CURVE SMOOTH",
+"398 -14 OFFCURVE",
+"471 202 OFFCURVE",
+"471 352 CURVE SMOOTH",
+"471 511 OFFCURVE",
+"396 702 OFFCURVE",
+"260 702 CURVE SMOOTH"
+);
+},
+{
+closed = 1;
+nodes = (
+"389 331 LINE",
+"388 182 OFFCURVE",
+"346 12 OFFCURVE",
+"267 12 CURVE SMOOTH",
+"182 12 OFFCURVE",
+"127 185 OFFCURVE",
+"121 331 CURVE"
+);
+},
+{
+closed = 1;
+nodes = (
+"121 367 LINE",
+"123 514 OFFCURVE",
+"163 674 OFFCURVE",
+"241 674 CURVE SMOOTH",
+"325 674 OFFCURVE",
+"380 510 OFFCURVE",
+"388 367 CURVE"
+);
+}
+);
+width = 510;
+}
+);
+note = theta.ipa;
+}

@@ -1,0 +1,126 @@
+{
+glyphname = ringcomb.stack;
+layers = (
+{
+hints = (
+{
+horizontal = 1;
+place = "{464, 28}";
+type = Stem;
+},
+{
+horizontal = 1;
+place = "{587, 28}";
+type = Stem;
+},
+{
+place = "{28, 41}";
+type = Stem;
+},
+{
+place = "{155, 41}";
+type = Stem;
+}
+);
+layerId = "C031F9FA-A6EF-4931-8223-9B74B76ACA31";
+paths = (
+{
+closed = 1;
+nodes = (
+"69 563 OFFCURVE",
+"81 587 OFFCURVE",
+"109 587 CURVE SMOOTH",
+"134 587 OFFCURVE",
+"155 567 OFFCURVE",
+"155 538 CURVE SMOOTH",
+"155 518 OFFCURVE",
+"144 492 OFFCURVE",
+"116 492 CURVE SMOOTH",
+"88 492 OFFCURVE",
+"69 519 OFFCURVE",
+"69 544 CURVE SMOOTH"
+);
+},
+{
+closed = 1;
+nodes = (
+"75 615 OFFCURVE",
+"28 579 OFFCURVE",
+"28 539 CURVE SMOOTH",
+"28 499 OFFCURVE",
+"69 464 OFFCURVE",
+"109 464 CURVE SMOOTH",
+"149 464 OFFCURVE",
+"196 502 OFFCURVE",
+"196 545 CURVE SMOOTH",
+"196 585 OFFCURVE",
+"155 615 OFFCURVE",
+"115 615 CURVE SMOOTH"
+);
+}
+);
+width = 0;
+},
+{
+hints = (
+{
+horizontal = 1;
+place = "{469, 28}";
+type = Stem;
+},
+{
+horizontal = 1;
+place = "{586, 28}";
+type = Stem;
+},
+{
+place = "{13, 37}";
+type = Stem;
+},
+{
+place = "{138, 37}";
+type = Stem;
+}
+);
+layerId = m002;
+paths = (
+{
+closed = 1;
+nodes = (
+"50 562 OFFCURVE",
+"76 586 OFFCURVE",
+"106 586 CURVE SMOOTH",
+"124 586 OFFCURVE",
+"138 569 OFFCURVE",
+"138 551 CURVE SMOOTH",
+"138 521 OFFCURVE",
+"112 497 OFFCURVE",
+"82 497 CURVE SMOOTH",
+"64 497 OFFCURVE",
+"50 514 OFFCURVE",
+"50 532 CURVE SMOOTH"
+);
+},
+{
+closed = 1;
+nodes = (
+"67 614 OFFCURVE",
+"13 579 OFFCURVE",
+"13 523 CURVE SMOOTH",
+"13 493 OFFCURVE",
+"37 469 OFFCURVE",
+"67 469 CURVE SMOOTH",
+"123 469 OFFCURVE",
+"175 508 OFFCURVE",
+"175 564 CURVE SMOOTH",
+"175 592 OFFCURVE",
+"151 614 OFFCURVE",
+"123 614 CURVE SMOOTH"
+);
+}
+);
+width = 0;
+}
+);
+note = uni030A.stack;
+}

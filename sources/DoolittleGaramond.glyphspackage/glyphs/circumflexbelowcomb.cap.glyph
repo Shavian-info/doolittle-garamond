@@ -1,0 +1,108 @@
+{
+glyphname = circumflexbelowcomb.cap;
+layers = (
+{
+hints = (
+{
+horizontal = 1;
+place = "{-219, 127}";
+type = Stem;
+},
+{
+place = "{5, 291}";
+type = Stem;
+}
+);
+layerId = "C031F9FA-A6EF-4931-8223-9B74B76ACA31";
+paths = (
+{
+closed = 1;
+nodes = (
+"33 -219 OFFCURVE",
+"115 -179 OFFCURVE",
+"141 -164 CURVE SMOOTH",
+"150 -159 OFFCURVE",
+"152 -159 OFFCURVE",
+"161 -164 CURVE SMOOTH",
+"187 -179 OFFCURVE",
+"269 -220 OFFCURVE",
+"282 -220 CURVE SMOOTH",
+"291 -220 OFFCURVE",
+"296 -215 OFFCURVE",
+"296 -209 CURVE SMOOTH",
+"296 -205 OFFCURVE",
+"295 -201 OFFCURVE",
+"290 -197 CURVE SMOOTH",
+"192 -114 LINE SMOOTH",
+"173 -97 OFFCURVE",
+"166 -92 OFFCURVE",
+"151 -92 CURVE SMOOTH",
+"136 -92 OFFCURVE",
+"129 -97 OFFCURVE",
+"110 -114 CURVE SMOOTH",
+"12 -197 LINE SMOOTH",
+"7 -201 OFFCURVE",
+"5 -205 OFFCURVE",
+"5 -209 CURVE SMOOTH",
+"5 -215 OFFCURVE",
+"11 -219 OFFCURVE",
+"20 -219 CURVE SMOOTH"
+);
+}
+);
+width = 0;
+},
+{
+hints = (
+{
+horizontal = 1;
+place = "{-208, 126}";
+type = Stem;
+},
+{
+place = "{5, 291}";
+type = Stem;
+}
+);
+layerId = m002;
+paths = (
+{
+closed = 1;
+nodes = (
+"33 -208 OFFCURVE",
+"136 -164 OFFCURVE",
+"163 -153 CURVE SMOOTH",
+"173 -149 OFFCURVE",
+"183 -146 OFFCURVE",
+"191 -153 CURVE SMOOTH",
+"213 -171 OFFCURVE",
+"269 -209 OFFCURVE",
+"282 -209 CURVE SMOOTH",
+"291 -209 OFFCURVE",
+"296 -204 OFFCURVE",
+"296 -198 CURVE SMOOTH",
+"296 -194 OFFCURVE",
+"294 -191 OFFCURVE",
+"290 -186 CURVE",
+"218 -104 LINE SMOOTH",
+"208 -93 OFFCURVE",
+"191 -82 OFFCURVE",
+"181 -82 CURVE SMOOTH",
+"171 -82 OFFCURVE",
+"161 -88 OFFCURVE",
+"136 -104 CURVE SMOOTH",
+"12 -186 LINE",
+"7 -190 OFFCURVE",
+"5 -194 OFFCURVE",
+"5 -198 CURVE SMOOTH",
+"5 -204 OFFCURVE",
+"11 -208 OFFCURVE",
+"20 -208 CURVE SMOOTH"
+);
+}
+);
+width = 0;
+}
+);
+note = uni032D.cap;
+}

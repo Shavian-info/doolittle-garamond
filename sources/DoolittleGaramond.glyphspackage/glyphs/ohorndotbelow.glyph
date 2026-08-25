@@ -1,0 +1,255 @@
+{
+glyphname = ohorndotbelow;
+layers = (
+{
+hints = (
+{
+horizontal = 1;
+place = "{-192, 101}";
+type = Stem;
+},
+{
+place = "{196, 101}";
+type = Stem;
+},
+{
+horizontal = 1;
+place = "{-14, 30}";
+type = Stem;
+},
+{
+horizontal = 1;
+place = "{337, 37}";
+type = Stem;
+},
+{
+horizontal = 1;
+place = "{383, 31}";
+type = Stem;
+},
+{
+place = "{35, 82}";
+type = Stem;
+},
+{
+place = "{378, 82}";
+type = Stem;
+},
+{
+place = "{446, 60}";
+type = Stem;
+}
+);
+layerId = "C031F9FA-A6EF-4931-8223-9B74B76ACA31";
+paths = (
+{
+closed = 1;
+nodes = (
+"196 -170 OFFCURVE",
+"218 -192 OFFCURVE",
+"246 -192 CURVE SMOOTH",
+"275 -192 OFFCURVE",
+"297 -170 OFFCURVE",
+"297 -142 CURVE SMOOTH",
+"297 -113 OFFCURVE",
+"275 -91 OFFCURVE",
+"246 -91 CURVE SMOOTH",
+"218 -91 OFFCURVE",
+"196 -113 OFFCURVE",
+"196 -142 CURVE SMOOTH"
+);
+},
+{
+closed = 1;
+nodes = (
+"460 248 OFFCURVE",
+"450 289 OFFCURVE",
+"424 323 CURVE SMOOTH",
+"421 327 OFFCURVE",
+"417 337 OFFCURVE",
+"422 337 CURVE SMOOTH",
+"462 337 OFFCURVE",
+"506 390 OFFCURVE",
+"506 432 CURVE SMOOTH",
+"506 466 OFFCURVE",
+"485 497 OFFCURVE",
+"465 497 CURVE SMOOTH",
+"435 497 OFFCURVE",
+"408 472 OFFCURVE",
+"408 454 CURVE SMOOTH",
+"408 447 OFFCURVE",
+"412 441 OFFCURVE",
+"417 439 CURVE SMOOTH",
+"428 435 OFFCURVE",
+"446 421 OFFCURVE",
+"446 405 CURVE SMOOTH",
+"446 391 OFFCURVE",
+"438 374 OFFCURVE",
+"420 374 CURVE SMOOTH",
+"405 374 OFFCURVE",
+"358 390 OFFCURVE",
+"327 401 CURVE",
+"308 407 OFFCURVE",
+"280 414 OFFCURVE",
+"254 414 CURVE SMOOTH",
+"131 414 OFFCURVE",
+"35 298 OFFCURVE",
+"35 187 CURVE SMOOTH",
+"35 70 OFFCURVE",
+"122 -14 OFFCURVE",
+"234 -14 CURVE SMOOTH",
+"384 -14 OFFCURVE",
+"460 96 OFFCURVE",
+"460 213 CURVE SMOOTH"
+);
+},
+{
+closed = 1;
+nodes = (
+"322 383 OFFCURVE",
+"378 284 OFFCURVE",
+"378 189 CURVE SMOOTH",
+"378 150 OFFCURVE",
+"374 102 OFFCURVE",
+"358 71 CURVE SMOOTH",
+"338 32 OFFCURVE",
+"300 16 OFFCURVE",
+"255 16 CURVE SMOOTH",
+"175 16 OFFCURVE",
+"117 111 OFFCURVE",
+"117 210 CURVE SMOOTH",
+"117 258 OFFCURVE",
+"122 309 OFFCURVE",
+"149 343 CURVE SMOOTH",
+"173 374 OFFCURVE",
+"201 383 OFFCURVE",
+"237 383 CURVE SMOOTH"
+);
+}
+);
+width = 506;
+},
+{
+hints = (
+{
+horizontal = 1;
+place = "{-192, 101}";
+type = Stem;
+},
+{
+place = "{76, 100}";
+type = Stem;
+},
+{
+horizontal = 1;
+place = "{-14, 30}";
+type = Stem;
+},
+{
+horizontal = 1;
+place = "{343, 40}";
+type = Stem;
+},
+{
+horizontal = 1;
+place = "{384, 30}";
+type = Stem;
+},
+{
+place = "{45, 64}";
+type = Stem;
+},
+{
+place = "{326, 64}";
+type = Stem;
+},
+{
+place = "{450, 55}";
+type = Stem;
+}
+);
+layerId = m002;
+paths = (
+{
+closed = 1;
+nodes = (
+"76 -178 OFFCURVE",
+"89 -192 OFFCURVE",
+"110 -192 CURVE SMOOTH",
+"140 -192 OFFCURVE",
+"176 -163 OFFCURVE",
+"176 -125 CURVE SMOOTH",
+"176 -105 OFFCURVE",
+"162 -91 OFFCURVE",
+"141 -91 CURVE SMOOTH",
+"112 -91 OFFCURVE",
+"76 -120 OFFCURVE",
+"76 -158 CURVE SMOOTH"
+);
+},
+{
+closed = 1;
+nodes = (
+"383 339 OFFCURVE",
+"391 343 OFFCURVE",
+"397 343 CURVE SMOOTH",
+"450 343 OFFCURVE",
+"505 391 OFFCURVE",
+"505 451 CURVE SMOOTH",
+"505 473 OFFCURVE",
+"501 501 OFFCURVE",
+"480 501 CURVE SMOOTH",
+"454 501 OFFCURVE",
+"413 486 OFFCURVE",
+"413 460 CURVE SMOOTH",
+"413 437 OFFCURVE",
+"450 433 OFFCURVE",
+"450 412 CURVE SMOOTH",
+"450 394 OFFCURVE",
+"438 383 OFFCURVE",
+"411 383 CURVE SMOOTH",
+"371 383 OFFCURVE",
+"351 392 OFFCURVE",
+"340 399 CURVE SMOOTH",
+"326 408 OFFCURVE",
+"308 414 OFFCURVE",
+"295 414 CURVE SMOOTH",
+"145 414 OFFCURVE",
+"45 224 OFFCURVE",
+"45 104 CURVE SMOOTH",
+"45 28 OFFCURVE",
+"100 -14 OFFCURVE",
+"140 -14 CURVE SMOOTH",
+"290 -14 OFFCURVE",
+"390 176 OFFCURVE",
+"390 296 CURVE SMOOTH",
+"390 309 OFFCURVE",
+"388 322 OFFCURVE",
+"385 333 CURVE"
+);
+},
+{
+closed = 1;
+nodes = (
+"326 211 OFFCURVE",
+"232 16 OFFCURVE",
+"152 16 CURVE SMOOTH",
+"118 16 OFFCURVE",
+"109 46 OFFCURVE",
+"109 96 CURVE SMOOTH",
+"109 189 OFFCURVE",
+"203 384 OFFCURVE",
+"283 384 CURVE SMOOTH",
+"317 384 OFFCURVE",
+"326 354 OFFCURVE",
+"326 304 CURVE SMOOTH"
+);
+}
+);
+width = 400;
+}
+);
+leftKerningGroup = o;
+note = uni1EE3;
+unicode = 1EE3;
+}

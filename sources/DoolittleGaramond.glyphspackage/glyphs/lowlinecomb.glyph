@@ -1,0 +1,71 @@
+{
+glyphname = lowlinecomb;
+layers = (
+{
+hints = (
+{
+horizontal = 1;
+place = "{-141, 50}";
+type = Stem;
+}
+);
+layerId = "C031F9FA-A6EF-4931-8223-9B74B76ACA31";
+paths = (
+{
+closed = 1;
+nodes = (
+"369 -141 LINE SMOOTH",
+"387 -141 OFFCURVE",
+"400 -111 OFFCURVE",
+"400 -102 CURVE SMOOTH",
+"400 -96 OFFCURVE",
+"393 -91 OFFCURVE",
+"387 -91 CURVE SMOOTH",
+"24 -91 LINE SMOOTH",
+"6 -91 OFFCURVE",
+"0 -120 OFFCURVE",
+"0 -129 CURVE SMOOTH",
+"0 -135 OFFCURVE",
+"7 -141 OFFCURVE",
+"14 -141 CURVE SMOOTH"
+);
+}
+);
+width = 0;
+},
+{
+hints = (
+{
+horizontal = 1;
+place = "{-141, 50}";
+type = Stem;
+}
+);
+layerId = m002;
+paths = (
+{
+closed = 1;
+nodes = (
+"369 -141 LINE SMOOTH",
+"387 -141 OFFCURVE",
+"400 -111 OFFCURVE",
+"400 -102 CURVE SMOOTH",
+"400 -96 OFFCURVE",
+"393 -91 OFFCURVE",
+"387 -91 CURVE SMOOTH",
+"24 -91 LINE SMOOTH",
+"6 -91 OFFCURVE",
+"0 -120 OFFCURVE",
+"0 -129 CURVE SMOOTH",
+"0 -135 OFFCURVE",
+"7 -141 OFFCURVE",
+"14 -141 CURVE SMOOTH"
+);
+}
+);
+width = 0;
+}
+);
+note = uni0332;
+unicode = 0332;
+}

@@ -1,0 +1,125 @@
+{
+glyphname = cedillacomb;
+layers = (
+{
+hints = (
+{
+horizontal = 1;
+place = "{-274, 49}";
+type = Stem;
+},
+{
+place = "{110, 50}";
+type = Stem;
+}
+);
+layerId = "C031F9FA-A6EF-4931-8223-9B74B76ACA31";
+paths = (
+{
+closed = 1;
+nodes = (
+"32 -129 OFFCURVE",
+"38 -123 OFFCURVE",
+"51 -123 CURVE SMOOTH",
+"86 -123 OFFCURVE",
+"110 -144 OFFCURVE",
+"110 -180 CURVE SMOOTH",
+"110 -206 OFFCURVE",
+"97 -225 OFFCURVE",
+"71 -225 CURVE SMOOTH",
+"38 -225 OFFCURVE",
+"25 -214 OFFCURVE",
+"18 -214 CURVE SMOOTH",
+"14 -214 OFFCURVE",
+"5 -219 OFFCURVE",
+"5 -233 CURVE SMOOTH",
+"5 -252 OFFCURVE",
+"8 -274 OFFCURVE",
+"35 -274 CURVE SMOOTH",
+"71 -274 OFFCURVE",
+"160 -219 OFFCURVE",
+"160 -139 CURVE SMOOTH",
+"160 -106 OFFCURVE",
+"131 -77 OFFCURVE",
+"99 -63 CURVE",
+"95 -62 OFFCURVE",
+"88 -57 OFFCURVE",
+"88 -51 CURVE SMOOTH",
+"88 -49 OFFCURVE",
+"90 -45 OFFCURVE",
+"92 -43 CURVE",
+"131 8 LINE",
+"100 8 LINE",
+"12 -104 LINE SMOOTH",
+"9 -108 OFFCURVE",
+"7 -111 OFFCURVE",
+"7 -114 CURVE SMOOTH",
+"7 -123 OFFCURVE",
+"18 -129 OFFCURVE",
+"25 -129 CURVE SMOOTH"
+);
+}
+);
+width = 0;
+},
+{
+hints = (
+{
+horizontal = 1;
+place = "{-273, 38}";
+type = Stem;
+},
+{
+place = "{71, 59}";
+type = Stem;
+},
+{
+place = "{123, 59}";
+type = Stem;
+}
+);
+layerId = m002;
+paths = (
+{
+closed = 1;
+nodes = (
+"71 -150 OFFCURVE",
+"123 -175 OFFCURVE",
+"123 -207 CURVE SMOOTH",
+"123 -222 OFFCURVE",
+"114 -235 OFFCURVE",
+"99 -235 CURVE SMOOTH",
+"82 -235 OFFCURVE",
+"59 -219 OFFCURVE",
+"42 -199 CURVE SMOOTH",
+"38 -194 OFFCURVE",
+"33 -190 OFFCURVE",
+"26 -190 CURVE SMOOTH",
+"15 -190 OFFCURVE",
+"14 -202 OFFCURVE",
+"14 -210 CURVE SMOOTH",
+"14 -219 OFFCURVE",
+"29 -273 OFFCURVE",
+"78 -273 CURVE SMOOTH",
+"117 -273 OFFCURVE",
+"182 -226 OFFCURVE",
+"182 -179 CURVE SMOOTH",
+"182 -146 OFFCURVE",
+"130 -101 OFFCURVE",
+"130 -80 CURVE SMOOTH",
+"130 -62 OFFCURVE",
+"153 -24 OFFCURVE",
+"215 25 CURVE",
+"185 25 LINE",
+"127 -5 OFFCURVE",
+"71 -67 OFFCURVE",
+"71 -100 CURVE SMOOTH"
+);
+}
+);
+width = 0;
+}
+);
+note = uni0327;
+unicode = 0327;
+}

@@ -1,0 +1,133 @@
+{
+glyphname = seagullbelowcomb;
+layers = (
+{
+hints = (
+{
+horizontal = 1;
+place = "{-250, 56}";
+type = Stem;
+},
+{
+horizontal = 1;
+place = "{-175, 50}";
+type = Stem;
+},
+{
+place = "{130, 30}";
+type = Stem;
+}
+);
+layerId = "C031F9FA-A6EF-4931-8223-9B74B76ACA31";
+paths = (
+{
+closed = 1;
+nodes = (
+"116 -175 OFFCURVE",
+"130 -234 OFFCURVE",
+"130 -239 CURVE SMOOTH",
+"130 -242 OFFCURVE",
+"136 -250 OFFCURVE",
+"139 -250 CURVE SMOOTH",
+"144 -250 OFFCURVE",
+"160 -245 OFFCURVE",
+"160 -238 CURVE SMOOTH",
+"160 -233 OFFCURVE",
+"172 -175 OFFCURVE",
+"218 -175 CURVE SMOOTH",
+"254 -175 OFFCURVE",
+"266 -215 OFFCURVE",
+"272 -215 CURVE SMOOTH",
+"280 -215 OFFCURVE",
+"285 -207 OFFCURVE",
+"285 -196 CURVE SMOOTH",
+"285 -192 OFFCURVE",
+"271 -125 OFFCURVE",
+"218 -125 CURVE SMOOTH",
+"172 -125 OFFCURVE",
+"145 -194 OFFCURVE",
+"145 -194 CURVE SMOOTH",
+"145 -194 OFFCURVE",
+"129 -125 OFFCURVE",
+"83 -125 CURVE SMOOTH",
+"30 -125 OFFCURVE",
+"5 -192 OFFCURVE",
+"5 -196 CURVE SMOOTH",
+"5 -207 OFFCURVE",
+"10 -215 OFFCURVE",
+"18 -215 CURVE SMOOTH",
+"24 -215 OFFCURVE",
+"32 -175 OFFCURVE",
+"70 -175 CURVE SMOOTH"
+);
+}
+);
+width = 0;
+},
+{
+hints = (
+{
+horizontal = 1;
+place = "{-250, 56}";
+type = Stem;
+},
+{
+horizontal = 1;
+place = "{-175, 50}";
+type = Stem;
+},
+{
+place = "{130, 30}";
+type = Stem;
+}
+);
+layerId = m002;
+paths = (
+{
+closed = 1;
+nodes = (
+"116 -175 OFFCURVE",
+"130 -234 OFFCURVE",
+"130 -239 CURVE SMOOTH",
+"130 -242 OFFCURVE",
+"136 -250 OFFCURVE",
+"139 -250 CURVE SMOOTH",
+"144 -250 OFFCURVE",
+"160 -245 OFFCURVE",
+"160 -238 CURVE SMOOTH",
+"160 -233 OFFCURVE",
+"172 -175 OFFCURVE",
+"218 -175 CURVE SMOOTH",
+"254 -175 OFFCURVE",
+"266 -215 OFFCURVE",
+"272 -215 CURVE SMOOTH",
+"280 -215 OFFCURVE",
+"285 -207 OFFCURVE",
+"285 -196 CURVE SMOOTH",
+"285 -192 OFFCURVE",
+"271 -125 OFFCURVE",
+"218 -125 CURVE SMOOTH",
+"172 -125 OFFCURVE",
+"145 -194 OFFCURVE",
+"145 -194 CURVE SMOOTH",
+"145 -194 OFFCURVE",
+"129 -125 OFFCURVE",
+"83 -125 CURVE SMOOTH",
+"30 -125 OFFCURVE",
+"5 -192 OFFCURVE",
+"5 -196 CURVE SMOOTH",
+"5 -207 OFFCURVE",
+"10 -215 OFFCURVE",
+"18 -215 CURVE SMOOTH",
+"24 -215 OFFCURVE",
+"32 -175 OFFCURVE",
+"70 -175 CURVE SMOOTH"
+);
+}
+);
+width = 0;
+}
+);
+note = uni033C;
+unicode = 033C;
+}

@@ -1,0 +1,94 @@
+{
+glyphname = .notdef;
+layers = (
+{
+hints = (
+{
+horizontal = 1;
+place = "{0, 50}";
+type = Stem;
+},
+{
+horizontal = 1;
+place = "{423, 50}";
+type = Stem;
+},
+{
+place = "{50, 50}";
+type = Stem;
+},
+{
+place = "{400, 50}";
+type = Stem;
+}
+);
+layerId = "C031F9FA-A6EF-4931-8223-9B74B76ACA31";
+paths = (
+{
+closed = 1;
+nodes = (
+"50 0 LINE",
+"450 0 LINE",
+"450 473 LINE",
+"50 473 LINE"
+);
+},
+{
+closed = 1;
+nodes = (
+"100 50 LINE",
+"100 423 LINE",
+"400 423 LINE",
+"400 50 LINE"
+);
+}
+);
+width = 500;
+},
+{
+hints = (
+{
+horizontal = 1;
+place = "{0, 50}";
+type = Stem;
+},
+{
+horizontal = 1;
+place = "{423, 50}";
+type = Stem;
+},
+{
+place = "{50, 50}";
+type = Stem;
+},
+{
+place = "{400, 50}";
+type = Stem;
+}
+);
+layerId = m002;
+paths = (
+{
+closed = 1;
+nodes = (
+"50 0 LINE",
+"450 0 LINE",
+"450 473 LINE",
+"50 473 LINE"
+);
+},
+{
+closed = 1;
+nodes = (
+"100 50 LINE",
+"100 423 LINE",
+"400 423 LINE",
+"400 50 LINE"
+);
+}
+);
+width = 500;
+}
+);
+note = .notdef;
+}

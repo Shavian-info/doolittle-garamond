@@ -1,0 +1,74 @@
+{
+glyphname = period.ordn;
+layers = (
+{
+hints = (
+{
+horizontal = 1;
+place = "{272, 78}";
+type = Stem;
+},
+{
+place = "{40, 78}";
+type = Stem;
+}
+);
+layerId = "C031F9FA-A6EF-4931-8223-9B74B76ACA31";
+paths = (
+{
+closed = 1;
+nodes = (
+"57 350 OFFCURVE",
+"40 333 OFFCURVE",
+"40 311 CURVE SMOOTH",
+"40 289 OFFCURVE",
+"57 272 OFFCURVE",
+"79 272 CURVE SMOOTH",
+"101 272 OFFCURVE",
+"118 289 OFFCURVE",
+"118 311 CURVE SMOOTH",
+"118 333 OFFCURVE",
+"101 350 OFFCURVE",
+"79 350 CURVE SMOOTH"
+);
+}
+);
+width = 149;
+},
+{
+hints = (
+{
+horizontal = 1;
+place = "{272, 66}";
+type = Stem;
+},
+{
+place = "{129, 66}";
+type = Stem;
+}
+);
+layerId = m002;
+paths = (
+{
+closed = 1;
+nodes = (
+"154 338 OFFCURVE",
+"135 323 OFFCURVE",
+"129 305 CURVE SMOOTH",
+"123 287 OFFCURVE",
+"134 272 OFFCURVE",
+"153 272 CURVE SMOOTH",
+"172 272 OFFCURVE",
+"189 287 OFFCURVE",
+"195 305 CURVE SMOOTH",
+"201 323 OFFCURVE",
+"192 338 OFFCURVE",
+"173 338 CURVE SMOOTH"
+);
+}
+);
+width = 149;
+}
+);
+note = period.ordn;
+}

@@ -1,0 +1,98 @@
+{
+glyphname = breveinvertedbelowcomb.cap;
+layers = (
+{
+hints = (
+{
+horizontal = 1;
+place = "{-140, 60}";
+type = Stem;
+},
+{
+place = "{5, 274}";
+type = Stem;
+}
+);
+layerId = "C031F9FA-A6EF-4931-8223-9B74B76ACA31";
+paths = (
+{
+closed = 1;
+nodes = (
+"251 -195 OFFCURVE",
+"259 -208 OFFCURVE",
+"269 -208 CURVE SMOOTH",
+"279 -208 OFFCURVE",
+"279 -197 OFFCURVE",
+"279 -184 CURVE SMOOTH",
+"279 -144 OFFCURVE",
+"227 -80 OFFCURVE",
+"142 -80 CURVE SMOOTH",
+"57 -80 OFFCURVE",
+"5 -144 OFFCURVE",
+"5 -184 CURVE SMOOTH",
+"5 -197 OFFCURVE",
+"5 -208 OFFCURVE",
+"15 -208 CURVE SMOOTH",
+"25 -208 OFFCURVE",
+"33 -195 OFFCURVE",
+"39 -187 CURVE",
+"66 -155 OFFCURVE",
+"99 -140 OFFCURVE",
+"142 -140 CURVE SMOOTH",
+"185 -140 OFFCURVE",
+"218 -155 OFFCURVE",
+"245 -187 CURVE"
+);
+}
+);
+width = 0;
+},
+{
+hints = (
+{
+horizontal = 1;
+place = "{-137, 52}";
+type = Stem;
+},
+{
+place = "{216, 36}";
+type = Stem;
+}
+);
+layerId = m002;
+paths = (
+{
+closed = 1;
+nodes = (
+"67 -141 OFFCURVE",
+"102 -137 OFFCURVE",
+"148 -137 CURVE SMOOTH",
+"179 -137 OFFCURVE",
+"209 -148 OFFCURVE",
+"216 -178 CURVE SMOOTH",
+"218 -186 OFFCURVE",
+"216 -199 OFFCURVE",
+"225 -199 CURVE SMOOTH",
+"241 -199 OFFCURVE",
+"252 -176 OFFCURVE",
+"252 -153 CURVE SMOOTH",
+"252 -112 OFFCURVE",
+"211 -85 OFFCURVE",
+"169 -85 CURVE SMOOTH",
+"91 -85 OFFCURVE",
+"5 -115 OFFCURVE",
+"5 -192 CURVE SMOOTH",
+"5 -196 OFFCURVE",
+"7 -199 OFFCURVE",
+"11 -199 CURVE SMOOTH",
+"20 -199 OFFCURVE",
+"31 -187 OFFCURVE",
+"38 -178 CURVE SMOOTH"
+);
+}
+);
+width = 0;
+}
+);
+note = uni032F.cap;
+}

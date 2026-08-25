@@ -1,0 +1,15 @@
+{
+glyphname = thinspace;
+layers = (
+{
+layerId = "C031F9FA-A6EF-4931-8223-9B74B76ACA31";
+width = 100;
+},
+{
+layerId = m002;
+width = 91;
+}
+);
+note = uni2009;
+unicode = 2009;
+}

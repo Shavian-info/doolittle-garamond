@@ -1,0 +1,140 @@
+{
+glyphname = semicolon.ordn;
+layers = (
+{
+hints = (
+{
+horizontal = 1;
+place = "{192, 22}";
+type = Stem;
+},
+{
+horizontal = 1;
+place = "{297, 53}";
+type = Stem;
+},
+{
+horizontal = 1;
+place = "{426, 78}";
+type = Stem;
+},
+{
+place = "{70, 47}";
+type = Stem;
+},
+{
+place = "{28, 78}";
+type = Stem;
+}
+);
+layerId = "C031F9FA-A6EF-4931-8223-9B74B76ACA31";
+paths = (
+{
+closed = 1;
+nodes = (
+"59 296 OFFCURVE",
+"70 285 OFFCURVE",
+"70 271 CURVE SMOOTH",
+"70 239 OFFCURVE",
+"55 219 OFFCURVE",
+"27 214 CURVE SMOOTH",
+"21 213 OFFCURVE",
+"14 210 OFFCURVE",
+"14 203 CURVE SMOOTH",
+"14 196 OFFCURVE",
+"22 192 OFFCURVE",
+"29 192 CURVE SMOOTH",
+"64 192 OFFCURVE",
+"117 231 OFFCURVE",
+"117 292 CURVE SMOOTH",
+"117 326 OFFCURVE",
+"101 350 OFFCURVE",
+"60 350 CURVE SMOOTH",
+"42 350 OFFCURVE",
+"24 341 OFFCURVE",
+"24 323 CURVE SMOOTH",
+"24 309 OFFCURVE",
+"26 299 OFFCURVE",
+"45 297 CURVE SMOOTH"
+);
+},
+{
+closed = 1;
+nodes = (
+"45 504 OFFCURVE",
+"28 487 OFFCURVE",
+"28 465 CURVE SMOOTH",
+"28 443 OFFCURVE",
+"45 426 OFFCURVE",
+"67 426 CURVE SMOOTH",
+"89 426 OFFCURVE",
+"106 443 OFFCURVE",
+"106 465 CURVE SMOOTH",
+"106 487 OFFCURVE",
+"89 504 OFFCURVE",
+"67 504 CURVE SMOOTH"
+);
+}
+);
+width = 148;
+},
+{
+hints = (
+{
+horizontal = 1;
+place = "{438, 66}";
+type = Stem;
+}
+);
+layerId = m002;
+paths = (
+{
+closed = 1;
+nodes = (
+"158 296 OFFCURVE",
+"163 281 OFFCURVE",
+"160 271 CURVE SMOOTH",
+"147 229 OFFCURVE",
+"111 211 OFFCURVE",
+"83 206 CURVE SMOOTH",
+"70 204 OFFCURVE",
+"68 192 OFFCURVE",
+"81 192 CURVE SMOOTH",
+"82 192 LINE SMOOTH",
+"113 193 OFFCURVE",
+"179 231 OFFCURVE",
+"198 292 CURVE SMOOTH",
+"208 326 OFFCURVE",
+"195 350 OFFCURVE",
+"166 350 CURVE SMOOTH",
+"148 350 OFFCURVE",
+"129 339 OFFCURVE",
+"124 323 CURVE SMOOTH",
+"120 310 OFFCURVE",
+"128 299 OFFCURVE",
+"145 297 CURVE"
+);
+},
+{
+closed = 1;
+nodes = (
+"199 504 OFFCURVE",
+"181 489 OFFCURVE",
+"175 471 CURVE SMOOTH",
+"169 453 OFFCURVE",
+"179 438 OFFCURVE",
+"198 438 CURVE SMOOTH",
+"217 438 OFFCURVE",
+"236 453 OFFCURVE",
+"242 471 CURVE SMOOTH",
+"248 489 OFFCURVE",
+"237 504 OFFCURVE",
+"218 504 CURVE SMOOTH"
+);
+}
+);
+width = 148;
+}
+);
+note = semicolon.ordn;
+}

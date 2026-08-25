@@ -1,0 +1,98 @@
+{
+glyphname = ogonekcomb;
+layers = (
+{
+hints = (
+{
+horizontal = 1;
+place = "{-287, 66}";
+type = Stem;
+},
+{
+place = "{6, 74}";
+type = Stem;
+}
+);
+layerId = "C031F9FA-A6EF-4931-8223-9B74B76ACA31";
+paths = (
+{
+closed = 1;
+nodes = (
+"163 -287 OFFCURVE",
+"207 -226 OFFCURVE",
+"207 -207 CURVE SMOOTH",
+"207 -201 OFFCURVE",
+"203 -200 OFFCURVE",
+"199 -200 CURVE SMOOTH",
+"194 -200 OFFCURVE",
+"175 -221 OFFCURVE",
+"140 -221 CURVE SMOOTH",
+"106 -221 OFFCURVE",
+"80 -196 OFFCURVE",
+"80 -152 CURVE SMOOTH",
+"80 -43 OFFCURVE",
+"170 18 OFFCURVE",
+"170 18 CURVE SMOOTH",
+"144 18 LINE SMOOTH",
+"144 18 OFFCURVE",
+"6 -72 OFFCURVE",
+"6 -179 CURVE SMOOTH",
+"6 -253 OFFCURVE",
+"49 -287 OFFCURVE",
+"107 -287 CURVE SMOOTH"
+);
+}
+);
+width = 0;
+},
+{
+hints = (
+{
+horizontal = 1;
+place = "{-286, 64}";
+type = Stem;
+},
+{
+place = "{0, 71}";
+type = Stem;
+}
+);
+layerId = m002;
+paths = (
+{
+closed = 1;
+nodes = (
+"107 -285 OFFCURVE",
+"148 -248 OFFCURVE",
+"183 -201 CURVE SMOOTH",
+"186 -197 OFFCURVE",
+"193 -184 OFFCURVE",
+"193 -181 CURVE SMOOTH",
+"193 -160 OFFCURVE",
+"172 -179 OFFCURVE",
+"169 -183 CURVE",
+"157 -197 OFFCURVE",
+"126 -222 OFFCURVE",
+"105 -222 CURVE SMOOTH",
+"79 -222 OFFCURVE",
+"71 -204 OFFCURVE",
+"71 -186 CURVE SMOOTH",
+"71 -89 OFFCURVE",
+"136 -34 OFFCURVE",
+"211 18 CURVE",
+"184 18 LINE",
+"97 -32 OFFCURVE",
+"0 -110 OFFCURVE",
+"0 -216 CURVE SMOOTH",
+"0 -250 OFFCURVE",
+"23 -287 OFFCURVE",
+"52 -286 CURVE SMOOTH"
+);
+}
+);
+width = 0;
+}
+);
+note = uni0328;
+unicode = 0328;
+}

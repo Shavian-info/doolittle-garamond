@@ -1,0 +1,258 @@
+{
+glyphname = percent.sc;
+layers = (
+{
+hints = (
+{
+horizontal = 1;
+place = "{-14, 24}";
+type = Stem;
+},
+{
+horizontal = 1;
+place = "{257, 27}";
+type = Stem;
+},
+{
+horizontal = 1;
+place = "{534, 27}";
+type = Stem;
+},
+{
+place = "{49, 65}";
+type = Stem;
+},
+{
+place = "{254, 65}";
+type = Stem;
+},
+{
+place = "{372, 65}";
+type = Stem;
+},
+{
+place = "{577, 65}";
+type = Stem;
+}
+);
+layerId = "C031F9FA-A6EF-4931-8223-9B74B76ACA31";
+paths = (
+{
+closed = 1;
+nodes = (
+"136 -11 LINE",
+"135 -12 OFFCURVE",
+"135 -13 OFFCURVE",
+"135 -14 CURVE SMOOTH",
+"135 -20 OFFCURVE",
+"144 -26 OFFCURVE",
+"152 -26 CURVE SMOOTH",
+"167 -26 OFFCURVE",
+"180 -24 OFFCURVE",
+"188 -11 CURVE SMOOTH",
+"546 553 LINE",
+"547 554 OFFCURVE",
+"546 556 OFFCURVE",
+"546 557 CURVE SMOOTH",
+"546 563 OFFCURVE",
+"539 571 OFFCURVE",
+"532 571 CURVE SMOOTH",
+"516 571 OFFCURVE",
+"503 568 OFFCURVE",
+"494 554 CURVE SMOOTH"
+);
+},
+{
+closed = 1;
+nodes = (
+"436 284 OFFCURVE",
+"372 216 OFFCURVE",
+"372 135 CURVE SMOOTH",
+"372 59 OFFCURVE",
+"423 -14 OFFCURVE",
+"499 -14 CURVE SMOOTH",
+"583 -14 OFFCURVE",
+"642 62 OFFCURVE",
+"642 146 CURVE SMOOTH",
+"642 219 OFFCURVE",
+"590 284 OFFCURVE",
+"517 284 CURVE SMOOTH"
+);
+},
+{
+closed = 1;
+nodes = (
+"562 257 OFFCURVE",
+"577 186 OFFCURVE",
+"577 129 CURVE SMOOTH",
+"577 76 OFFCURVE",
+"560 10 OFFCURVE",
+"510 10 CURVE SMOOTH",
+"453 10 OFFCURVE",
+"437 88 OFFCURVE",
+"437 150 CURVE SMOOTH",
+"437 200 OFFCURVE",
+"459 257 OFFCURVE",
+"506 257 CURVE SMOOTH"
+);
+},
+{
+closed = 1;
+nodes = (
+"113 561 OFFCURVE",
+"49 493 OFFCURVE",
+"49 412 CURVE SMOOTH",
+"49 336 OFFCURVE",
+"100 263 OFFCURVE",
+"176 263 CURVE SMOOTH",
+"260 263 OFFCURVE",
+"319 339 OFFCURVE",
+"319 423 CURVE SMOOTH",
+"319 496 OFFCURVE",
+"267 561 OFFCURVE",
+"194 561 CURVE SMOOTH"
+);
+},
+{
+closed = 1;
+nodes = (
+"236 534 OFFCURVE",
+"254 463 OFFCURVE",
+"254 406 CURVE SMOOTH",
+"254 353 OFFCURVE",
+"237 287 OFFCURVE",
+"187 287 CURVE SMOOTH",
+"130 287 OFFCURVE",
+"114 365 OFFCURVE",
+"114 427 CURVE SMOOTH",
+"114 477 OFFCURVE",
+"136 534 OFFCURVE",
+"183 534 CURVE SMOOTH"
+);
+}
+);
+width = 691;
+},
+{
+hints = (
+{
+horizontal = 1;
+place = "{-14, 24}";
+type = Stem;
+},
+{
+horizontal = 1;
+place = "{268, 24}";
+type = Stem;
+},
+{
+horizontal = 1;
+place = "{321, 27}";
+type = Stem;
+},
+{
+horizontal = 1;
+place = "{603, 27}";
+type = Stem;
+},
+{
+horizontal = 1;
+place = "{635, 20}";
+type = Stem;
+}
+);
+layerId = m002;
+paths = (
+{
+closed = 1;
+nodes = (
+"122 -11 LINE",
+"115 -18 OFFCURVE",
+"124 -26 OFFCURVE",
+"132 -26 CURVE SMOOTH",
+"146 -26 OFFCURVE",
+"159 -24 OFFCURVE",
+"170 -11 CURVE SMOOTH",
+"752 638 LINE SMOOTH",
+"758 645 OFFCURVE",
+"752 655 OFFCURVE",
+"745 655 CURVE SMOOTH",
+"729 655 OFFCURVE",
+"717 652 OFFCURVE",
+"704 638 CURVE SMOOTH"
+);
+},
+{
+closed = 1;
+nodes = (
+"287 630 OFFCURVE",
+"208 534 OFFCURVE",
+"182 448 CURVE SMOOTH",
+"154 356 OFFCURVE",
+"165 268 OFFCURVE",
+"245 268 CURVE SMOOTH",
+"333 268 OFFCURVE",
+"407 365 OFFCURVE",
+"436 459 CURVE SMOOTH",
+"462 544 OFFCURVE",
+"449 630 OFFCURVE",
+"372 630 CURVE SMOOTH"
+);
+},
+{
+closed = 1;
+nodes = (
+"391 603 OFFCURVE",
+"386 513 OFFCURVE",
+"367 447 CURVE SMOOTH",
+"348 382 OFFCURVE",
+"304 292 OFFCURVE",
+"262 292 CURVE SMOOTH",
+"220 292 OFFCURVE",
+"230 389 OFFCURVE",
+"250 459 CURVE SMOOTH",
+"268 520 OFFCURVE",
+"317 603 OFFCURVE",
+"354 603 CURVE SMOOTH"
+);
+},
+{
+closed = 1;
+nodes = (
+"542 348 OFFCURVE",
+"463 252 OFFCURVE",
+"437 166 CURVE SMOOTH",
+"409 74 OFFCURVE",
+"420 -14 OFFCURVE",
+"500 -14 CURVE SMOOTH",
+"588 -14 OFFCURVE",
+"662 83 OFFCURVE",
+"691 177 CURVE SMOOTH",
+"717 262 OFFCURVE",
+"704 348 OFFCURVE",
+"627 348 CURVE SMOOTH"
+);
+},
+{
+closed = 1;
+nodes = (
+"646 321 OFFCURVE",
+"641 231 OFFCURVE",
+"622 165 CURVE SMOOTH",
+"603 100 OFFCURVE",
+"559 10 OFFCURVE",
+"517 10 CURVE SMOOTH",
+"475 10 OFFCURVE",
+"485 107 OFFCURVE",
+"505 177 CURVE SMOOTH",
+"523 238 OFFCURVE",
+"572 321 OFFCURVE",
+"609 321 CURVE SMOOTH"
+);
+}
+);
+width = 735;
+}
+);
+note = percent.sc;
+}

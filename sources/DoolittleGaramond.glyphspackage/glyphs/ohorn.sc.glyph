@@ -1,0 +1,102 @@
+{
+glyphname = ohorn.sc;
+layers = (
+{
+layerId = "C031F9FA-A6EF-4931-8223-9B74B76ACA31";
+width = 600;
+},
+{
+hints = (
+{
+horizontal = 1;
+place = "{-14, 35}";
+type = Stem;
+},
+{
+horizontal = 1;
+place = "{375, 40}";
+type = Stem;
+},
+{
+horizontal = 1;
+place = "{424, 36}";
+type = Stem;
+},
+{
+place = "{56, 82}";
+type = Stem;
+},
+{
+place = "{456, 82}";
+type = Stem;
+},
+{
+place = "{586, 59}";
+type = Stem;
+}
+);
+layerId = m002;
+paths = (
+{
+closed = 1;
+nodes = (
+"521 373 OFFCURVE",
+"527 375 OFFCURVE",
+"533 375 CURVE SMOOTH",
+"586 375 OFFCURVE",
+"645 423 OFFCURVE",
+"645 483 CURVE SMOOTH",
+"645 505 OFFCURVE",
+"637 541 OFFCURVE",
+"616 541 CURVE SMOOTH",
+"590 541 OFFCURVE",
+"545 523 OFFCURVE",
+"545 497 CURVE SMOOTH",
+"545 474 OFFCURVE",
+"586 470 OFFCURVE",
+"586 449 CURVE SMOOTH",
+"586 431 OFFCURVE",
+"574 415 OFFCURVE",
+"547 415 CURVE SMOOTH",
+"507 415 OFFCURVE",
+"466 430 OFFCURVE",
+"440 442 CURVE SMOOTH",
+"414 453 OFFCURVE",
+"385 460 OFFCURVE",
+"355 460 CURVE SMOOTH",
+"189 460 OFFCURVE",
+"56 315 OFFCURVE",
+"56 156 CURVE SMOOTH",
+"56 59 OFFCURVE",
+"141 -14 OFFCURVE",
+"238 -14 CURVE SMOOTH",
+"417 -14 OFFCURVE",
+"538 136 OFFCURVE",
+"538 307 CURVE SMOOTH",
+"538 327 OFFCURVE",
+"534 345 OFFCURVE",
+"526 362 CURVE SMOOTH"
+);
+},
+{
+closed = 1;
+nodes = (
+"406 424 OFFCURVE",
+"456 385 OFFCURVE",
+"456 329 CURVE SMOOTH",
+"456 198 OFFCURVE",
+"386 21 OFFCURVE",
+"248 21 CURVE SMOOTH",
+"187 21 OFFCURVE",
+"138 72 OFFCURVE",
+"138 133 CURVE SMOOTH",
+"138 264 OFFCURVE",
+"209 424 OFFCURVE",
+"347 424 CURVE SMOOTH"
+);
+}
+);
+width = 524;
+}
+);
+}

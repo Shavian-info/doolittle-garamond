@@ -1,0 +1,112 @@
+{
+glyphname = brevecomb.cyrcap;
+layers = (
+{
+hints = (
+{
+horizontal = 1;
+place = "{692, 39}";
+type = Stem;
+},
+{
+place = "{5, 82}";
+type = Stem;
+},
+{
+place = "{270, 20}";
+type = Stem;
+}
+);
+layerId = "C031F9FA-A6EF-4931-8223-9B74B76ACA31";
+paths = (
+{
+closed = 1;
+nodes = (
+"5 732 OFFCURVE",
+"78 692 OFFCURVE",
+"146 692 CURVE SMOOTH",
+"226 692 OFFCURVE",
+"290 751 OFFCURVE",
+"290 829 CURVE SMOOTH",
+"290 836 OFFCURVE",
+"288 846 OFFCURVE",
+"282 846 CURVE SMOOTH",
+"280 846 OFFCURVE",
+"272 842 OFFCURVE",
+"270 834 CURVE SMOOTH",
+"254 778 OFFCURVE",
+"223 731 OFFCURVE",
+"149 731 CURVE SMOOTH",
+"108 731 OFFCURVE",
+"87 749 OFFCURVE",
+"87 767 CURVE SMOOTH",
+"87 783 OFFCURVE",
+"103 800 OFFCURVE",
+"103 819 CURVE SMOOTH",
+"103 846 OFFCURVE",
+"75 857 OFFCURVE",
+"55 857 CURVE SMOOTH",
+"28 857 OFFCURVE",
+"5 825 OFFCURVE",
+"5 795 CURVE SMOOTH"
+);
+}
+);
+width = 0;
+},
+{
+hints = (
+{
+horizontal = 1;
+place = "{692, 43}";
+type = Stem;
+},
+{
+place = "{5, 76}";
+type = Stem;
+},
+{
+place = "{254, 20}";
+type = Stem;
+}
+);
+layerId = m002;
+paths = (
+{
+closed = 1;
+nodes = (
+"5 728 OFFCURVE",
+"57 692 OFFCURVE",
+"111 692 CURVE SMOOTH",
+"192 692 OFFCURVE",
+"257 733 OFFCURVE",
+"274 807 CURVE",
+"276 814 OFFCURVE",
+"272 824 OFFCURVE",
+"266 824 CURVE SMOOTH",
+"264 824 OFFCURVE",
+"259 819 OFFCURVE",
+"254 812 CURVE SMOOTH",
+"225 769 OFFCURVE",
+"193 735 OFFCURVE",
+"138 735 CURVE SMOOTH",
+"111 735 OFFCURVE",
+"81 747 OFFCURVE",
+"81 764 CURVE SMOOTH",
+"81 780 OFFCURVE",
+"89 785 OFFCURVE",
+"89 802 CURVE SMOOTH",
+"89 822 OFFCURVE",
+"75 840 OFFCURVE",
+"55 840 CURVE SMOOTH",
+"28 840 OFFCURVE",
+"5 811 OFFCURVE",
+"5 782 CURVE SMOOTH"
+);
+}
+);
+width = 0;
+}
+);
+note = uni0306.cyrcap;
+}

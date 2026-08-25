@@ -1,0 +1,79 @@
+{
+glyphname = verticallinelowmod;
+layers = (
+{
+hints = (
+{
+horizontal = 1;
+place = "{-177, 207}";
+type = Stem;
+},
+{
+place = "{50, 55}";
+type = Stem;
+}
+);
+layerId = "C031F9FA-A6EF-4931-8223-9B74B76ACA31";
+paths = (
+{
+closed = 1;
+nodes = (
+"50 -158 LINE SMOOTH",
+"50 -167 OFFCURVE",
+"55 -177 OFFCURVE",
+"63 -177 CURVE SMOOTH",
+"82 -177 OFFCURVE",
+"105 -159 OFFCURVE",
+"105 -152 CURVE SMOOTH",
+"105 14 LINE SMOOTH",
+"105 22 OFFCURVE",
+"100 30 OFFCURVE",
+"92 30 CURVE SMOOTH",
+"83 30 OFFCURVE",
+"50 15 OFFCURVE",
+"50 7 CURVE SMOOTH"
+);
+}
+);
+width = 155;
+},
+{
+hints = (
+{
+horizontal = 1;
+place = "{-177, 207}";
+type = Stem;
+},
+{
+place = "{50, 55}";
+type = Stem;
+}
+);
+layerId = m002;
+paths = (
+{
+closed = 1;
+nodes = (
+"50 -158 LINE SMOOTH",
+"50 -167 OFFCURVE",
+"55 -177 OFFCURVE",
+"63 -177 CURVE SMOOTH",
+"82 -177 OFFCURVE",
+"105 -159 OFFCURVE",
+"105 -152 CURVE SMOOTH",
+"105 14 LINE SMOOTH",
+"105 22 OFFCURVE",
+"100 30 OFFCURVE",
+"92 30 CURVE SMOOTH",
+"83 30 OFFCURVE",
+"50 15 OFFCURVE",
+"50 7 CURVE SMOOTH"
+);
+}
+);
+width = 155;
+}
+);
+note = uni02CC;
+unicode = 02CC;
+}

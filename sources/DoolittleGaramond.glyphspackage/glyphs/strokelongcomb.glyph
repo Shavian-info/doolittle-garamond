@@ -1,0 +1,71 @@
+{
+glyphname = strokelongcomb;
+layers = (
+{
+hints = (
+{
+horizontal = 1;
+place = "{356, 44}";
+type = Stem;
+}
+);
+layerId = "C031F9FA-A6EF-4931-8223-9B74B76ACA31";
+paths = (
+{
+closed = 1;
+nodes = (
+"74 400 LINE SMOOTH",
+"58 400 OFFCURVE",
+"50 377 OFFCURVE",
+"50 368 CURVE SMOOTH",
+"50 362 OFFCURVE",
+"57 356 OFFCURVE",
+"64 356 CURVE SMOOTH",
+"469 356 LINE SMOOTH",
+"486 356 OFFCURVE",
+"500 368 OFFCURVE",
+"500 388 CURVE SMOOTH",
+"500 394 OFFCURVE",
+"493 400 OFFCURVE",
+"487 400 CURVE SMOOTH"
+);
+}
+);
+width = 0;
+},
+{
+hints = (
+{
+horizontal = 1;
+place = "{356, 44}";
+type = Stem;
+}
+);
+layerId = m002;
+paths = (
+{
+closed = 1;
+nodes = (
+"74 400 LINE SMOOTH",
+"58 400 OFFCURVE",
+"50 377 OFFCURVE",
+"50 368 CURVE SMOOTH",
+"50 362 OFFCURVE",
+"57 356 OFFCURVE",
+"64 356 CURVE SMOOTH",
+"469 356 LINE SMOOTH",
+"486 356 OFFCURVE",
+"500 368 OFFCURVE",
+"500 388 CURVE SMOOTH",
+"500 394 OFFCURVE",
+"493 400 OFFCURVE",
+"487 400 CURVE SMOOTH"
+);
+}
+);
+width = 0;
+}
+);
+note = uni0336;
+unicode = 0336;
+}

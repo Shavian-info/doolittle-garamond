@@ -1,0 +1,15 @@
+{
+glyphname = nbspace;
+layers = (
+{
+layerId = "C031F9FA-A6EF-4931-8223-9B74B76ACA31";
+width = 200;
+},
+{
+layerId = m002;
+width = 250;
+}
+);
+note = uni00A0;
+unicode = 00A0;
+}

@@ -1,0 +1,15 @@
+{
+glyphname = punctuationspace;
+layers = (
+{
+layerId = "C031F9FA-A6EF-4931-8223-9B74B76ACA31";
+width = 228;
+},
+{
+layerId = m002;
+width = 207;
+}
+);
+note = uni2008;
+unicode = 2008;
+}

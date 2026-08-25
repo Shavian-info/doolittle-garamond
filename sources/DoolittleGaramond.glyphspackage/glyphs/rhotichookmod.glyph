@@ -1,0 +1,141 @@
+{
+glyphname = rhotichookmod;
+layers = (
+{
+hints = (
+{
+horizontal = 1;
+place = "{282, 21}";
+target = up;
+type = BottomGhost;
+},
+{
+horizontal = 1;
+place = "{410, -20}";
+target = down;
+type = TopGhost;
+},
+{
+place = "{113, 39}";
+type = Stem;
+},
+{
+horizontal = 1;
+place = "{240, 49}";
+type = Stem;
+}
+);
+layerId = "C031F9FA-A6EF-4931-8223-9B74B76ACA31";
+paths = (
+{
+closed = 1;
+nodes = (
+"21 314 LINE",
+"39 282 LINE",
+"106 330 LINE",
+"115 337 OFFCURVE",
+"122 340 OFFCURVE",
+"122 340 CURVE SMOOTH",
+"122 340 OFFCURVE",
+"113 315 OFFCURVE",
+"113 298 CURVE SMOOTH",
+"113 270 OFFCURVE",
+"136 240 OFFCURVE",
+"157 240 CURVE SMOOTH",
+"200 240 OFFCURVE",
+"245 284 OFFCURVE",
+"245 294 CURVE SMOOTH",
+"245 304 OFFCURVE",
+"242 312 OFFCURVE",
+"232 312 CURVE SMOOTH",
+"225 312 OFFCURVE",
+"201 289 OFFCURVE",
+"182 289 CURVE SMOOTH",
+"169 289 OFFCURVE",
+"152 296 OFFCURVE",
+"152 324 CURVE SMOOTH",
+"152 366 OFFCURVE",
+"182 390 OFFCURVE",
+"182 396 CURVE SMOOTH",
+"182 405 OFFCURVE",
+"171 410 OFFCURVE",
+"162 410 CURVE SMOOTH",
+"153 410 OFFCURVE",
+"124 389 OFFCURVE",
+"113 381 CURVE SMOOTH"
+);
+}
+);
+width = 280;
+},
+{
+hints = (
+{
+horizontal = 1;
+place = "{282, 21}";
+target = up;
+type = BottomGhost;
+},
+{
+horizontal = 1;
+place = "{410, -20}";
+target = down;
+type = TopGhost;
+},
+{
+place = "{113, 39}";
+type = Stem;
+},
+{
+horizontal = 1;
+place = "{240, 49}";
+type = Stem;
+}
+);
+layerId = m002;
+paths = (
+{
+closed = 1;
+nodes = (
+"21 314 LINE",
+"39 282 LINE",
+"106 330 LINE",
+"115 337 OFFCURVE",
+"122 340 OFFCURVE",
+"122 340 CURVE SMOOTH",
+"122 340 OFFCURVE",
+"113 315 OFFCURVE",
+"113 298 CURVE SMOOTH",
+"113 270 OFFCURVE",
+"136 240 OFFCURVE",
+"157 240 CURVE SMOOTH",
+"200 240 OFFCURVE",
+"245 284 OFFCURVE",
+"245 294 CURVE SMOOTH",
+"245 304 OFFCURVE",
+"242 312 OFFCURVE",
+"232 312 CURVE SMOOTH",
+"225 312 OFFCURVE",
+"201 289 OFFCURVE",
+"182 289 CURVE SMOOTH",
+"169 289 OFFCURVE",
+"152 296 OFFCURVE",
+"152 324 CURVE SMOOTH",
+"152 366 OFFCURVE",
+"182 390 OFFCURVE",
+"182 396 CURVE SMOOTH",
+"182 405 OFFCURVE",
+"171 410 OFFCURVE",
+"162 410 CURVE SMOOTH",
+"153 410 OFFCURVE",
+"124 389 OFFCURVE",
+"113 381 CURVE SMOOTH"
+);
+}
+);
+width = 280;
+}
+);
+note = uni02DE;
+unicode = 02DE;
+}

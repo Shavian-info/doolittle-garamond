@@ -1,0 +1,130 @@
+{
+glyphname = u1F1EB_u1F1F7;
+layers = (
+{
+hints = (
+{
+horizontal = 1;
+place = "{42.06, 243.29}";
+type = Stem;
+},
+{
+horizontal = 1;
+place = "{407, 243.28}";
+type = Stem;
+},
+{
+place = "{115.39, 395.35}";
+type = Stem;
+},
+{
+place = "{632.38, 395.34}";
+type = Stem;
+}
+);
+layerId = "C031F9FA-A6EF-4931-8223-9B74B76ACA31";
+paths = (
+{
+closed = 1;
+nodes = (
+"510.74 650.28 LINE",
+"115.39 650.28 LINE",
+"115.39 406.99 LINE",
+"510.74 406.99 LINE"
+);
+},
+{
+closed = 1;
+nodes = (
+"1027.73 406.99 LINE",
+"1027.73 650.28 LINE",
+"632.39 650.28 LINE",
+"632.39 406.99 LINE"
+);
+},
+{
+closed = 1;
+nodes = (
+"632.39 42.06 LINE",
+"1027.73 42.06 LINE",
+"1027.73 285.35 LINE",
+"632.39 285.35 LINE"
+);
+},
+{
+closed = 1;
+nodes = (
+"510.74 42.06 LINE",
+"510.74 285.35 LINE",
+"115.39 285.35 LINE",
+"115.39 42.06 LINE"
+);
+}
+);
+width = 1143;
+},
+{
+hints = (
+{
+horizontal = 1;
+place = "{42.06, 243.29}";
+type = Stem;
+},
+{
+horizontal = 1;
+place = "{407, 243.28}";
+type = Stem;
+},
+{
+place = "{115.39, 395.35}";
+type = Stem;
+},
+{
+place = "{632.38, 395.34}";
+type = Stem;
+}
+);
+layerId = m002;
+paths = (
+{
+closed = 1;
+nodes = (
+"510.74 650.28 LINE",
+"115.39 650.28 LINE",
+"115.39 406.99 LINE",
+"510.74 406.99 LINE"
+);
+},
+{
+closed = 1;
+nodes = (
+"1027.73 406.99 LINE",
+"1027.73 650.28 LINE",
+"632.39 650.28 LINE",
+"632.39 406.99 LINE"
+);
+},
+{
+closed = 1;
+nodes = (
+"632.39 42.06 LINE",
+"1027.73 42.06 LINE",
+"1027.73 285.35 LINE",
+"632.39 285.35 LINE"
+);
+},
+{
+closed = 1;
+nodes = (
+"510.74 42.06 LINE",
+"510.74 285.35 LINE",
+"115.39 285.35 LINE",
+"115.39 42.06 LINE"
+);
+}
+);
+width = 1143;
+}
+);
+note = u1F1EB_u1F1F7;
+}

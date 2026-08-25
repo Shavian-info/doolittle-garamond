@@ -1,0 +1,130 @@
+{
+glyphname = seven.subs;
+layers = (
+{
+hints = (
+{
+horizontal = 1;
+place = "{-10, 21}";
+target = up;
+type = BottomGhost;
+},
+{
+horizontal = 1;
+place = "{284, 50}";
+type = Stem;
+},
+{
+place = "{17, 266}";
+type = Stem;
+}
+);
+layerId = "C031F9FA-A6EF-4931-8223-9B74B76ACA31";
+paths = (
+{
+closed = 1;
+nodes = (
+"88 50 LINE SMOOTH",
+"75 29 OFFCURVE",
+"67 11 OFFCURVE",
+"67 7 CURVE SMOOTH",
+"67 -4 OFFCURVE",
+"76 -10 OFFCURVE",
+"91 -10 CURVE SMOOTH",
+"98 -10 OFFCURVE",
+"105 6 OFFCURVE",
+"111 17 CURVE SMOOTH",
+"260 272 LINE",
+"269 289 OFFCURVE",
+"283 308 OFFCURVE",
+"283 324 CURVE SMOOTH",
+"283 331 OFFCURVE",
+"276 334 OFFCURVE",
+"269 334 CURVE SMOOTH",
+"50 334 LINE SMOOTH",
+"41 334 OFFCURVE",
+"38 331 OFFCURVE",
+"36 323 CURVE",
+"34 317 OFFCURVE",
+"17 269 OFFCURVE",
+"17 247 CURVE SMOOTH",
+"17 241 OFFCURVE",
+"22 235 OFFCURVE",
+"26 235 CURVE SMOOTH",
+"35 235 OFFCURVE",
+"60 284 OFFCURVE",
+"79 284 CURVE SMOOTH",
+"212 284 LINE SMOOTH",
+"227 284 OFFCURVE",
+"224 279 OFFCURVE",
+"222 275 CURVE"
+);
+}
+);
+width = 300;
+},
+{
+hints = (
+{
+horizontal = 1;
+place = "{-10, 21}";
+target = up;
+type = BottomGhost;
+},
+{
+horizontal = 1;
+place = "{284, 50}";
+type = Stem;
+},
+{
+place = "{68, 288}";
+type = Stem;
+}
+);
+layerId = m002;
+paths = (
+{
+closed = 1;
+nodes = (
+"92 44 LINE SMOOTH",
+"82 32 OFFCURVE",
+"69 16 OFFCURVE",
+"68 12 CURVE",
+"63 -3 OFFCURVE",
+"68 -10 OFFCURVE",
+"82 -10 CURVE SMOOTH",
+"86 -10 OFFCURVE",
+"99 6 OFFCURVE",
+"108 17 CURVE SMOOTH",
+"317 272 LINE SMOOTH",
+"335 293 OFFCURVE",
+"344 302 OFFCURVE",
+"358 320 CURVE",
+"360 324 OFFCURVE",
+"360 334 OFFCURVE",
+"356 334 CURVE SMOOTH",
+"145 334 LINE SMOOTH",
+"142 334 OFFCURVE",
+"137 332 OFFCURVE",
+"132 323 CURVE SMOOTH",
+"128 316 OFFCURVE",
+"78 237 OFFCURVE",
+"93 237 CURVE SMOOTH",
+"102 237 OFFCURVE",
+"116 254 OFFCURVE",
+"121 261 CURVE",
+"132 278 OFFCURVE",
+"140 284 OFFCURVE",
+"160 284 CURVE SMOOTH",
+"284 284 LINE SMOOTH",
+"298 284 OFFCURVE",
+"293 279 OFFCURVE",
+"290 275 CURVE"
+);
+}
+);
+width = 278;
+}
+);
+note = seven.subs;
+}

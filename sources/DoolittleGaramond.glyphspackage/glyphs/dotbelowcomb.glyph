@@ -1,0 +1,75 @@
+{
+glyphname = dotbelowcomb;
+layers = (
+{
+hints = (
+{
+horizontal = 1;
+place = "{-192, 101}";
+type = Stem;
+},
+{
+place = "{0, 101}";
+type = Stem;
+}
+);
+layerId = "C031F9FA-A6EF-4931-8223-9B74B76ACA31";
+paths = (
+{
+closed = 1;
+nodes = (
+"0 -170 OFFCURVE",
+"22 -192 OFFCURVE",
+"50 -192 CURVE SMOOTH",
+"79 -192 OFFCURVE",
+"101 -170 OFFCURVE",
+"101 -142 CURVE SMOOTH",
+"101 -113 OFFCURVE",
+"79 -91 OFFCURVE",
+"50 -91 CURVE SMOOTH",
+"22 -91 OFFCURVE",
+"0 -113 OFFCURVE",
+"0 -142 CURVE SMOOTH"
+);
+}
+);
+width = 0;
+},
+{
+hints = (
+{
+horizontal = 1;
+place = "{-192, 101}";
+type = Stem;
+},
+{
+place = "{10, 100}";
+type = Stem;
+}
+);
+layerId = m002;
+paths = (
+{
+closed = 1;
+nodes = (
+"10 -178 OFFCURVE",
+"23 -192 OFFCURVE",
+"44 -192 CURVE SMOOTH",
+"74 -192 OFFCURVE",
+"110 -163 OFFCURVE",
+"110 -125 CURVE SMOOTH",
+"110 -105 OFFCURVE",
+"96 -91 OFFCURVE",
+"75 -91 CURVE SMOOTH",
+"46 -91 OFFCURVE",
+"10 -120 OFFCURVE",
+"10 -158 CURVE SMOOTH"
+);
+}
+);
+width = 0;
+}
+);
+note = dotbelowcomb;
+unicode = 0323;
+}

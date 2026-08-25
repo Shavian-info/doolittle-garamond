@@ -1,0 +1,2676 @@
+{
+.appVersion = "3436";
+copyright = "Copyright (c) 2020, Evan Gallagher (https://www.shavian.info | contact@shavian.info), with Reserved Font Name Doolittle Garamond.";
+customParameters = (
+{
+name = "Enforce Compatibility Check";
+value = 0;
+},
+{
+name = glyphOrder;
+value = (
+"peep-shavian",
+"bib-shavian",
+"tot-shavian",
+"dead-shavian",
+"kick-shavian",
+"gag-shavian",
+"kick_VS1-shavian.liga",
+"gag_VS1-shavian.liga",
+"fee-shavian",
+"vow-shavian",
+"thigh-shavian",
+"they-shavian",
+"so-shavian",
+"zoo-shavian",
+"sure-shavian",
+"measure-shavian",
+"church-shavian",
+"judge-shavian",
+"yea-shavian",
+"woe-shavian",
+"hung-shavian",
+"haha-shavian",
+"loll-shavian",
+"roar-shavian",
+"mime-shavian",
+"nun-shavian",
+"if-shavian",
+"eat-shavian",
+"egg-shavian",
+"age-shavian",
+"ash-shavian",
+"ice-shavian",
+"ado-shavian",
+"up-shavian",
+"on-shavian",
+"oak-shavian",
+"wool-shavian",
+"ooze-shavian",
+"out-shavian",
+"oil-shavian",
+"ah-shavian",
+"awe-shavian",
+"are-shavian",
+"or-shavian",
+"air-shavian",
+"err-shavian",
+"array-shavian",
+"ear-shavian",
+"ian-shavian",
+"yew-shavian",
+periodcentered,
+ringpoint
+);
+},
+{
+name = license;
+value = "This Font Software is licensed under the SIL Open Font License, Version 1.1.\012\012This license is copied below, and is also available with a FAQ at:\012\012http://scripts.sil.org/OFL\012\012\012\012\012\012-----------------------------------------------------------\012\012SIL OPEN FONT LICENSE Version 1.1 - 26 February 2007\012\012-----------------------------------------------------------\012\012\012\012PREAMBLE\012\012The goals of the Open Font License (OFL) are to stimulate worldwide\012\012development of collaborative font projects, to support the font creation\012\012efforts of academic and linguistic communities, and to provide a free and\012\012open framework in which fonts may be shared and improved in partnership\012\012with others.\012\012\012\012The OFL allows the licensed fonts to be used, studied, modified and\012\012redistributed freely as long as they are not sold by themselves. The\012\012fonts, including any derivative works, can be bundled, embedded, \012\012redistributed and/or sold with any software provided that any reserved\012\012names are not used by derivative works. The fonts and derivatives,\012\012however, cannot be released under any other type of license. The\012\012requirement for fonts to remain under this license does not apply\012\012to any document created using the fonts or their derivatives.\012\012\012\012DEFINITIONS\012\012\"Font Software\" refers to the set of files released by the Copyright\012\012Holder(s) under this license and clearly marked as such. This may\012\012include source files, build scripts and documentation.\012\012\012\012\"Reserved Font Name\" refers to any names specified as such after the\012\012copyright statement(s).\012\012\012\012\"Original Version\" refers to the collection of Font Software components as\012\012distributed by the Copyright Holder(s).\012\012\012\012\"Modified Version\" refers to any derivative made by adding to, deleting,\012\012or substituting -- in part or in whole -- any of the components of the\012\012Original Version, by changing formats or by porting the Font Software to a\012\012new environment.\012\012\012\012\"Author\" refers to any designer, engineer, programmer, technical\012\012writer or other person who contributed to the Font Software.\012\012\012\012PERMISSION & CONDITIONS\012\012Permission is hereby granted, free of charge, to any person obtaining\012\012a copy of the Font Software, to use, study, copy, merge, embed, modify,\012\012redistribute, and sell modified and unmodified copies of the Font\012\012Software, subject to the following conditions:\012\012\012\0121) Neither the Font Software nor any of its individual components,\012\012in Original or Modified Versions, may be sold by itself.\012\012\012\0122) Original or Modified Versions of the Font Software may be bundled,\012\012redistributed and/or sold with any software, provided that each copy\012\012contains the above copyright notice and this license. These can be\012\012included either as stand-alone text files, human-readable headers or\012\012in the appropriate machine-readable metadata fields within text or\012\012binary files as long as those fields can be easily viewed by the user.\012\012\012\0123) No Modified Version of the Font Software may use the Reserved Font\012\012Name(s) unless explicit written permission is granted by the corresponding\012\012Copyright Holder. This restriction only applies to the primary font name as\012\012presented to the users.\012\012\012\0124) The name(s) of the Copyright Holder(s) or the Author(s) of the Font\012\012Software shall not be used to promote, endorse or advertise any\012\012Modified Version, except to acknowledge the contribution(s) of the\012\012Copyright Holder(s) and the Author(s) or with their explicit written\012\012permission.\012\012\012\0125) The Font Software, modified or unmodified, in part or in whole,\012\012must be distributed entirely under this license, and must not be\012\012distributed under any other license. The requirement for fonts to\012\012remain under this license does not apply to any document created\012\012using the Font Software.\012\012\012\012TERMINATION\012\012This license becomes null and void if any of the above conditions are\012\012not met.\012\012\012\012DISCLAIMER\012\012THE FONT SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND,\012\012EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO ANY WARRANTIES OF\012\012MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT\012\012OF COPYRIGHT, PATENT, TRADEMARK, OR OTHER RIGHT. IN NO EVENT SHALL THE\012\012COPYRIGHT HOLDER BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY,\012\012INCLUDING ANY GENERAL, SPECIAL, INDIRECT, INCIDENTAL, OR CONSEQUENTIAL\012\012DAMAGES, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING\012\012FROM, OUT OF THE USE OR INABILITY TO USE THE FONT SOFTWARE OR FROM\012\012OTHER DEALINGS IN THE FONT SOFTWARE.\012\012";
+},
+{
+name = sampleText;
+value = "𐑣𐑽𐑦𐑙 𐑥𐑰 𐑚𐑴, 𐑞 𐑨𐑠𐑼 𐑔𐑮𐑳𐑖 𐑒𐑷𐑟. 𐑺 𐑘𐑹 𐑡𐑶𐑓𐑩𐑤 𐑸𐑾, 𐑲 𐑝𐑬, “𐑿 𐑢𐑪𐑯𐑑 𐑜𐑫𐑛 𐑗𐑭. 𐑧𐑕𐑱 ·𐑐𐑵-𐑻!”.";
+},
+{
+name = Axes;
+value = (
+{
+Name = Weight;
+Tag = wght;
+},
+{
+Name = Width;
+Tag = wdth;
+},
+{
+Name = Italic;
+Tag = ital;
+}
+);
+}
+);
+date = "2014-04-07 22:43:05 +0000";
+designer = "Shavian glyphs by Evan Gallagher. Original EB Garamond glyphs by Georg Duffner.";
+designerURL = "https://www.shavian.info";
+familyName = "Doolittle Garamond";
+featurePrefixes = (
+{
+automatic = 1;
+code = "languagesystem DFLT dflt;\012languagesystem latn dflt;\012languagesystem latn CAT;\012languagesystem latn ROM;\012languagesystem latn MOL;\012languagesystem latn KAZ;\012languagesystem latn TAT;\012languagesystem latn TRK;\012languagesystem latn CRT;\012languagesystem latn AZE;\012";
+name = Languagesystems;
+}
+);
+features = (
+{
+automatic = 1;
+code = "feature locl;\012feature frac;\012feature ordn;\012feature smcp;\012";
+name = aalt;
+},
+{
+automatic = 1;
+code = "script latn;\012language AZE;\012lookup locl_latn_0 {\012	sub i by i.TRK;\012} locl_latn_0;\012language CRT;\012lookup locl_latn_0;\012language KAZ;\012lookup locl_latn_0;\012language TAT;\012lookup locl_latn_0;\012language TRK;\012lookup locl_latn_0;\012\012script latn;\012language ROM;\012lookup locl_latn_1 {\012	sub Scedilla by Scommaaccent;\012	sub scedilla by scommaaccent;\012	sub Tcedilla by Tcommaaccent;\012	sub tcedilla by tcommaaccent;\012} locl_latn_1;\012language MOL;\012lookup locl_latn_1;\012\012script latn;\012language CAT;\012lookup locl_latn_2 {\012	sub  l' periodcentered' l by ldot;\012	sub  L' periodcentered' L by Ldot;\012} locl_latn_2;\012";
+name = locl;
+},
+{
+automatic = 1;
+code = "sub one slash four by onequarter;\012sub one slash two by onehalf;\012sub three slash four by threequarters;\012";
+name = frac;
+},
+{
+automatic = 1;
+code = "sub [zero one two three four five six seven eight nine] [A a]' by ordfeminine;\012sub [zero one two three four five six seven eight nine] [O o]' by ordmasculine;\012sub N o period by numero;\012";
+name = ordn;
+},
+{
+automatic = 1;
+code = "sub a by a.sc;\012sub aacute by aacute.sc;\012sub abreve by abreve.sc;\012sub acircumflex by acircumflex.sc;\012sub adieresis by adieresis.sc;\012sub agrave by agrave.sc;\012sub amacron by amacron.sc;\012sub aogonek by aogonek.sc;\012sub aring by aring.sc;\012sub atilde by atilde.sc;\012sub ae by ae.sc;\012sub b by b.sc;\012sub c by c.sc;\012sub cacute by cacute.sc;\012sub ccaron by ccaron.sc;\012sub ccedilla by ccedilla.sc;\012sub ccircumflex by ccircumflex.sc;\012sub cdotaccent by cdotaccent.sc;\012sub d by d.sc;\012sub eth by eth.sc;\012sub dcaron by dcaron.sc;\012sub dcroat by dcroat.sc;\012sub e by e.sc;\012sub eacute by eacute.sc;\012sub ebreve by ebreve.sc;\012sub ecaron by ecaron.sc;\012sub ecircumflex by ecircumflex.sc;\012sub edieresis by edieresis.sc;\012sub edotaccent by edotaccent.sc;\012sub egrave by egrave.sc;\012sub emacron by emacron.sc;\012sub eogonek by eogonek.sc;\012sub f by f.sc;\012sub g by g.sc;\012sub gbreve by gbreve.sc;\012sub gcircumflex by gcircumflex.sc;\012sub gcommaaccent by gcommaaccent.sc;\012sub gdotaccent by gdotaccent.sc;\012sub h by h.sc;\012sub hbar by hbar.sc;\012sub hcircumflex by hcircumflex.sc;\012sub i by i.sc;\012sub idotless by idotless.sc;\012sub iacute by iacute.sc;\012sub ibreve by ibreve.sc;\012sub icircumflex by icircumflex.sc;\012sub idieresis by idieresis.sc;\012sub igrave by igrave.sc;\012sub ij by ij.sc;\012sub imacron by imacron.sc;\012sub iogonek by iogonek.sc;\012sub itilde by itilde.sc;\012sub j by j.sc;\012sub jcircumflex by jcircumflex.sc;\012sub k by k.sc;\012sub kcommaaccent by kcommaaccent.sc;\012sub kgreenlandic by kgreenlandic.sc;\012sub l by l.sc;\012sub lacute by lacute.sc;\012sub lcaron by lcaron.sc;\012sub lcommaaccent by lcommaaccent.sc;\012sub ldot by ldot.sc;\012sub lslash by lslash.sc;\012sub m by m.sc;\012sub n by n.sc;\012sub nacute by nacute.sc;\012sub napostrophe by napostrophe.sc;\012sub ncaron by ncaron.sc;\012sub ncommaaccent by ncommaaccent.sc;\012sub eng by eng.sc;\012sub ntilde by ntilde.sc;\012sub o by o.sc;\012sub oacute by oacute.sc;\012sub obreve by obreve.sc;\012sub ocircumflex by ocircumflex.sc;\012sub odieresis by odieresis.sc;\012sub ograve by ograve.sc;\012sub ohungarumlaut by ohungarumlaut.sc;\012sub omacron by omacron.sc;\012sub oslash by oslash.sc;\012sub otilde by otilde.sc;\012sub oe by oe.sc;\012sub p by p.sc;\012sub thorn by thorn.sc;\012sub q by q.sc;\012sub r by r.sc;\012sub racute by racute.sc;\012sub rcaron by rcaron.sc;\012sub rcommaaccent by rcommaaccent.sc;\012sub s by s.sc;\012sub sacute by sacute.sc;\012sub scaron by scaron.sc;\012sub scedilla by scedilla.sc;\012sub scircumflex by scircumflex.sc;\012sub germandbls by germandbls.sc;\012sub longs by longs.sc;\012sub t by t.sc;\012sub tbar by tbar.sc;\012sub tcaron by tcaron.sc;\012sub tcedilla by tcedilla.sc;\012sub u by u.sc;\012sub uacute by uacute.sc;\012sub ubreve by ubreve.sc;\012sub ucircumflex by ucircumflex.sc;\012sub udieresis by udieresis.sc;\012sub ugrave by ugrave.sc;\012sub uhungarumlaut by uhungarumlaut.sc;\012sub umacron by umacron.sc;\012sub uogonek by uogonek.sc;\012sub uring by uring.sc;\012sub utilde by utilde.sc;\012sub v by v.sc;\012sub w by w.sc;\012sub wcircumflex by wcircumflex.sc;\012sub x by x.sc;\012sub y by y.sc;\012sub yacute by yacute.sc;\012sub ycircumflex by ycircumflex.sc;\012sub ydieresis by ydieresis.sc;\012sub z by z.sc;\012sub zacute by zacute.sc;\012sub zcaron by zcaron.sc;\012sub zdotaccent by zdotaccent.sc;\012sub ordfeminine by ordfeminine.sc;\012sub ordmasculine by ordmasculine.sc;\012sub alpha by alpha.sc;\012sub beta by beta.sc;\012sub gamma by gamma.sc;\012sub delta by delta.sc;\012sub epsilon by epsilon.sc;\012sub zeta by zeta.sc;\012sub eta by eta.sc;\012sub theta by theta.sc;\012sub iota by iota.sc;\012sub kappa by kappa.sc;\012sub lambda by lambda.sc;\012sub mu by mu.sc;\012sub nu by nu.sc;\012sub xi by xi.sc;\012sub omicron by omicron.sc;\012sub pi by pi.sc;\012sub rho by rho.sc;\012sub sigmafinal by sigmafinal.sc;\012sub sigma by sigma.sc;\012sub tau by tau.sc;\012sub upsilon by upsilon.sc;\012sub phi by phi.sc;\012sub chi by chi.sc;\012sub psi by psi.sc;\012sub omega by omega.sc;\012sub iotatonos by iotatonos.sc;\012sub iotadieresis by iotadieresis.sc;\012sub iotadieresistonos by iotadieresistonos.sc;\012sub upsilontonos by upsilontonos.sc;\012sub upsilondieresis by upsilondieresis.sc;\012sub upsilondieresistonos by upsilondieresistonos.sc;\012sub omicrontonos by omicrontonos.sc;\012sub omegatonos by omegatonos.sc;\012sub alphatonos by alphatonos.sc;\012sub epsilontonos by epsilontonos.sc;\012sub etatonos by etatonos.sc;\012sub zero by zero.sc;\012sub one by one.sc;\012sub two by two.sc;\012sub three by three.sc;\012sub four by four.sc;\012sub five by five.sc;\012sub six by six.sc;\012sub seven by seven.sc;\012sub eight by eight.sc;\012sub nine by nine.sc;\012sub exclamdown by exclamdown.sc;\012sub period by period.sc;\012sub comma by comma.sc;\012sub colon by colon.sc;\012sub semicolon by semicolon.sc;\012sub periodcentered by periodcentered.sc;\012sub asterisk by asterisk.sc;\012sub numbersign by numbersign.sc;\012sub slash by slash.sc;\012sub backslash by backslash.sc;\012sub parenleft by parenleft.sc;\012sub parenright by parenright.sc;\012sub braceleft by braceleft.sc;\012sub braceright by braceright.sc;\012sub bracketleft by bracketleft.sc;\012sub bracketright by bracketright.sc;\012sub hyphen by hyphen.sc;\012sub softhyphen by softhyphen.sc;\012sub underscore by underscore.sc;\012sub guillemetleft by guillemetleft.sc;\012sub guillemetright by guillemetright.sc;\012sub quotedbl by quotedbl.sc;\012sub quotesingle by quotesingle.sc;\012sub at by at.sc;\012sub ampersand by ampersand.sc;\012sub paragraph by paragraph.sc;\012sub section by section.sc;\012sub copyright by copyright.sc;\012sub registered by registered.sc;\012sub degree by degree.sc;\012sub bar by bar.sc;\012sub brokenbar by brokenbar.sc;\012sub cent by cent.sc;\012sub currency by currency.sc;\012sub dollar by dollar.sc;\012sub sterling by sterling.sc;\012sub yen by yen.sc;\012sub plus by plus.sc;\012sub multiply by multiply.sc;\012sub divide by divide.sc;\012sub equal by equal.sc;\012sub greater by greater.sc;\012sub less by less.sc;\012sub plusminus by plusminus.sc;\012sub asciitilde by asciitilde.sc;\012sub logicalnot by logicalnot.sc;\012sub asciicircum by asciicircum.sc;\012sub percent by percent.sc;\012sub dieresiscomb by dieresiscomb.sc;\012sub dotaccentcomb by dotaccentcomb.sc;\012sub gravecomb by gravecomb.sc;\012sub acutecomb by acutecomb.sc;\012sub hungarumlautcomb by hungarumlautcomb.sc;\012sub circumflexcomb by circumflexcomb.sc;\012sub caroncomb by caroncomb.sc;\012sub brevecomb by brevecomb.sc;\012sub ringcomb by ringcomb.sc;\012sub tildecomb by tildecomb.sc;\012sub macroncomb by macroncomb.sc;\012sub hookabovecomb by hookabovecomb.sc;\012sub dieresis by dieresis.sc;\012sub grave by grave.sc;\012sub acute by acute.sc;\012sub macron by macron.sc;\012sub breveinvertedcomb by breveinvertedcomb.sc;\012sub commaturnedabovecomb by commaturnedabovecomb.sc;\012sub commaabovecomb by commaabovecomb.sc;\012sub commareversedabovecomb by commareversedabovecomb.sc;\012sub commaaboverightcomb by commaaboverightcomb.sc;\012sub cedillacomb by cedillacomb.sc;\012sub perispomenicomb by perispomenicomb.sc;\012sub ypogegrammenicomb by ypogegrammenicomb.sc;\012";
+name = smcp;
+},
+{
+automatic = 1;
+code = "sub f f b by f_f_b;\012sub f f h by f_f_h;\012sub f f j by f_f_j;\012sub f f k by f_f_k;\012sub f f t by f_f_t;\012sub longs longs b by longs_longs_b;\012sub longs longs h by longs_longs_h;\012sub longs longs i by longs_longs_i;\012sub longs longs j by longs_longs_j;\012sub longs longs k by longs_longs_k;\012sub longs longs l by longs_longs_l;\012sub longs longs t by longs_longs_t;\012sub Q y by Q_y;\012sub T h by T_h;\012sub c h by c_h;\012sub c k by c_k;\012sub c t by c_t;\012sub f b by f_b;\012sub f.long f.long by f_f.long;\012sub f.short f.short by f_f.short;\012sub f h by f_h;\012sub f j by f_j;\012sub f k by f_k;\012sub f t by f_t;\012sub longs b by longs_b;\012sub longs h by longs_h;\012sub longs i by longs_i;\012sub longs j by longs_j;\012sub longs k by longs_k;\012sub longs l by longs_l;\012sub longs longs by longs_longs;\012sub longs.long longs.long by longs_longs.long;\012sub longs.short longs.short by longs_longs.short;\012sub longs s by longs_s;\012sub longs t by longs_t;\012sub q et by q_et;\012sub s t by s_t;\012sub t t by t_t;\012";
+name = dlig;
+},
+{
+automatic = 1;
+code = "sub f f i by f_f_i;\012sub f f l by f_f_l;\012sub f f by f_f;\012sub f i by f_i;\012sub f l by f_l;\012";
+name = liga;
+}
+);
+fontMaster = (
+{
+alignmentZones = (
+"{700, 5}",
+"{650, 14}",
+"{616, 14}",
+"{450, 14}",
+"{400, 30}",
+"{268, 19}",
+"{0, -22}",
+"{-167, -14}",
+"{-285, -5}"
+);
+ascender = 710;
+capHeight = 650;
+customParameters = (
+{
+name = "Master Icon Glyph Name";
+value = "peep-shavian";
+}
+);
+descender = -290;
+horizontalStems = (
+41,
+50
+);
+id = "C031F9FA-A6EF-4931-8223-9B74B76ACA31";
+verticalStems = (
+70,
+80
+);
+weightValue = 400;
+widthValue = 5;
+xHeight = 410;
+},
+{
+alignmentZones = (
+"{700, 5}",
+"{616, 14}",
+"{616, 14}",
+"{450, 14}",
+"{400, 30}",
+"{268, 19}",
+"{0, -22}",
+"{-167, -14}",
+"{-285, -5}"
+);
+ascender = 710;
+capHeight = 664;
+custom = Italic;
+customValue = 1;
+customParameters = (
+{
+name = "Master Icon Glyph Name";
+value = "peep-shavian";
+}
+);
+descender = -290;
+horizontalStems = (
+41,
+50
+);
+id = m002;
+italicAngle = 17.2;
+verticalStems = (
+70,
+80
+);
+weightValue = 400;
+widthValue = 5;
+xHeight = 400;
+}
+);
+instances = (
+{
+interpolationWeight = 400;
+interpolationWidth = 5;
+instanceInterpolations = {
+"C031F9FA-A6EF-4931-8223-9B74B76ACA31" = 1;
+};
+name = Regular;
+},
+{
+interpolationCustom = 1;
+interpolationWeight = 400;
+interpolationWidth = 5;
+instanceInterpolations = {
+m002 = 1;
+};
+name = Italic;
+}
+);
+kerning = {
+"C031F9FA-A6EF-4931-8223-9B74B76ACA31" = {
+"@MMK_L_A" = {
+"@MMK_R_C" = -60;
+"@MMK_R_T" = -95;
+"@MMK_R_T.sc" = -35;
+"@MMK_R_V" = -160;
+"@MMK_R_V.sc" = -70;
+"@MMK_R_Y" = -75;
+"@MMK_R_quoteright" = -45;
+"@MMK_R_ringhalfright" = -80;
+"@MMK_R_v" = -70;
+"@MMK_R_y" = -70;
+};
+"@MMK_L_A.sc" = {
+"@MMK_R_C.sc" = -25;
+"@MMK_R_T.sc" = -40;
+"@MMK_R_U.sc" = -10;
+"@MMK_R_V.sc" = -65;
+"@MMK_R_quoteright" = -35;
+};
+"@MMK_L_C.sc" = {
+"@MMK_R_C.sc" = -15;
+};
+"@MMK_L_D" = {
+"@MMK_R_A" = -95;
+"@MMK_R_T" = -30;
+"@MMK_R_V" = -50;
+"@MMK_R_Y" = -25;
+"@MMK_R_a" = -10;
+"@MMK_R_eth" = -10;
+"@MMK_R_o" = -10;
+};
+"@MMK_L_D.sc" = {
+"@MMK_R_A.sc" = -25;
+"@MMK_R_Agrave.sc" = -25;
+"@MMK_R_V.sc" = -25;
+"@MMK_R_Y.sc" = -15;
+};
+"@MMK_L_E" = {
+"@MMK_R_a" = -25;
+"@MMK_R_eth" = -25;
+"@MMK_R_j.dotless" = -10;
+"@MMK_R_m" = -10;
+"@MMK_R_o" = -25;
+"@MMK_R_t" = -20;
+"@MMK_R_v" = -30;
+"@MMK_R_y" = -30;
+};
+"@MMK_L_F" = {
+"@MMK_R_A" = -75;
+"@MMK_R_A.sc" = -85;
+"@MMK_R_Agrave.sc" = -85;
+"@MMK_R_a" = -30;
+"@MMK_R_eth" = -30;
+"@MMK_R_j.dotless" = -40;
+"@MMK_R_m" = -40;
+"@MMK_R_o" = -30;
+"@MMK_R_t" = -20;
+"@MMK_R_v" = -30;
+"@MMK_R_y" = -30;
+};
+"@MMK_L_F.sc" = {
+"@MMK_R_A.sc" = -45;
+"@MMK_R_Agrave.sc" = -45;
+};
+"@MMK_L_Gamma" = {
+"@MMK_R_micro" = -100;
+};
+"@MMK_L_Ge-cy" = {
+"@MMK_R_a-cy" = -130;
+"@MMK_R_che-cy" = -115;
+"@MMK_R_de-cy" = -140;
+"@MMK_R_ef-cy" = -70;
+"@MMK_R_te-cy" = -130;
+"@MMK_R_u-cy" = -115;
+"@MMK_R_ve-cy" = -100;
+"@MMK_R_zhe-cy" = -105;
+};
+"@MMK_L_L" = {
+"@MMK_R_T" = -120;
+"@MMK_R_quoteright" = -55;
+"@MMK_R_v" = -50;
+"@MMK_R_y" = -50;
+};
+"@MMK_L_L.sc" = {
+"@MMK_R_T.sc" = -75;
+"@MMK_R_V.sc" = -60;
+"@MMK_R_Y.sc" = -40;
+"@MMK_R_quoteright" = -60;
+};
+"@MMK_L_M" = {
+"@MMK_R_a" = -20;
+"@MMK_R_eth" = -20;
+"@MMK_R_j.dotless" = -10;
+"@MMK_R_m" = -10;
+"@MMK_R_o" = -20;
+"@MMK_R_t" = -40;
+"@MMK_R_v" = -40;
+"@MMK_R_y" = -40;
+};
+"@MMK_L_P" = {
+"@MMK_R_A" = -100;
+"@MMK_R_A.sc" = -120;
+"@MMK_R_Agrave.sc" = -120;
+"@MMK_R_C.sc" = -40;
+"@MMK_R_a" = -50;
+"@MMK_R_comma" = -75;
+"@MMK_R_eth" = -50;
+"@MMK_R_o" = -50;
+};
+"@MMK_L_R" = {
+"@MMK_R_A" = 40;
+"@MMK_R_C" = -60;
+"@MMK_R_T" = -100;
+"@MMK_R_V" = -115;
+"@MMK_R_Y" = -80;
+};
+"@MMK_L_R.sc" = {
+"@MMK_R_A.sc" = 30;
+"@MMK_R_Agrave.sc" = 30;
+"@MMK_R_C.sc" = -30;
+"@MMK_R_T.sc" = -40;
+"@MMK_R_V.sc" = -60;
+"@MMK_R_Y.sc" = -30;
+};
+"@MMK_L_T" = {
+"@MMK_R_A" = -85;
+"@MMK_R_A.sc" = -60;
+"@MMK_R_B.sc" = -90;
+"@MMK_R_C" = -30;
+"@MMK_R_C.sc" = -135;
+"@MMK_R_U.sc" = -90;
+"@MMK_R_V" = 40;
+"@MMK_R_a" = -105;
+"@MMK_R_aacute" = -95;
+"@MMK_R_abreve" = -10;
+"@MMK_R_acircumflex" = -25;
+"@MMK_R_acircumflexacute" = -25;
+"@MMK_R_acircumflexgrave" = 35;
+"@MMK_R_adotaccent" = -60;
+"@MMK_R_ahookabove" = -20;
+"@MMK_R_aring" = -25;
+"@MMK_R_atilde" = -10;
+"@MMK_R_cacute" = -105;
+"@MMK_R_ccaron" = -49;
+"@MMK_R_ccircumflex" = -59;
+"@MMK_R_cdotaccent" = -105;
+"@MMK_R_colon" = -75;
+"@MMK_R_comma" = -75;
+"@MMK_R_eacute" = -105;
+"@MMK_R_ebreve" = -30;
+"@MMK_R_ecaron" = -30;
+"@MMK_R_ecircumflex" = -40;
+"@MMK_R_ecircumflexgrave" = 35;
+"@MMK_R_edieresis" = -10;
+"@MMK_R_edotaccent" = -90;
+"@MMK_R_egrave" = -10;
+"@MMK_R_ehookabove" = -40;
+"@MMK_R_emacron" = -10;
+"@MMK_R_eth" = -5;
+"@MMK_R_etilde" = -30;
+"@MMK_R_gacute" = -5;
+"@MMK_R_gbreve" = -25;
+"@MMK_R_gcaron" = -25;
+"@MMK_R_gcircumflex" = -35;
+"@MMK_R_gcommaaccent" = -50;
+"@MMK_R_gdotaccent" = -85;
+"@MMK_R_gmacron" = -5;
+"@MMK_R_iacute" = -45;
+"@MMK_R_ibreve" = 50;
+"@MMK_R_icaron" = 40;
+"@MMK_R_icircumflex" = 35;
+"@MMK_R_idieresis" = 65;
+"@MMK_R_igrave" = 65;
+"@MMK_R_imacron" = 60;
+"@MMK_R_itilde" = 40;
+"@MMK_R_j.dotless" = -90;
+"@MMK_R_jcircumflex" = 50;
+"@MMK_R_m" = -90;
+"@MMK_R_nacute" = -90;
+"@MMK_R_ncaron" = -77;
+"@MMK_R_ndotaccent" = -90;
+"@MMK_R_ngrave" = -85;
+"@MMK_R_ntilde" = -77;
+"@MMK_R_o" = -105;
+"@MMK_R_oacute" = -105;
+"@MMK_R_obreve" = -65;
+"@MMK_R_ocaron" = -65;
+"@MMK_R_ocircumflex" = -75;
+"@MMK_R_ocircumflexgrave" = 20;
+"@MMK_R_ocircumflextilde" = -10;
+"@MMK_R_odieresis" = -45;
+"@MMK_R_odotaccent" = -105;
+"@MMK_R_ograve" = -45;
+"@MMK_R_ohookabove" = -75;
+"@MMK_R_ohungarumlaut" = -90;
+"@MMK_R_omacron" = -45;
+"@MMK_R_otilde" = -65;
+"@MMK_R_pacute" = -90;
+"@MMK_R_pdotaccent" = -90;
+"@MMK_R_racute" = -90;
+"@MMK_R_rcaron" = -10;
+"@MMK_R_rdotaccent" = -65;
+"@MMK_R_sacute" = -90;
+"@MMK_R_scircumflex" = -20;
+"@MMK_R_sdotaccent" = -55;
+"@MMK_R_t" = -100;
+"@MMK_R_tdotaccent" = -20;
+"@MMK_R_uacute" = -90;
+"@MMK_R_ubreve" = -70;
+"@MMK_R_ucaron" = -70;
+"@MMK_R_ucircumflex" = -80;
+"@MMK_R_udieresis" = -50;
+"@MMK_R_ugrave" = -50;
+"@MMK_R_uhookabove" = -80;
+"@MMK_R_uhungarumlaut" = -90;
+"@MMK_R_umacron" = -50;
+"@MMK_R_uring" = -90;
+"@MMK_R_utilde" = -70;
+"@MMK_R_v" = -100;
+"@MMK_R_vtilde" = -37;
+"@MMK_R_xdieresis" = -34;
+"@MMK_R_xdotaccent" = -100;
+"@MMK_R_y" = -100;
+"@MMK_R_ycircumflex" = -43;
+"@MMK_R_ydieresis" = -33;
+"@MMK_R_ydotaccent" = -100;
+"@MMK_R_ygrave" = -33;
+"@MMK_R_ymacron" = -33;
+"@MMK_R_yring" = -73;
+"@MMK_R_ytilde" = -53;
+"@MMK_R_zacute" = -95;
+"@MMK_R_zcaron" = -20;
+"@MMK_R_zcircumflex" = -30;
+"@MMK_R_zdotaccent" = -80;
+};
+"@MMK_L_T.sc" = {
+"@MMK_R_A.sc" = -30;
+"@MMK_R_Agrave.sc" = -30;
+"@MMK_R_C.sc" = -15;
+"@MMK_R_comma" = -120;
+};
+"@MMK_L_Tau" = {
+"@MMK_R_micro" = -90;
+};
+"@MMK_L_Te-cy" = {
+"@MMK_R_a-cy" = -125;
+"@MMK_R_che-cy" = -110;
+"@MMK_R_de-cy" = -135;
+"@MMK_R_ef-cy" = -65;
+"@MMK_R_te-cy" = -130;
+"@MMK_R_u-cy" = -110;
+"@MMK_R_ve-cy" = -95;
+"@MMK_R_zhe-cy" = -100;
+};
+"@MMK_L_U.sc" = {
+"@MMK_R_A.sc" = -10;
+"@MMK_R_Agrave.sc" = -10;
+};
+"@MMK_L_Upsilontonos" = {
+"@MMK_R_micro" = -50;
+};
+"@MMK_L_V" = {
+"@MMK_R_A" = -150;
+"@MMK_R_A.sc" = -130;
+"@MMK_R_B.sc" = -50;
+"@MMK_R_C" = -70;
+"@MMK_R_C.sc" = -85;
+"@MMK_R_T.sc" = -80;
+"@MMK_R_U.sc" = -50;
+"@MMK_R_V.sc" = -80;
+"@MMK_R_X.sc" = -50;
+"@MMK_R_Y.sc" = -70;
+"@MMK_R_a" = -100;
+"@MMK_R_aacute" = -100;
+"@MMK_R_acircumflex" = -60;
+"@MMK_R_acircumflexacute" = -60;
+"@MMK_R_acircumflexgrave" = 40;
+"@MMK_R_adieresis" = -20;
+"@MMK_R_adotaccent" = -90;
+"@MMK_R_ahookabove" = -5;
+"@MMK_R_amacron" = -65;
+"@MMK_R_aring" = -45;
+"@MMK_R_atilde" = -70;
+"@MMK_R_cacute" = -100;
+"@MMK_R_ccaron" = -44;
+"@MMK_R_ccircumflex" = -100;
+"@MMK_R_cdotaccent" = -100;
+"@MMK_R_colon" = -100;
+"@MMK_R_comma" = -100;
+"@MMK_R_eacute" = -100;
+"@MMK_R_ebreve" = -30;
+"@MMK_R_ecaron" = -25;
+"@MMK_R_ecircumflex" = -80;
+"@MMK_R_ecircumflexgrave" = 40;
+"@MMK_R_edieresis" = -40;
+"@MMK_R_edotaccent" = -100;
+"@MMK_R_ehookabove" = -25;
+"@MMK_R_emacron" = -75;
+"@MMK_R_eth" = -25;
+"@MMK_R_etilde" = -90;
+"@MMK_R_gacute" = -100;
+"@MMK_R_gbreve" = -25;
+"@MMK_R_gcaron" = -20;
+"@MMK_R_gcircumflex" = -75;
+"@MMK_R_gcommaaccent" = -65;
+"@MMK_R_gdotaccent" = -100;
+"@MMK_R_gmacron" = -70;
+"@MMK_R_iacute" = -55;
+"@MMK_R_ibreve" = 50;
+"@MMK_R_icaron" = 55;
+"@MMK_R_idieresis" = 25;
+"@MMK_R_igrave" = 65;
+"@MMK_R_j.dotless" = -90;
+"@MMK_R_jcaron" = 70;
+"@MMK_R_m" = -90;
+"@MMK_R_nacute" = -90;
+"@MMK_R_ncaron" = -72;
+"@MMK_R_ndotaccent" = -90;
+"@MMK_R_ngrave" = -65;
+"@MMK_R_ntilde" = -90;
+"@MMK_R_o" = -100;
+"@MMK_R_oacute" = -100;
+"@MMK_R_obreve" = -65;
+"@MMK_R_ocaron" = -65;
+"@MMK_R_ocircumflex" = -75;
+"@MMK_R_ocircumflexgrave" = 20;
+"@MMK_R_ocircumflextilde" = -30;
+"@MMK_R_odieresis" = -45;
+"@MMK_R_odotaccent" = -100;
+"@MMK_R_ograve" = -45;
+"@MMK_R_ohookabove" = -75;
+"@MMK_R_ohungarumlaut" = -100;
+"@MMK_R_omacron" = -45;
+"@MMK_R_otilde" = -65;
+"@MMK_R_pacute" = -90;
+"@MMK_R_pdotaccent" = -90;
+"@MMK_R_racute" = -90;
+"@MMK_R_rdotaccent" = -90;
+"@MMK_R_sacute" = -100;
+"@MMK_R_scircumflex" = -60;
+"@MMK_R_sdotaccent" = -100;
+"@MMK_R_slash" = -115;
+"@MMK_R_t" = -80;
+"@MMK_R_tdotaccent" = -55;
+"@MMK_R_uacute" = -90;
+"@MMK_R_ubreve" = -70;
+"@MMK_R_ucaron" = -45;
+"@MMK_R_ucircumflex" = -90;
+"@MMK_R_udieresis" = -70;
+"@MMK_R_ugrave" = -35;
+"@MMK_R_uhookabove" = -60;
+"@MMK_R_uhungarumlaut" = -90;
+"@MMK_R_umacron" = -80;
+"@MMK_R_uring" = -90;
+"@MMK_R_utilde" = -90;
+"@MMK_R_v" = -100;
+"@MMK_R_vtilde" = -100;
+"@MMK_R_xdieresis" = -64;
+"@MMK_R_xdotaccent" = -100;
+"@MMK_R_y" = -100;
+"@MMK_R_yacute" = -100;
+"@MMK_R_ycircumflex" = -100;
+"@MMK_R_ydieresis" = -63;
+"@MMK_R_ydotaccent" = -100;
+"@MMK_R_ygrave" = -25;
+"@MMK_R_yhookabove" = -55;
+"@MMK_R_ymacron" = -100;
+"@MMK_R_yring" = -85;
+"@MMK_R_ytilde" = -100;
+"@MMK_R_zacute" = -100;
+"@MMK_R_zcaron" = -15;
+"@MMK_R_zcircumflex" = -75;
+"@MMK_R_zdotaccent" = -100;
+};
+"@MMK_L_V.sc" = {
+"@MMK_R_A.sc" = -65;
+"@MMK_R_Agrave.sc" = -65;
+"@MMK_R_C.sc" = -25;
+"@MMK_R_comma" = -80;
+};
+"@MMK_L_Y" = {
+"@MMK_R_A" = -50;
+"@MMK_R_A.sc" = -90;
+"@MMK_R_B" = 60;
+"@MMK_R_B.sc" = -50;
+"@MMK_R_C" = -25;
+"@MMK_R_C.sc" = -85;
+"@MMK_R_T" = 40;
+"@MMK_R_T.sc" = -65;
+"@MMK_R_U.sc" = -50;
+"@MMK_R_V.sc" = -65;
+"@MMK_R_a" = -100;
+"@MMK_R_colon" = -80;
+"@MMK_R_comma" = -80;
+"@MMK_R_eth" = -5;
+"@MMK_R_j.dotless" = -60;
+"@MMK_R_m" = -60;
+"@MMK_R_o" = -100;
+"@MMK_R_t" = -80;
+"@MMK_R_v" = -80;
+"@MMK_R_y" = -80;
+};
+"@MMK_L_Y.sc" = {
+"@MMK_R_C.sc" = -15;
+};
+"@MMK_L_a" = {
+"@MMK_R_T" = -120;
+"@MMK_R_ringhalfright" = -45;
+"@MMK_R_v" = -10;
+"@MMK_R_y" = -10;
+};
+"@MMK_L_ado" = {
+"@MMK_R_ado" = -80;
+"@MMK_R_air" = -50;
+"@MMK_R_ash" = -80;
+"@MMK_R_dead" = 20;
+"@MMK_R_egg" = 10;
+"@MMK_R_err" = 20;
+"@MMK_R_gag" = -30;
+"@MMK_R_ice" = 30;
+"@MMK_R_if" = 20;
+"@MMK_R_loll" = -30;
+"@MMK_R_measure" = 20;
+"@MMK_R_oak" = -20;
+"@MMK_R_oil" = 30;
+"@MMK_R_on" = 30;
+"@MMK_R_ooze" = -50;
+"@MMK_R_or" = 20;
+"@MMK_R_peep" = -80;
+"@MMK_R_roar" = 30;
+"@MMK_R_so" = -30;
+"@MMK_R_tot" = 30;
+"@MMK_R_up" = 30;
+"@MMK_R_vow" = -80;
+"@MMK_R_woe" = -30;
+"@MMK_R_wool" = 20;
+"@MMK_R_zoo" = 20;
+};
+"@MMK_L_age" = {
+"@MMK_R_ado" = -50;
+"@MMK_R_loll" = -30;
+"@MMK_R_on" = 30;
+"@MMK_R_peep" = -50;
+"@MMK_R_tot" = 30;
+"@MMK_R_vow" = -80;
+"@MMK_R_zoo" = 20;
+};
+"@MMK_L_ah" = {
+"@MMK_R_ado" = -50;
+"@MMK_R_ash" = -50;
+"@MMK_R_on" = 20;
+"@MMK_R_so" = -50;
+"@MMK_R_vow" = -80;
+};
+"@MMK_L_ash" = {
+"@MMK_R_ado" = -60;
+"@MMK_R_ash" = -50;
+"@MMK_R_err" = 20;
+"@MMK_R_gag" = -30;
+"@MMK_R_kick" = -10;
+"@MMK_R_loll" = -20;
+"@MMK_R_oak" = -10;
+"@MMK_R_oil" = 20;
+"@MMK_R_on" = 20;
+"@MMK_R_or" = 20;
+"@MMK_R_out" = 20;
+"@MMK_R_peep" = -50;
+"@MMK_R_roar" = 20;
+"@MMK_R_tot" = 10;
+"@MMK_R_vow" = -80;
+"@MMK_R_zoo" = 20;
+};
+"@MMK_L_awe" = {
+"@MMK_R_loll" = -30;
+"@MMK_R_tot" = -30;
+"@MMK_R_vow" = -30;
+"@MMK_R_zoo" = -20;
+};
+"@MMK_L_b" = {
+"@MMK_R_T" = -140;
+"@MMK_R_V" = -100;
+"@MMK_R_Y" = -100;
+"@MMK_R_v" = -15;
+"@MMK_R_y" = -15;
+};
+"@MMK_L_bib" = {
+"@MMK_R_ado" = -80;
+"@MMK_R_air" = -50;
+"@MMK_R_are" = -30;
+"@MMK_R_awe" = -50;
+"@MMK_R_eat" = -50;
+"@MMK_R_egg" = -60;
+"@MMK_R_err" = -50;
+"@MMK_R_gag" = 30;
+"@MMK_R_ice" = -30;
+"@MMK_R_if" = -30;
+"@MMK_R_loll" = -50;
+"@MMK_R_measure" = -50;
+"@MMK_R_oak" = -50;
+"@MMK_R_oil" = -30;
+"@MMK_R_on" = -50;
+"@MMK_R_ooze" = -30;
+"@MMK_R_or" = -50;
+"@MMK_R_out" = -30;
+"@MMK_R_parenright" = 50;
+"@MMK_R_peep" = -80;
+"@MMK_R_roar" = -30;
+"@MMK_R_so" = -30;
+"@MMK_R_sure" = -30;
+"@MMK_R_tot" = -50;
+"@MMK_R_up" = -50;
+"@MMK_R_vow" = 40;
+"@MMK_R_woe" = 250;
+"@MMK_R_wool" = -50;
+"@MMK_R_yea" = -80;
+space = 60;
+};
+"@MMK_L_comma" = {
+"@MMK_R_T" = -75;
+"@MMK_R_T.sc" = -120;
+"@MMK_R_V" = -100;
+"@MMK_R_Y" = -100;
+"@MMK_R_v" = -60;
+"@MMK_R_y" = -50;
+};
+"@MMK_L_d" = {
+"@MMK_R_quoteright" = -15;
+};
+"@MMK_L_dead" = {
+"@MMK_R_ado" = 10;
+"@MMK_R_ah" = 20;
+"@MMK_R_ash" = 30;
+"@MMK_R_egg" = -50;
+"@MMK_R_ooze" = 20;
+"@MMK_R_peep" = -70;
+"@MMK_R_roar" = 20;
+"@MMK_R_vow" = -50;
+"@MMK_R_woe" = 30;
+"@MMK_R_yea" = -50;
+"@MMK_R_zoo" = -30;
+};
+"@MMK_L_ear" = {
+"@MMK_R_ado" = -30;
+"@MMK_R_ash" = -20;
+"@MMK_R_egg" = -20;
+"@MMK_R_gag" = -30;
+"@MMK_R_hung" = -30;
+"@MMK_R_loll" = -20;
+"@MMK_R_measure" = -30;
+"@MMK_R_oak" = -20;
+"@MMK_R_on" = -30;
+"@MMK_R_ooze" = -30;
+"@MMK_R_peep" = -80;
+"@MMK_R_so" = -30;
+"@MMK_R_tot" = -30;
+"@MMK_R_up" = -30;
+"@MMK_R_vow" = -50;
+"@MMK_R_yea" = -50;
+"@MMK_R_zoo" = -20;
+};
+"@MMK_L_eat" = {
+"@MMK_R_ado" = -20;
+"@MMK_R_dead" = -20;
+"@MMK_R_oak" = -20;
+"@MMK_R_on" = -30;
+"@MMK_R_or" = -30;
+"@MMK_R_peep" = -50;
+"@MMK_R_tot" = -30;
+"@MMK_R_vow" = -30;
+"@MMK_R_yea" = -30;
+};
+"@MMK_L_egg" = {
+"@MMK_R_ash" = 20;
+"@MMK_R_dead" = -20;
+"@MMK_R_egg" = -50;
+"@MMK_R_kick" = -30;
+"@MMK_R_loll" = -20;
+"@MMK_R_measure" = -60;
+"@MMK_R_oak" = -20;
+"@MMK_R_on" = -60;
+"@MMK_R_peep" = -80;
+"@MMK_R_roar" = 20;
+"@MMK_R_so" = 20;
+"@MMK_R_they" = 20;
+"@MMK_R_tot" = -50;
+"@MMK_R_vow" = -20;
+"@MMK_R_yea" = -50;
+};
+"@MMK_L_esh" = {
+"@MMK_R_abreve" = 80;
+"@MMK_R_acircumflexacute" = 80;
+"@MMK_R_acircumflexgrave" = 80;
+"@MMK_R_ahookabove" = 80;
+"@MMK_R_aring" = 80;
+"@MMK_R_b" = 80;
+"@MMK_R_ccaron" = 80;
+"@MMK_R_ebreve" = 80;
+"@MMK_R_ecaron" = 80;
+"@MMK_R_ecircumflexgrave" = 80;
+"@MMK_R_edieresis" = 80;
+"@MMK_R_egrave" = 80;
+"@MMK_R_ehookabove" = 80;
+"@MMK_R_eth" = 80;
+"@MMK_R_gbreve" = 80;
+"@MMK_R_germandbls" = 80;
+"@MMK_R_i" = 55;
+"@MMK_R_iacute" = 80;
+"@MMK_R_ibreve" = 80;
+"@MMK_R_icircumflex" = 80;
+"@MMK_R_idieresis" = 80;
+"@MMK_R_igrave" = 80;
+"@MMK_R_imacron" = 80;
+"@MMK_R_itilde" = 80;
+"@MMK_R_jcircumflex" = 80;
+"@MMK_R_ocircumflexgrave" = 80;
+"@MMK_R_ocircumflextilde" = 80;
+"@MMK_R_ograve" = 80;
+"@MMK_R_ohookabove" = 80;
+"@MMK_R_rcaron" = 80;
+"@MMK_R_scircumflex" = 80;
+"@MMK_R_tdotaccent" = 80;
+"@MMK_R_ugrave" = 80;
+"@MMK_R_uhookabove" = 80;
+"@MMK_R_xdieresis" = 80;
+"@MMK_R_yhookabove" = 80;
+"@MMK_R_zcaron" = 80;
+};
+"@MMK_L_f" = {
+"@MMK_R_a" = -25;
+"@MMK_R_aacute" = -25;
+"@MMK_R_abreve" = 70;
+"@MMK_R_acircumflexacute" = 70;
+"@MMK_R_acircumflexgrave" = 70;
+"@MMK_R_ahookabove" = 70;
+"@MMK_R_aring" = 70;
+"@MMK_R_b" = 70;
+"@MMK_R_ccaron" = 70;
+"@MMK_R_ebreve" = 70;
+"@MMK_R_ecaron" = 70;
+"@MMK_R_ecircumflexgrave" = 70;
+"@MMK_R_edieresis" = 70;
+"@MMK_R_egrave" = 70;
+"@MMK_R_ehookabove" = 70;
+"@MMK_R_eth" = 70;
+"@MMK_R_gbreve" = 70;
+"@MMK_R_gcommaaccent" = 15;
+"@MMK_R_germandbls" = 70;
+"@MMK_R_i" = 70;
+"@MMK_R_iacute" = 70;
+"@MMK_R_ibreve" = 70;
+"@MMK_R_icircumflex" = 70;
+"@MMK_R_idieresis" = 70;
+"@MMK_R_igrave" = 70;
+"@MMK_R_imacron" = 70;
+"@MMK_R_itilde" = 70;
+"@MMK_R_jcircumflex" = 70;
+"@MMK_R_ncaron" = 20;
+"@MMK_R_o" = -25;
+"@MMK_R_ocaron" = 20;
+"@MMK_R_ocircumflexgrave" = 70;
+"@MMK_R_ocircumflextilde" = 70;
+"@MMK_R_ograve" = 70;
+"@MMK_R_ohookabove" = 70;
+"@MMK_R_on" = -80;
+"@MMK_R_rcaron" = 70;
+"@MMK_R_ringhalfright" = 120;
+"@MMK_R_scircumflex" = 20;
+"@MMK_R_tdotaccent" = 70;
+"@MMK_R_ugrave" = 70;
+"@MMK_R_uhookabove" = 70;
+"@MMK_R_xdieresis" = 20;
+"@MMK_R_yhookabove" = 70;
+"@MMK_R_zcaron" = 70;
+};
+"@MMK_L_f._i" = {
+"@MMK_R_j.dotless" = 19;
+};
+"@MMK_L_f_f.short" = {
+"@MMK_R_adieresis" = -10;
+"@MMK_R_iacute" = 16;
+"@MMK_R_icaron" = 60;
+"@MMK_R_igrave" = 60;
+"@MMK_R_jcaron" = 75;
+};
+"@MMK_L_fee" = {
+"@MMK_R_ado" = -70;
+"@MMK_R_air" = -20;
+"@MMK_R_ash" = -50;
+"@MMK_R_awe" = 20;
+"@MMK_R_egg" = -10;
+"@MMK_R_gag" = -20;
+"@MMK_R_ice" = 20;
+"@MMK_R_kick" = -20;
+"@MMK_R_loll" = -20;
+"@MMK_R_oil" = 20;
+"@MMK_R_ooze" = -50;
+"@MMK_R_peep" = 50;
+"@MMK_R_tot" = 20;
+"@MMK_R_up" = 20;
+"@MMK_R_vow" = -50;
+"@MMK_R_wool" = 20;
+"@MMK_R_yea" = 60;
+"@MMK_R_zoo" = 20;
+};
+"@MMK_L_h" = {
+"@MMK_R_v" = -16;
+"@MMK_R_y" = -16;
+};
+"@MMK_L_hung" = {
+"@MMK_R_ash" = 20;
+"@MMK_R_egg" = -20;
+"@MMK_R_gag" = -30;
+"@MMK_R_on" = -20;
+"@MMK_R_vow" = -50;
+"@MMK_R_yea" = -30;
+};
+"@MMK_L_if" = {
+"@MMK_R_ado" = -30;
+"@MMK_R_eat" = -20;
+"@MMK_R_egg" = -30;
+"@MMK_R_err" = -20;
+"@MMK_R_gag" = -30;
+"@MMK_R_loll" = -20;
+"@MMK_R_measure" = -20;
+"@MMK_R_oak" = -20;
+"@MMK_R_on" = -30;
+"@MMK_R_peep" = -50;
+"@MMK_R_so" = -20;
+"@MMK_R_tot" = -20;
+"@MMK_R_vow" = -30;
+"@MMK_R_wool" = -20;
+"@MMK_R_yea" = -30;
+};
+"@MMK_L_kick" = {
+"@MMK_R_are" = 20;
+"@MMK_R_ash" = 20;
+"@MMK_R_dead" = 20;
+"@MMK_R_egg" = 10;
+"@MMK_R_err" = 20;
+"@MMK_R_ice" = 20;
+"@MMK_R_if" = 20;
+"@MMK_R_measure" = 30;
+"@MMK_R_oil" = 30;
+"@MMK_R_on" = 30;
+"@MMK_R_ooze" = 20;
+"@MMK_R_or" = 20;
+"@MMK_R_peep" = 30;
+"@MMK_R_roar" = 30;
+"@MMK_R_sure" = 30;
+"@MMK_R_tot" = 20;
+"@MMK_R_up" = 30;
+"@MMK_R_vow" = -30;
+"@MMK_R_woe" = 20;
+"@MMK_R_wool" = 20;
+"@MMK_R_yea" = 60;
+"@MMK_R_zoo" = 30;
+};
+"@MMK_L_loll" = {
+"@MMK_R_air" = 20;
+"@MMK_R_are" = 20;
+"@MMK_R_ash" = 20;
+"@MMK_R_awe" = 30;
+"@MMK_R_dead" = 10;
+"@MMK_R_eat" = 20;
+"@MMK_R_egg" = 10;
+"@MMK_R_err" = 20;
+"@MMK_R_hung" = 20;
+"@MMK_R_ice" = 30;
+"@MMK_R_if" = 20;
+"@MMK_R_measure" = 20;
+"@MMK_R_oil" = 20;
+"@MMK_R_on" = 20;
+"@MMK_R_out" = 20;
+"@MMK_R_roar" = 30;
+"@MMK_R_sure" = 30;
+"@MMK_R_tot" = 20;
+"@MMK_R_up" = 20;
+"@MMK_R_zoo" = 20;
+};
+"@MMK_L_longs" = {
+"@MMK_R_asterisk" = 165;
+"@MMK_R_exclam" = 135;
+"@MMK_R_parenright" = 195;
+"@MMK_R_peep" = -40;
+"@MMK_R_question" = 140;
+"@MMK_R_quoteleft" = 160;
+"@MMK_R_quoteright" = 165;
+};
+"@MMK_L_longshighstroke.short" = {
+"@MMK_R_asterisk" = 125;
+"@MMK_R_exclam" = 95;
+"@MMK_R_parenright" = 150;
+"@MMK_R_question" = 90;
+"@MMK_R_quoteleft" = 110;
+"@MMK_R_quoteright" = 115;
+};
+"@MMK_L_measure" = {
+"@MMK_R_ado" = -30;
+"@MMK_R_egg" = -30;
+"@MMK_R_gag" = -50;
+"@MMK_R_vow" = -50;
+"@MMK_R_wool" = -30;
+"@MMK_R_yea" = -50;
+};
+"@MMK_L_mime" = {
+"@MMK_R_ado" = -10;
+"@MMK_R_ash" = 20;
+"@MMK_R_dead" = -20;
+"@MMK_R_eat" = -40;
+"@MMK_R_egg" = -60;
+"@MMK_R_loll" = -20;
+"@MMK_R_measure" = -100;
+"@MMK_R_oak" = -20;
+"@MMK_R_on" = -50;
+"@MMK_R_peep" = -50;
+"@MMK_R_roar" = 20;
+"@MMK_R_so" = 10;
+"@MMK_R_tot" = -80;
+"@MMK_R_up" = -50;
+"@MMK_R_vow" = -30;
+"@MMK_R_yea" = -80;
+"@MMK_R_zoo" = -30;
+};
+"@MMK_L_oak" = {
+"@MMK_R_ado" = -50;
+"@MMK_R_air" = -20;
+"@MMK_R_ash" = -30;
+"@MMK_R_egg" = -30;
+"@MMK_R_err" = -20;
+"@MMK_R_gag" = -50;
+"@MMK_R_if" = -20;
+"@MMK_R_on" = -20;
+"@MMK_R_ooze" = -50;
+"@MMK_R_out" = 10;
+"@MMK_R_peep" = -80;
+"@MMK_R_so" = -50;
+"@MMK_R_sure" = 20;
+"@MMK_R_tot" = -20;
+"@MMK_R_vow" = -50;
+"@MMK_R_woe" = -20;
+"@MMK_R_wool" = -40;
+"@MMK_R_yea" = -50;
+"@MMK_R_zoo" = -20;
+};
+"@MMK_L_oil" = {
+"@MMK_R_ado" = -30;
+"@MMK_R_gag" = -50;
+"@MMK_R_hung" = -20;
+"@MMK_R_ooze" = -30;
+"@MMK_R_out" = 20;
+"@MMK_R_peep" = -80;
+"@MMK_R_so" = -20;
+"@MMK_R_sure" = 20;
+"@MMK_R_they" = 20;
+"@MMK_R_tot" = -20;
+"@MMK_R_vow" = -50;
+"@MMK_R_yea" = -30;
+};
+"@MMK_L_on" = {
+"@MMK_R_awe" = -20;
+"@MMK_R_gag" = -30;
+"@MMK_R_hung" = -30;
+"@MMK_R_if" = -30;
+"@MMK_R_kick" = -30;
+"@MMK_R_loll" = -50;
+"@MMK_R_measure" = -50;
+"@MMK_R_oak" = -30;
+"@MMK_R_on" = -60;
+"@MMK_R_or" = -50;
+"@MMK_R_peep" = -80;
+"@MMK_R_so" = -20;
+"@MMK_R_sure" = -20;
+"@MMK_R_tot" = -80;
+"@MMK_R_vow" = -60;
+"@MMK_R_yea" = -50;
+"@MMK_R_zoo" = -30;
+"kick_VS1-shavian.liga" = -30;
+};
+"@MMK_L_ooze" = {
+"@MMK_R_ash" = 20;
+"@MMK_R_awe" = -30;
+"@MMK_R_eat" = -50;
+"@MMK_R_egg" = -50;
+"@MMK_R_err" = -50;
+"@MMK_R_loll" = -50;
+"@MMK_R_measure" = -50;
+"@MMK_R_oak" = -30;
+"@MMK_R_on" = -80;
+"@MMK_R_or" = -50;
+"@MMK_R_peep" = -80;
+"@MMK_R_so" = -20;
+"@MMK_R_tot" = -80;
+"@MMK_R_vow" = -30;
+"@MMK_R_wool" = -80;
+"@MMK_R_yea" = -50;
+"@MMK_R_zoo" = -30;
+};
+"@MMK_L_out" = {
+"@MMK_R_air" = 20;
+"@MMK_R_are" = 30;
+"@MMK_R_ash" = 30;
+"@MMK_R_gag" = -20;
+"@MMK_R_peep" = -50;
+};
+"@MMK_L_quoteleft" = {
+"@MMK_R_A" = -130;
+"@MMK_R_yea" = 50;
+};
+"@MMK_L_quoteright" = {
+"@MMK_R_A" = -130;
+"@MMK_R_A.sc" = -120;
+"@MMK_R_Agrave.sc" = -120;
+"@MMK_R_C.sc" = -70;
+"@MMK_R_a" = -90;
+"@MMK_R_j.dotless" = -30;
+"@MMK_R_m" = -30;
+"@MMK_R_o" = -90;
+};
+"@MMK_L_ringhalfright" = {
+"@MMK_R_A" = -70;
+"@MMK_R_a" = -55;
+"@MMK_R_o" = -55;
+};
+"@MMK_L_s" = {
+"@MMK_R_quoteright" = -15;
+};
+"@MMK_L_slash" = {
+"@MMK_R_A" = -110;
+"@MMK_R_five" = -95;
+"@MMK_R_four" = -115;
+"@MMK_R_nine" = -50;
+"@MMK_R_one" = -10;
+"@MMK_R_three" = -40;
+"@MMK_R_two" = -30;
+};
+"@MMK_L_so" = {
+"@MMK_R_ado" = -20;
+"@MMK_R_kick" = 10;
+"@MMK_R_ooze" = -30;
+"@MMK_R_out" = 20;
+"@MMK_R_peep" = -30;
+"@MMK_R_sure" = 20;
+"@MMK_R_tot" = -20;
+"@MMK_R_vow" = -30;
+};
+"@MMK_L_sure" = {
+"@MMK_R_ado" = -20;
+"@MMK_R_air" = 20;
+"@MMK_R_awe" = -30;
+"@MMK_R_eat" = -50;
+"@MMK_R_egg" = -50;
+"@MMK_R_err" = -30;
+"@MMK_R_if" = -20;
+"@MMK_R_measure" = -80;
+"@MMK_R_roar" = 20;
+"@MMK_R_tot" = -80;
+"@MMK_R_up" = -50;
+"@MMK_R_vow" = -30;
+"@MMK_R_wool" = -80;
+"@MMK_R_zoo" = -50;
+};
+"@MMK_L_they" = {
+"@MMK_R_ado" = -30;
+"@MMK_R_roar" = 20;
+"@MMK_R_vow" = -50;
+};
+"@MMK_L_tot" = {
+"@MMK_R_ado" = -20;
+"@MMK_R_eat" = -30;
+"@MMK_R_egg" = -30;
+"@MMK_R_on" = -30;
+"@MMK_R_so" = -20;
+"@MMK_R_vow" = -50;
+"@MMK_R_yea" = 10;
+space = 20;
+};
+"@MMK_L_up" = {
+"@MMK_R_ado" = -80;
+"@MMK_R_ash" = -60;
+"@MMK_R_oak" = -30;
+"@MMK_R_on" = 20;
+"@MMK_R_peep" = -50;
+"@MMK_R_so" = -30;
+"@MMK_R_they" = -30;
+"@MMK_R_tot" = 20;
+"@MMK_R_vow" = -80;
+"@MMK_R_zoo" = 20;
+};
+"@MMK_L_v" = {
+"@MMK_R_A" = -50;
+"@MMK_R_a" = -10;
+"@MMK_R_comma" = -70;
+"@MMK_R_eth" = -10;
+"@MMK_R_o" = -10;
+};
+"@MMK_L_vow" = {
+"@MMK_R_ado" = -50;
+"@MMK_R_air" = -50;
+"@MMK_R_ash" = -50;
+"@MMK_R_awe" = 20;
+"@MMK_R_err" = 20;
+"@MMK_R_gag" = -20;
+"@MMK_R_ice" = 20;
+"@MMK_R_kick" = -30;
+"@MMK_R_loll" = -30;
+"@MMK_R_measure" = 20;
+"@MMK_R_oak" = -20;
+"@MMK_R_oil" = 20;
+"@MMK_R_on" = 30;
+"@MMK_R_ooze" = -80;
+"@MMK_R_roar" = 20;
+"@MMK_R_they" = -30;
+"@MMK_R_tot" = 20;
+"@MMK_R_vow" = -80;
+"@MMK_R_woe" = 50;
+"@MMK_R_wool" = 10;
+"@MMK_R_zoo" = 20;
+};
+"@MMK_L_woe" = {
+"@MMK_R_ado" = -80;
+"@MMK_R_air" = -50;
+"@MMK_R_err" = 20;
+"@MMK_R_gag" = -50;
+"@MMK_R_ice" = 20;
+"@MMK_R_if" = -10;
+"@MMK_R_on" = 20;
+"@MMK_R_or" = 20;
+"@MMK_R_up" = 20;
+"@MMK_R_vow" = -80;
+"@MMK_R_woe" = 30;
+};
+"@MMK_L_wool" = {
+"@MMK_R_ado" = -80;
+"@MMK_R_air" = -50;
+"@MMK_R_are" = -50;
+"@MMK_R_ash" = -80;
+"@MMK_R_err" = 20;
+"@MMK_R_ice" = 20;
+"@MMK_R_kick" = -30;
+"@MMK_R_oak" = -50;
+"@MMK_R_on" = 20;
+"@MMK_R_or" = 20;
+"@MMK_R_peep" = -80;
+"@MMK_R_so" = -30;
+"@MMK_R_tot" = 20;
+"@MMK_R_vow" = -80;
+"@MMK_R_yea" = -20;
+"@MMK_R_zoo" = 20;
+};
+g = {
+"@MMK_R_i" = 25;
+};
+space = {
+"@MMK_R_woe" = 80;
+"@MMK_R_yea" = 80;
+};
+"yea-shavian" = {
+"@MMK_R_egg" = -60;
+"@MMK_R_or" = -40;
+"@MMK_R_up" = -30;
+"@MMK_R_wool" = -80;
+};
+};
+m002 = {
+"@MMK_L_A" = {
+"@MMK_R_C" = -50;
+"@MMK_R_v" = -50;
+};
+"@MMK_L_A.sc" = {
+"@MMK_R_V.sc" = -35;
+"@MMK_R_v.01sc" = -15;
+};
+"@MMK_L_E" = {
+"@MMK_R_a" = -25;
+"@MMK_R_c" = -25;
+"@MMK_R_ccedilla" = -25;
+"@MMK_R_eth" = -25;
+"@MMK_R_m" = -10;
+"@MMK_R_p" = -10;
+"@MMK_R_t" = -20;
+"@MMK_R_v" = -10;
+"@MMK_R_z" = -10;
+};
+"@MMK_L_F" = {
+"@MMK_R_A.sc" = -115;
+"@MMK_R_Agrave.sc" = -115;
+"@MMK_R_T" = 10;
+"@MMK_R_a" = -30;
+"@MMK_R_c" = -30;
+"@MMK_R_ccedilla" = -30;
+"@MMK_R_eth" = -30;
+"@MMK_R_m" = -40;
+"@MMK_R_p" = -40;
+"@MMK_R_t" = -20;
+"@MMK_R_v" = -10;
+"@MMK_R_z" = -40;
+};
+"@MMK_L_F.sc" = {
+"@MMK_R_A.sc" = -75;
+"@MMK_R_Agrave.sc" = -75;
+};
+"@MMK_L_Ge-cy" = {
+"@MMK_R_a-cy" = -130;
+"@MMK_R_che-cy" = -115;
+"@MMK_R_de-cy" = -140;
+"@MMK_R_ef-cy" = -70;
+"@MMK_R_te-cy" = -130;
+"@MMK_R_u-cy" = -115;
+"@MMK_R_ve-cy" = -100;
+"@MMK_R_zhe-cy" = -105;
+};
+"@MMK_L_L" = {
+"@MMK_R_T" = -45;
+"@MMK_R_T.sc" = -35;
+"@MMK_R_Y.sc" = -50;
+"@MMK_R_quoteleft" = -135;
+"@MMK_R_quoteright" = -115;
+"@MMK_R_v" = -30;
+};
+"@MMK_L_L.sc" = {
+"@MMK_R_T.sc" = -20;
+"@MMK_R_Y.sc" = -45;
+"@MMK_R_quoteleft" = -110;
+"@MMK_R_quoteright" = -100;
+};
+"@MMK_L_M" = {
+"@MMK_R_a" = -20;
+"@MMK_R_c" = -20;
+"@MMK_R_ccedilla" = -20;
+"@MMK_R_eth" = -20;
+"@MMK_R_m" = -10;
+"@MMK_R_p" = -10;
+"@MMK_R_t" = -40;
+"@MMK_R_v" = -40;
+"@MMK_R_z" = -10;
+};
+"@MMK_L_N.sc" = {
+"@MMK_R_A.sc" = -50;
+"@MMK_R_Agrave.sc" = -50;
+};
+"@MMK_L_O" = {
+"@MMK_R_A" = -95;
+"@MMK_R_a" = -10;
+"@MMK_R_c" = -10;
+"@MMK_R_ccedilla" = -10;
+"@MMK_R_eth" = -10;
+};
+"@MMK_L_P" = {
+"@MMK_R_A.sc" = -120;
+"@MMK_R_Agrave.sc" = -120;
+"@MMK_R_comma" = -65;
+"@MMK_R_period" = -20;
+};
+"@MMK_L_P.sc" = {
+"@MMK_R_A.sc" = -90;
+"@MMK_R_Agrave.sc" = -90;
+"@MMK_R_comma" = -80;
+"@MMK_R_period" = -65;
+};
+"@MMK_L_Q" = {
+"@MMK_R_A" = -95;
+"@MMK_R_A.sc" = -85;
+"@MMK_R_Agrave.sc" = -85;
+};
+"@MMK_L_T" = {
+"@MMK_R_A" = -180;
+"@MMK_R_A.sc" = -130;
+"@MMK_R_Agrave.sc" = -130;
+"@MMK_R_B.sc" = -20;
+"@MMK_R_Ccedilla" = -60;
+"@MMK_R_T" = 40;
+"@MMK_R_V" = 60;
+"@MMK_R_a" = -135;
+"@MMK_R_aacute" = -135;
+"@MMK_R_abreve" = -80;
+"@MMK_R_acaron" = -80;
+"@MMK_R_acircumflex" = -95;
+"@MMK_R_adieresis" = -55;
+"@MMK_R_adotaccent" = -135;
+"@MMK_R_agrave" = -95;
+"@MMK_R_amacron" = -40;
+"@MMK_R_aring" = -105;
+"@MMK_R_asterisk" = 25;
+"@MMK_R_atilde" = -70;
+"@MMK_R_c" = -135;
+"@MMK_R_ccaron" = -25;
+"@MMK_R_ccedilla" = -135;
+"@MMK_R_cdotaccent" = -60;
+"@MMK_R_comma" = -70;
+"@MMK_R_eacute" = -100;
+"@MMK_R_ebreve" = -10;
+"@MMK_R_ecaron" = -25;
+"@MMK_R_ecircumflex" = -30;
+"@MMK_R_egrave" = -30;
+"@MMK_R_eth" = -20;
+"@MMK_R_gacute" = -65;
+"@MMK_R_gcaron" = -10;
+"@MMK_R_gcommaaccent" = -40;
+"@MMK_R_gdotaccent" = -55;
+"@MMK_R_gmacron" = 10;
+"@MMK_R_iacute" = -30;
+"@MMK_R_ibreve" = 20;
+"@MMK_R_icircumflex" = 15;
+"@MMK_R_idieresis" = 30;
+"@MMK_R_igrave" = 20;
+"@MMK_R_imacron" = 40;
+"@MMK_R_itilde" = 30;
+"@MMK_R_m" = -120;
+"@MMK_R_ncaron" = -100;
+"@MMK_R_ngrave" = -80;
+"@MMK_R_ntilde" = -55;
+"@MMK_R_obreve" = -10;
+"@MMK_R_ocaron" = -25;
+"@MMK_R_ograve" = -30;
+"@MMK_R_p" = -120;
+"@MMK_R_period" = -75;
+"@MMK_R_racute" = -70;
+"@MMK_R_rcaron" = -10;
+"@MMK_R_rdotaccent" = -50;
+"@MMK_R_sacute" = -60;
+"@MMK_R_scircumflex" = 10;
+"@MMK_R_sdotaccent" = -25;
+"@MMK_R_t" = -80;
+"@MMK_R_tdotaccent" = -20;
+"@MMK_R_uacute" = -120;
+"@MMK_R_ubreve" = -80;
+"@MMK_R_ucaron" = -80;
+"@MMK_R_udieresis" = -55;
+"@MMK_R_ugrave" = -120;
+"@MMK_R_umacron" = -60;
+"@MMK_R_uring" = -120;
+"@MMK_R_utilde" = -80;
+"@MMK_R_v" = -80;
+"@MMK_R_v.01sc" = -20;
+"@MMK_R_vtilde" = -20;
+"@MMK_R_xdotaccent" = -60;
+"@MMK_R_yacute" = -80;
+"@MMK_R_ydieresis" = 25;
+"@MMK_R_ydotaccent" = -50;
+"@MMK_R_ymacron" = 25;
+"@MMK_R_yring" = -20;
+"@MMK_R_z" = -120;
+"@MMK_R_zacute" = -70;
+"@MMK_R_zdotaccent" = -40;
+};
+"@MMK_L_T.sc" = {
+"@MMK_R_A.sc" = -50;
+"@MMK_R_Agrave.sc" = -50;
+"@MMK_R_T.sc" = 35;
+"@MMK_R_comma" = -35;
+"@MMK_R_period" = -15;
+};
+"@MMK_L_Te-cy" = {
+"@MMK_R_a-cy" = -125;
+"@MMK_R_che-cy" = -110;
+"@MMK_R_de-cy" = -135;
+"@MMK_R_ef-cy" = -65;
+"@MMK_R_te-cy" = -130;
+"@MMK_R_u-cy" = -110;
+"@MMK_R_ve-cy" = -95;
+"@MMK_R_zhe-cy" = -100;
+};
+"@MMK_L_V" = {
+"@MMK_R_A" = -300;
+"@MMK_R_A.sc" = -250;
+"@MMK_R_Agrave.sc" = -250;
+"@MMK_R_B.sc" = -95;
+"@MMK_R_Ccedilla" = -95;
+"@MMK_R_S.sc" = -65;
+"@MMK_R_T" = 20;
+"@MMK_R_T.sc" = -50;
+"@MMK_R_U.sc" = -65;
+"@MMK_R_V.sc" = -95;
+"@MMK_R_X.sc" = -80;
+"@MMK_R_Y.sc" = -80;
+"@MMK_R_Z.sc" = -65;
+"@MMK_R_a" = -200;
+"@MMK_R_aacute" = -200;
+"@MMK_R_abreve" = -140;
+"@MMK_R_acaron" = -140;
+"@MMK_R_acircumflex" = -170;
+"@MMK_R_adieresis" = -95;
+"@MMK_R_adotaccent" = -155;
+"@MMK_R_agrave" = -115;
+"@MMK_R_amacron" = -155;
+"@MMK_R_aring" = -155;
+"@MMK_R_atilde" = -155;
+"@MMK_R_c" = -200;
+"@MMK_R_ccaron" = -50;
+"@MMK_R_ccedilla" = -200;
+"@MMK_R_cdotaccent" = -110;
+"@MMK_R_eacute" = -165;
+"@MMK_R_ebreve" = -50;
+"@MMK_R_ecaron" = -50;
+"@MMK_R_ecircumflex" = -110;
+"@MMK_R_edieresis" = -50;
+"@MMK_R_egrave" = -55;
+"@MMK_R_emacron" = -100;
+"@MMK_R_eth" = -35;
+"@MMK_R_gacute" = -115;
+"@MMK_R_gbreve" = -25;
+"@MMK_R_gcaron" = -30;
+"@MMK_R_gcircumflex" = -80;
+"@MMK_R_gcommaaccent" = -80;
+"@MMK_R_gdotaccent" = -90;
+"@MMK_R_gmacron" = -50;
+"@MMK_R_i" = -50;
+"@MMK_R_iacute" = -90;
+"@MMK_R_ibreve" = 10;
+"@MMK_R_icircumflex" = -40;
+"@MMK_R_idieresis" = 25;
+"@MMK_R_igrave" = 15;
+"@MMK_R_imacron" = -10;
+"@MMK_R_itilde" = -40;
+"@MMK_R_m" = -150;
+"@MMK_R_ncaron" = -120;
+"@MMK_R_ngrave" = -110;
+"@MMK_R_ntilde" = -130;
+"@MMK_R_obreve" = -50;
+"@MMK_R_ocaron" = -50;
+"@MMK_R_odieresis" = -50;
+"@MMK_R_ograve" = -55;
+"@MMK_R_omacron" = -100;
+"@MMK_R_otilde" = -110;
+"@MMK_R_p" = -150;
+"@MMK_R_pacute" = -110;
+"@MMK_R_pdotaccent" = -90;
+"@MMK_R_racute" = -115;
+"@MMK_R_rcaron" = -25;
+"@MMK_R_rdotaccent" = -90;
+"@MMK_R_sacute" = -100;
+"@MMK_R_scircumflex" = -45;
+"@MMK_R_sdotaccent" = -75;
+"@MMK_R_t" = -150;
+"@MMK_R_tdotaccent" = -45;
+"@MMK_R_uacute" = -150;
+"@MMK_R_ubreve" = -130;
+"@MMK_R_ucaron" = -125;
+"@MMK_R_udieresis" = -105;
+"@MMK_R_ugrave" = -150;
+"@MMK_R_umacron" = -120;
+"@MMK_R_uring" = -150;
+"@MMK_R_utilde" = -150;
+"@MMK_R_v" = -110;
+"@MMK_R_v.01sc" = -95;
+"@MMK_R_vtilde" = -100;
+"@MMK_R_xdieresis" = -30;
+"@MMK_R_xdotaccent" = -100;
+"@MMK_R_yacute" = -110;
+"@MMK_R_ycircumflex" = -65;
+"@MMK_R_ydieresis" = -15;
+"@MMK_R_ydotaccent" = -65;
+"@MMK_R_ygrave" = -15;
+"@MMK_R_ymacron" = -65;
+"@MMK_R_yring" = -55;
+"@MMK_R_ytilde" = -65;
+"@MMK_R_z" = -150;
+"@MMK_R_zacute" = -110;
+"@MMK_R_zcaron" = -20;
+"@MMK_R_zcircumflex" = -45;
+"@MMK_R_zdotaccent" = -85;
+};
+"@MMK_L_V.01" = {
+"@MMK_R_A" = -370;
+"@MMK_R_A.sc" = -300;
+"@MMK_R_Agrave.sc" = -300;
+"@MMK_R_B.sc" = -115;
+"@MMK_R_Ccedilla" = -185;
+"@MMK_R_S.sc" = -205;
+"@MMK_R_T.sc" = -110;
+"@MMK_R_U.sc" = -105;
+"@MMK_R_X.sc" = -160;
+"@MMK_R_Y.sc" = -140;
+"@MMK_R_Z.sc" = -130;
+"@MMK_R_a" = -240;
+"@MMK_R_aacute" = -195;
+"@MMK_R_abreve" = -120;
+"@MMK_R_acaron" = -120;
+"@MMK_R_acircumflex" = -145;
+"@MMK_R_adieresis" = -85;
+"@MMK_R_adotaccent" = -195;
+"@MMK_R_agrave" = -100;
+"@MMK_R_amacron" = -120;
+"@MMK_R_aring" = -140;
+"@MMK_R_atilde" = -140;
+"@MMK_R_c" = -190;
+"@MMK_R_ccaron" = -45;
+"@MMK_R_ccedilla" = -190;
+"@MMK_R_cdotaccent" = -100;
+"@MMK_R_eacute" = -150;
+"@MMK_R_ebreve" = -45;
+"@MMK_R_ecaron" = -45;
+"@MMK_R_ecircumflex" = -105;
+"@MMK_R_edieresis" = -40;
+"@MMK_R_egrave" = -45;
+"@MMK_R_emacron" = -100;
+"@MMK_R_eth" = -45;
+"@MMK_R_gacute" = -115;
+"@MMK_R_gbreve" = -20;
+"@MMK_R_gcaron" = -10;
+"@MMK_R_gcircumflex" = -55;
+"@MMK_R_gcommaaccent" = -50;
+"@MMK_R_gdotaccent" = -95;
+"@MMK_R_gmacron" = -25;
+"@MMK_R_i" = -85;
+"@MMK_R_iacute" = -70;
+"@MMK_R_ibreve" = 25;
+"@MMK_R_icaron" = 15;
+"@MMK_R_icircumflex" = -25;
+"@MMK_R_idieresis" = 45;
+"@MMK_R_igrave" = 25;
+"@MMK_R_itilde" = -25;
+"@MMK_R_m" = -160;
+"@MMK_R_ncaron" = -105;
+"@MMK_R_ngrave" = -95;
+"@MMK_R_ntilde" = -140;
+"@MMK_R_obreve" = -45;
+"@MMK_R_ocaron" = -45;
+"@MMK_R_odieresis" = -40;
+"@MMK_R_ograve" = -45;
+"@MMK_R_omacron" = -100;
+"@MMK_R_otilde" = -100;
+"@MMK_R_p" = -160;
+"@MMK_R_pacute" = -105;
+"@MMK_R_pdotaccent" = -70;
+"@MMK_R_racute" = -115;
+"@MMK_R_rcaron" = -10;
+"@MMK_R_rdotaccent" = -70;
+"@MMK_R_sacute" = -100;
+"@MMK_R_scircumflex" = -45;
+"@MMK_R_sdotaccent" = -50;
+"@MMK_R_t" = -150;
+"@MMK_R_tdotaccent" = -25;
+"@MMK_R_uacute" = -160;
+"@MMK_R_ubreve" = -95;
+"@MMK_R_ucaron" = -110;
+"@MMK_R_udieresis" = -90;
+"@MMK_R_ugrave" = -110;
+"@MMK_R_umacron" = -120;
+"@MMK_R_uring" = -150;
+"@MMK_R_utilde" = -160;
+"@MMK_R_v" = -130;
+"@MMK_R_v.01sc" = -150;
+"@MMK_R_vtilde" = -100;
+"@MMK_R_xdieresis" = -10;
+"@MMK_R_xdotaccent" = -100;
+"@MMK_R_yacute" = -110;
+"@MMK_R_ycircumflex" = -50;
+"@MMK_R_ydotaccent" = -50;
+"@MMK_R_ymacron" = -50;
+"@MMK_R_yring" = -50;
+"@MMK_R_ytilde" = -50;
+"@MMK_R_z" = -160;
+"@MMK_R_zacute" = -90;
+"@MMK_R_zcircumflex" = -35;
+"@MMK_R_zdotaccent" = -70;
+};
+"@MMK_L_V.sc" = {
+"@MMK_R_A.sc" = -200;
+"@MMK_R_Agrave.sc" = -200;
+"@MMK_R_T.sc" = 45;
+"@MMK_R_comma" = -95;
+"@MMK_R_period" = -30;
+};
+"@MMK_L_Y" = {
+"@MMK_R_A" = -200;
+"@MMK_R_A.sc" = -115;
+"@MMK_R_Agrave.sc" = -115;
+"@MMK_R_B.sc" = -90;
+"@MMK_R_Ccedilla" = -70;
+"@MMK_R_S.sc" = -70;
+"@MMK_R_T.sc" = -45;
+"@MMK_R_U.sc" = -65;
+"@MMK_R_V.sc" = -90;
+"@MMK_R_a" = -150;
+"@MMK_R_adieresis" = -95;
+"@MMK_R_c" = -130;
+"@MMK_R_ccedilla" = -130;
+"@MMK_R_edieresis" = -50;
+"@MMK_R_eth" = -45;
+"@MMK_R_i" = -50;
+"@MMK_R_m" = -110;
+"@MMK_R_odieresis" = -50;
+"@MMK_R_p" = -110;
+"@MMK_R_t" = -120;
+"@MMK_R_udieresis" = -105;
+"@MMK_R_v" = -120;
+"@MMK_R_v.01sc" = -90;
+"@MMK_R_z" = -110;
+};
+"@MMK_L_Y.sc" = {
+"@MMK_R_A.sc" = -75;
+"@MMK_R_Agrave.sc" = -75;
+"@MMK_R_Ccedilla" = -15;
+"@MMK_R_ccedilla" = -15;
+"@MMK_R_comma" = -75;
+"@MMK_R_period" = -20;
+};
+"@MMK_L_asterisk" = {
+"@MMK_R_A" = -180;
+"@MMK_R_A.sc" = -170;
+"@MMK_R_Agrave.sc" = -170;
+"@MMK_R_a" = -60;
+};
+"@MMK_L_comma" = {
+"@MMK_R_T" = -80;
+"@MMK_R_T.sc" = -95;
+};
+"@MMK_L_f" = {
+"@MMK_R_a" = -85;
+"@MMK_R_aacute" = -85;
+"@MMK_R_abreve" = -20;
+"@MMK_R_acaron" = -30;
+"@MMK_R_acircumflex" = -65;
+"@MMK_R_adotaccent" = -85;
+"@MMK_R_agrave" = -30;
+"@MMK_R_aring" = -30;
+"@MMK_R_atilde" = -30;
+"@MMK_R_c" = -40;
+"@MMK_R_ccedilla" = -40;
+"@MMK_R_cdotaccent" = -20;
+"@MMK_R_eacute" = -40;
+"@MMK_R_ecircumflex" = -10;
+"@MMK_R_eth" = 65;
+};
+"@MMK_L_f_f.short" = {
+"@MMK_R_ccaron" = -40;
+"@MMK_R_ebreve" = -50;
+"@MMK_R_ecaron" = -60;
+"@MMK_R_edieresis" = -45;
+"@MMK_R_egrave" = -50;
+"@MMK_R_emacron" = -50;
+"@MMK_R_eth" = 15;
+"@MMK_R_gbreve" = -15;
+"@MMK_R_gcaron" = -20;
+"@MMK_R_gcircumflex" = -20;
+"@MMK_R_obreve" = -40;
+"@MMK_R_ocaron" = -40;
+"@MMK_R_odieresis" = -30;
+"@MMK_R_ograve" = -40;
+"@MMK_R_omacron" = -40;
+"@MMK_R_scaron" = -10;
+"@MMK_R_scircumflex" = -25;
+"@MMK_R_sdotaccent" = -30;
+"@MMK_R_tdotaccent" = -15;
+};
+"@MMK_L_g" = {
+"@MMK_R_f" = 70;
+"@MMK_R_i" = 40;
+"@MMK_R_m" = 40;
+"@MMK_R_p" = 90;
+"@MMK_R_z" = 40;
+};
+"@MMK_L_h" = {
+"@MMK_R_v" = -16;
+};
+"@MMK_L_period" = {
+"@MMK_R_T" = -90;
+};
+"@MMK_L_quoteleft" = {
+"@MMK_R_A" = -205;
+"@MMK_R_A.sc" = -170;
+"@MMK_R_a" = -70;
+"peep-shavian" = 25;
+"yea-shavian" = 150;
+"yew-shavian" = 120;
+};
+"@MMK_L_quoteright" = {
+"@MMK_R_A" = -190;
+"@MMK_R_A.sc" = -200;
+"@MMK_R_Agrave.sc" = -200;
+"@MMK_R_a" = -75;
+};
+"@MMK_L_r" = {
+"@MMK_R_a" = -55;
+"@MMK_R_ccedilla" = -55;
+"@MMK_R_eth" = -55;
+"@MMK_R_f" = 20;
+"@MMK_R_z" = 10;
+"air-shavian" = -25;
+"ash-shavian" = -50;
+"gag-shavian" = -25;
+"judge-shavian" = 10;
+"mime-shavian" = -25;
+"on-shavian" = 25;
+"ooze-shavian" = -25;
+"out-shavian" = -25;
+"roar-shavian" = -25;
+"so-shavian" = -80;
+"up-shavian" = 10;
+"vow-shavian" = -25;
+"yew-shavian" = -50;
+};
+"@MMK_L_ringhalfleft" = {
+"@MMK_R_A" = -120;
+};
+"@MMK_L_ringhalfright" = {
+"@MMK_R_A" = -120;
+};
+"@MMK_L_v" = {
+"@MMK_R_A" = -50;
+"@MMK_R_a" = -10;
+};
+"@MMK_L_v.01sc" = {
+"@MMK_R_A.sc" = -200;
+"@MMK_R_Agrave.sc" = -200;
+"@MMK_R_T.sc" = 45;
+"@MMK_R_comma" = -95;
+"@MMK_R_period" = -40;
+};
+"age-shavian" = {
+"dead-shavian" = -25;
+"gag-shavian" = 25;
+"measure-shavian" = -25;
+"up-shavian" = 25;
+"yew-shavian" = -50;
+};
+"ah-shavian" = {
+"dead-shavian" = -25;
+"fee-shavian" = -25;
+"gag-shavian" = -25;
+"haha-shavian" = -25;
+"mime-shavian" = -25;
+"nun-shavian" = -10;
+"peep-shavian" = -25;
+"they-shavian" = -25;
+"yea-shavian" = -25;
+"yew-shavian" = -50;
+};
+"air-shavian" = {
+"age-shavian" = -25;
+"air-shavian" = -25;
+"bib-shavian" = -25;
+"church-shavian" = -50;
+"dead-shavian" = -50;
+"ear-shavian" = -25;
+"egg-shavian" = -25;
+"err-shavian" = -50;
+"haha-shavian" = -25;
+"ian-shavian" = -25;
+"ice-shavian" = -50;
+"measure-shavian" = -50;
+"nun-shavian" = -50;
+"oak-shavian" = -40;
+"on-shavian" = -50;
+"or-shavian" = -25;
+"peep-shavian" = -80;
+"roar-shavian" = -50;
+"so-shavian" = -25;
+"thigh-shavian" = -50;
+"tot-shavian" = -50;
+"up-shavian" = -25;
+"vow-shavian" = -25;
+"wool-shavian" = -50;
+"yea-shavian" = -50;
+"yew-shavian" = -100;
+"zoo-shavian" = -50;
+};
+"are-shavian" = {
+"bib-shavian" = -25;
+"dead-shavian" = -25;
+"measure-shavian" = -25;
+"peep-shavian" = -50;
+"thigh-shavian" = -25;
+"tot-shavian" = -25;
+"yea-shavian" = -25;
+"yew-shavian" = -80;
+};
+"array-shavian" = {
+"measure-shavian" = -25;
+"nun-shavian" = -25;
+"peep-shavian" = -50;
+};
+"ash-shavian" = {
+"age-shavian" = -25;
+"air-shavian" = -25;
+"are-shavian" = -25;
+"array-shavian" = -25;
+"bib-shavian" = -25;
+"church-shavian" = -25;
+"dead-shavian" = -25;
+"fee-shavian" = -25;
+"haha-shavian" = -25;
+"measure-shavian" = -25;
+"nun-shavian" = -25;
+"roar-shavian" = -25;
+"so-shavian" = -25;
+"sure-shavian" = -25;
+"vow-shavian" = -25;
+"woe-shavian" = -25;
+"yew-shavian" = -50;
+"zoo-shavian" = -25;
+};
+"bib-shavian" = {
+"age-shavian" = -25;
+"ah-shavian" = -25;
+"air-shavian" = -50;
+"are-shavian" = -50;
+"bib-shavian" = 25;
+"dead-shavian" = 60;
+"eat-shavian" = -50;
+"egg-shavian" = -25;
+"err-shavian" = -80;
+"gag-shavian" = 120;
+"haha-shavian" = 25;
+"hung-shavian" = 25;
+"ian-shavian" = -50;
+"judge-shavian" = 80;
+"measure-shavian" = 110;
+"nun-shavian" = -50;
+"oil-shavian" = -25;
+"on-shavian" = -50;
+"or-shavian" = -50;
+"out-shavian" = -25;
+"so-shavian" = -25;
+"they-shavian" = 25;
+"up-shavian" = -25;
+"vow-shavian" = 60;
+"woe-shavian" = 240;
+"wool-shavian" = -50;
+"yew-shavian" = -100;
+"zoo-shavian" = 50;
+};
+bracketleft = {
+"thigh-shavian" = 80;
+"yea-shavian" = 180;
+};
+"church-shavian" = {
+"air-shavian" = -25;
+"church-shavian" = 50;
+"dead-shavian" = -50;
+"err-shavian" = -50;
+"fee-shavian" = 25;
+"gag-shavian" = 15;
+"haha-shavian" = -50;
+"ian-shavian" = -25;
+"ice-shavian" = -25;
+"if-shavian" = -15;
+"judge-shavian" = -25;
+"kick-shavian" = -25;
+"measure-shavian" = -50;
+"nun-shavian" = -50;
+"oil-shavian" = -50;
+"on-shavian" = -50;
+"out-shavian" = -25;
+"peep-shavian" = 60;
+"they-shavian" = -25;
+"thigh-shavian" = 25;
+"wool-shavian" = -25;
+"yea-shavian" = 120;
+"yew-shavian" = 80;
+};
+"dead-shavian" = {
+"ado-shavian" = 25;
+"age-shavian" = -25;
+"array-shavian" = 25;
+"ash-shavian" = 25;
+"bib-shavian" = -25;
+"church-shavian" = -50;
+"err-shavian" = -80;
+"fee-shavian" = 25;
+"gag-shavian" = 50;
+"mime-shavian" = 25;
+"nun-shavian" = -50;
+"oil-shavian" = -30;
+"on-shavian" = -50;
+"ooze-shavian" = 25;
+"peep-shavian" = -80;
+"so-shavian" = 25;
+"sure-shavian" = -25;
+"tot-shavian" = -25;
+"up-shavian" = -25;
+"woe-shavian" = 25;
+"wool-shavian" = -50;
+"yea-shavian" = -50;
+"yew-shavian" = -80;
+};
+"ear-shavian" = {
+"haha-shavian" = -50;
+"nun-shavian" = -25;
+"peep-shavian" = -25;
+"yew-shavian" = -50;
+};
+"eat-shavian" = {
+"or-shavian" = -25;
+"yew-shavian" = -80;
+"zoo-shavian" = -25;
+};
+"egg-shavian" = {
+"age-shavian" = -50;
+"ah-shavian" = -25;
+"air-shavian" = -25;
+"awe-shavian" = -50;
+"bib-shavian" = -50;
+"church-shavian" = -50;
+"dead-shavian" = -50;
+"ear-shavian" = -25;
+"eat-shavian" = -50;
+"egg-shavian" = -50;
+"err-shavian" = -80;
+"fee-shavian" = 10;
+"gag-shavian" = 15;
+"haha-shavian" = -50;
+"hung-shavian" = -25;
+"ian-shavian" = -25;
+"ice-shavian" = -50;
+"if-shavian" = -50;
+"judge-shavian" = -50;
+"kick-shavian" = -25;
+"loll-shavian" = -25;
+"measure-shavian" = -50;
+"nun-shavian" = -100;
+"oil-shavian" = -50;
+"on-shavian" = -80;
+"ooze-shavian" = 10;
+"or-shavian" = -50;
+"out-shavian" = -50;
+"peep-shavian" = -150;
+"roar-shavian" = -50;
+"sure-shavian" = -50;
+"they-shavian" = -25;
+"thigh-shavian" = -50;
+"tot-shavian" = -50;
+"up-shavian" = -50;
+"vow-shavian" = -25;
+"wool-shavian" = -50;
+"yea-shavian" = -80;
+"yew-shavian" = -80;
+"zoo-shavian" = -25;
+};
+"err-shavian" = {
+"air-shavian" = -25;
+"dead-shavian" = -25;
+"err-shavian" = -25;
+"ice-shavian" = -25;
+"measure-shavian" = -50;
+"nun-shavian" = -25;
+"peep-shavian" = -80;
+"roar-shavian" = -25;
+"so-shavian" = -25;
+"thigh-shavian" = -25;
+"tot-shavian" = -25;
+"vow-shavian" = -25;
+"yea-shavian" = -50;
+"yew-shavian" = -50;
+"zoo-shavian" = -25;
+};
+"fee-shavian" = {
+"air-shavian" = -25;
+"dead-shavian" = -25;
+"err-shavian" = -25;
+"loll-shavian" = -25;
+"measure-shavian" = -25;
+"mime-shavian" = -10;
+"out-shavian" = -25;
+"peep-shavian" = 25;
+"roar-shavian" = -15;
+"they-shavian" = -25;
+"yea-shavian" = 100;
+"yew-shavian" = 90;
+};
+"gag-shavian" = {
+"bib-shavian" = -25;
+"dead-shavian" = -25;
+"err-shavian" = -25;
+"haha-shavian" = -25;
+"kick-shavian" = -25;
+"loll-shavian" = -15;
+"measure-shavian" = -25;
+"peep-shavian" = -25;
+"they-shavian" = -25;
+"thigh-shavian" = -25;
+"woe-shavian" = 25;
+"yea-shavian" = -50;
+"yew-shavian" = -50;
+};
+"haha-shavian" = {
+"ado-shavian" = -25;
+"age-shavian" = -50;
+"air-shavian" = -50;
+"array-shavian" = -25;
+"bib-shavian" = -25;
+"dead-shavian" = -25;
+"egg-shavian" = -50;
+"err-shavian" = -25;
+"fee-shavian" = 0;
+"haha-shavian" = 25;
+"hung-shavian" = 0;
+"ian-shavian" = -50;
+"ice-shavian" = -25;
+"if-shavian" = -25;
+"kick-shavian" = -50;
+"loll-shavian" = -50;
+"measure-shavian" = -25;
+"nun-shavian" = -25;
+"oak-shavian" = -25;
+"oil-shavian" = -50;
+"on-shavian" = -50;
+"out-shavian" = -50;
+"peep-shavian" = 50;
+"roar-shavian" = -50;
+"so-shavian" = -25;
+"they-shavian" = -50;
+"thigh-shavian" = -25;
+"tot-shavian" = 40;
+"up-shavian" = -40;
+"woe-shavian" = 50;
+"wool-shavian" = -40;
+"yew-shavian" = 0;
+"zoo-shavian" = -25;
+};
+"hung-shavian" = {
+"age-shavian" = -25;
+"air-shavian" = -25;
+"haha-shavian" = -25;
+"kick-shavian" = -25;
+"loll-shavian" = -25;
+"mime-shavian" = -25;
+"ooze-shavian" = -25;
+"so-shavian" = -25;
+"sure-shavian" = -25;
+"they-shavian" = -25;
+"thigh-shavian" = -25;
+"woe-shavian" = 50;
+"zoo-shavian" = -25;
+};
+"ian-shavian" = {
+"ado-shavian" = -25;
+"air-shavian" = -50;
+"array-shavian" = -25;
+"egg-shavian" = 25;
+"fee-shavian" = -25;
+"gag-shavian" = -25;
+"judge-shavian" = 10;
+"mime-shavian" = -25;
+"nun-shavian" = 25;
+"oil-shavian" = 20;
+"on-shavian" = 25;
+"peep-shavian" = 25;
+"up-shavian" = 25;
+"wool-shavian" = 25;
+"yew-shavian" = -50;
+};
+"ice-shavian" = {
+"air-shavian" = -25;
+"mime-shavian" = -25;
+"oil-shavian" = 25;
+"on-shavian" = 15;
+"vow-shavian" = -25;
+"wool-shavian" = 15;
+"yew-shavian" = -50;
+};
+"if-shavian" = {
+"ah-shavian" = 10;
+"hung-shavian" = 0;
+"judge-shavian" = 25;
+"ooze-shavian" = 25;
+"yea-shavian" = -25;
+};
+"judge-shavian" = {
+"age-shavian" = -25;
+"church-shavian" = -25;
+"dead-shavian" = 40;
+"gag-shavian" = 50;
+"loll-shavian" = -25;
+"measure-shavian" = 80;
+"peep-shavian" = -50;
+"they-shavian" = -25;
+"thigh-shavian" = -25;
+"vow-shavian" = 50;
+"woe-shavian" = 280;
+"yea-shavian" = -50;
+"yew-shavian" = -50;
+};
+"kick-shavian" = {
+"air-shavian" = -25;
+"array-shavian" = -25;
+"church-shavian" = 25;
+"err-shavian" = 25;
+"gag-shavian" = -15;
+"haha-shavian" = 14;
+"if-shavian" = 25;
+"judge-shavian" = 25;
+"nun-shavian" = 25;
+"oil-shavian" = 20;
+"on-shavian" = 40;
+"peep-shavian" = 50;
+"so-shavian" = -50;
+"sure-shavian" = 25;
+"tot-shavian" = 25;
+"up-shavian" = 15;
+"wool-shavian" = 30;
+"yea-shavian" = 80;
+"yew-shavian" = 25;
+};
+"loll-shavian" = {
+"egg-shavian" = -25;
+"gag-shavian" = 25;
+"ooze-shavian" = 25;
+"thigh-shavian" = -25;
+"yea-shavian" = -25;
+};
+"measure-shavian" = {
+"age-shavian" = -25;
+"air-shavian" = -25;
+"church-shavian" = -25;
+"dead-shavian" = -50;
+"ear-shavian" = -25;
+"egg-shavian" = -25;
+"err-shavian" = -25;
+"haha-shavian" = -50;
+"ian-shavian" = -25;
+"ice-shavian" = -25;
+"if-shavian" = -25;
+"kick-shavian" = -25;
+"measure-shavian" = -25;
+"nun-shavian" = -50;
+"oil-shavian" = -50;
+"on-shavian" = -50;
+"or-shavian" = -25;
+"out-shavian" = -50;
+"peep-shavian" = -50;
+"roar-shavian" = -50;
+"sure-shavian" = -50;
+"tot-shavian" = -50;
+"up-shavian" = -25;
+"vow-shavian" = -25;
+"wool-shavian" = -30;
+"yea-shavian" = -50;
+"yew-shavian" = -80;
+"zoo-shavian" = -25;
+};
+"mime-shavian" = {
+"ado-shavian" = -50;
+"ah-shavian" = 10;
+"air-shavian" = -50;
+"array-shavian" = -25;
+"ash-shavian" = -25;
+"err-shavian" = 10;
+"fee-shavian" = -25;
+"gag-shavian" = -25;
+"mime-shavian" = -50;
+"on-shavian" = 20;
+"ooze-shavian" = -50;
+"out-shavian" = -25;
+"peep-shavian" = 10;
+"so-shavian" = -25;
+"wool-shavian" = 25;
+"yew-shavian" = -50;
+};
+nbspace = {
+"woe-shavian" = 50;
+};
+"nun-shavian" = {
+"age-shavian" = -50;
+"ah-shavian" = -25;
+"air-shavian" = -25;
+"awe-shavian" = -25;
+"bib-shavian" = -50;
+"church-shavian" = -80;
+"dead-shavian" = -50;
+"ear-shavian" = -50;
+"eat-shavian" = -40;
+"egg-shavian" = -50;
+"err-shavian" = -100;
+"fee-shavian" = 25;
+"gag-shavian" = 25;
+"haha-shavian" = -25;
+"ian-shavian" = -50;
+"ice-shavian" = -50;
+"if-shavian" = -40;
+"kick-shavian" = -25;
+"measure-shavian" = -80;
+"mime-shavian" = 10;
+"nun-shavian" = -80;
+"oak-shavian" = -50;
+"oil-shavian" = -50;
+"on-shavian" = -100;
+"or-shavian" = -50;
+"out-shavian" = -50;
+"peep-shavian" = -100;
+"roar-shavian" = -25;
+"sure-shavian" = -50;
+"they-shavian" = -25;
+"thigh-shavian" = -50;
+"tot-shavian" = -50;
+"up-shavian" = -50;
+"vow-shavian" = -25;
+"wool-shavian" = -80;
+"yew-shavian" = -80;
+"zoo-shavian" = -50;
+};
+"oak-shavian" = {
+"yew-shavian" = -80;
+};
+"oil-shavian" = {
+"church-shavian" = -25;
+"dead-shavian" = -50;
+"err-shavian" = -50;
+"haha-shavian" = -50;
+"ian-shavian" = -25;
+"if-shavian" = -25;
+"measure-shavian" = -50;
+"mime-shavian" = -25;
+"nun-shavian" = -50;
+"peep-shavian" = -70;
+"roar-shavian" = -50;
+"sure-shavian" = -25;
+"tot-shavian" = -50;
+"up-shavian" = -25;
+"vow-shavian" = -25;
+"wool-shavian" = -30;
+"yea-shavian" = -50;
+"yew-shavian" = -80;
+};
+"on-shavian" = {
+"age-shavian" = -25;
+"air-shavian" = -25;
+"bib-shavian" = -25;
+"church-shavian" = -25;
+"egg-shavian" = -25;
+"err-shavian" = -25;
+"haha-shavian" = -50;
+"ian-shavian" = -25;
+"ice-shavian" = -50;
+"kick-shavian" = -50;
+"measure-shavian" = -50;
+"mime-shavian" = -25;
+"nun-shavian" = -50;
+"oak-shavian" = -25;
+"on-shavian" = -25;
+"peep-shavian" = -80;
+"sure-shavian" = -25;
+"thigh-shavian" = -25;
+"up-shavian" = -25;
+"vow-shavian" = -25;
+"woe-shavian" = -25;
+"wool-shavian" = -25;
+"yea-shavian" = -50;
+"yew-shavian" = -80;
+"zoo-shavian" = -25;
+};
+"ooze-shavian" = {
+"ado-shavian" = 10;
+"age-shavian" = -25;
+"array-shavian" = 25;
+"awe-shavian" = -25;
+"church-shavian" = -25;
+"dead-shavian" = -25;
+"egg-shavian" = -25;
+"err-shavian" = -50;
+"fee-shavian" = 25;
+"gag-shavian" = 25;
+"ice-shavian" = -25;
+"measure-shavian" = -25;
+"mime-shavian" = 25;
+"nun-shavian" = -50;
+"oil-shavian" = -25;
+"on-shavian" = -25;
+"ooze-shavian" = 50;
+"out-shavian" = -25;
+"peep-shavian" = -80;
+"so-shavian" = 10;
+"sure-shavian" = -25;
+"tot-shavian" = -25;
+"wool-shavian" = -50;
+"yea-shavian" = -50;
+"yew-shavian" = -80;
+};
+"or-shavian" = {
+"air-shavian" = -25;
+"array-shavian" = -25;
+"kick-shavian" = -25;
+"measure-shavian" = -25;
+"mime-shavian" = -25;
+"peep-shavian" = -50;
+"they-shavian" = -25;
+"thigh-shavian" = -25;
+"tot-shavian" = -25;
+"yew-shavian" = -80;
+};
+"out-shavian" = {
+"church-shavian" = -25;
+"fee-shavian" = 25;
+"gag-shavian" = 25;
+"measure-shavian" = -50;
+"nun-shavian" = -25;
+"ooze-shavian" = 25;
+"peep-shavian" = -25;
+"yea-shavian" = -30;
+"yew-shavian" = -50;
+};
+parenleft = {
+"thigh-shavian" = 80;
+"yea-shavian" = 180;
+};
+"peep-shavian" = {
+"age-shavian" = -25;
+"air-shavian" = -25;
+"are-shavian" = -25;
+"array-shavian" = -25;
+"dead-shavian" = -25;
+"err-shavian" = -25;
+"haha-shavian" = -25;
+"ice-shavian" = -25;
+"loll-shavian" = -25;
+"or-shavian" = -25;
+"roar-shavian" = -25;
+"so-shavian" = -40;
+"sure-shavian" = -25;
+"vow-shavian" = -25;
+"yea-shavian" = 25;
+"yew-shavian" = 25;
+};
+quotedbl = {
+"church-shavian" = 50;
+"peep-shavian" = 80;
+"thigh-shavian" = 50;
+"yea-shavian" = 150;
+"yew-shavian" = 180;
+};
+quotesingle = {
+"church-shavian" = 50;
+"peep-shavian" = 80;
+"thigh-shavian" = 50;
+"yea-shavian" = 150;
+"yew-shavian" = 180;
+};
+"roar-shavian" = {
+"air-shavian" = -25;
+"err-shavian" = -25;
+"gag-shavian" = 25;
+"haha-shavian" = -25;
+"peep-shavian" = -25;
+"yew-shavian" = -80;
+};
+"so-shavian" = {
+"air-shavian" = -25;
+"church-shavian" = 25;
+"dead-shavian" = -50;
+"err-shavian" = -25;
+"haha-shavian" = -25;
+"kick-shavian" = -25;
+"measure-shavian" = -25;
+"mime-shavian" = -40;
+"peep-shavian" = 25;
+"roar-shavian" = -25;
+"so-shavian" = -25;
+"they-shavian" = -25;
+"tot-shavian" = 0;
+"yea-shavian" = 80;
+"yew-shavian" = 50;
+};
+space = {
+"woe-shavian" = 50;
+};
+"sure-shavian" = {
+"ash-shavian" = 25;
+"awe-shavian" = -25;
+"church-shavian" = 50;
+"egg-shavian" = -25;
+"err-shavian" = -50;
+"fee-shavian" = 25;
+"gag-shavian" = 25;
+"hung-shavian" = 25;
+"ice-shavian" = -25;
+"measure-shavian" = -50;
+"nun-shavian" = -50;
+"oil-shavian" = -50;
+"on-shavian" = -50;
+"ooze-shavian" = 25;
+"out-shavian" = -25;
+"peep-shavian" = 50;
+"roar-shavian" = -25;
+"thigh-shavian" = 50;
+"up-shavian" = -25;
+"wool-shavian" = -25;
+"yea-shavian" = 120;
+};
+"they-shavian" = {
+"gag-shavian" = 25;
+"ooze-shavian" = 10;
+"peep-shavian" = -25;
+"yew-shavian" = -50;
+};
+"thigh-shavian" = {
+"air-shavian" = -25;
+"sure-shavian" = -50;
+};
+"tot-shavian" = {
+"ado-shavian" = -25;
+"air-shavian" = -25;
+"array-shavian" = -25;
+"err-shavian" = -25;
+"haha-shavian" = -25;
+"ian-shavian" = -25;
+"ice-shavian" = -25;
+"mime-shavian" = -25;
+"peep-shavian" = 25;
+"so-shavian" = -50;
+"vow-shavian" = -25;
+"wool-shavian" = 15;
+"yea-shavian" = 50;
+"yew-shavian" = 25;
+};
+"up-shavian" = {
+"ado-shavian" = -25;
+"air-shavian" = -50;
+"are-shavian" = -25;
+"array-shavian" = -50;
+"ash-shavian" = -25;
+"gag-shavian" = -25;
+"judge-shavian" = 25;
+"loll-shavian" = -25;
+"measure-shavian" = -25;
+"mime-shavian" = -50;
+"nun-shavian" = 25;
+"out-shavian" = -25;
+"peep-shavian" = 25;
+"roar-shavian" = -25;
+"so-shavian" = -50;
+"they-shavian" = -50;
+"thigh-shavian" = -25;
+"vow-shavian" = -50;
+"wool-shavian" = 10;
+"zoo-shavian" = -25;
+};
+"vow-shavian" = {
+"ado-shavian" = -25;
+"air-shavian" = -50;
+"are-shavian" = -25;
+"array-shavian" = -50;
+"ash-shavian" = -50;
+"dead-shavian" = -25;
+"nun-shavian" = 10;
+"on-shavian" = 25;
+"out-shavian" = -25;
+"peep-shavian" = 25;
+"so-shavian" = -50;
+"tot-shavian" = 25;
+"up-shavian" = 25;
+"woe-shavian" = 80;
+"wool-shavian" = 15;
+"yew-shavian" = -50;
+"zoo-shavian" = -25;
+};
+"woe-shavian" = {
+"age-shavian" = -25;
+"dead-shavian" = -25;
+"egg-shavian" = -25;
+"err-shavian" = -25;
+"haha-shavian" = -25;
+"measure-shavian" = -25;
+"on-shavian" = -25;
+"woe-shavian" = 25;
+"yew-shavian" = -50;
+"zoo-shavian" = -50;
+};
+"wool-shavian" = {
+"egg-shavian" = 25;
+"gag-shavian" = 15;
+"judge-shavian" = 25;
+"mime-shavian" = -25;
+"on-shavian" = 25;
+"vow-shavian" = -25;
+"yew-shavian" = -50;
+};
+"yea-shavian" = {
+"bib-shavian" = 25;
+"church-shavian" = -50;
+"err-shavian" = -25;
+"gag-shavian" = 25;
+"haha-shavian" = -25;
+"sure-shavian" = -25;
+"wool-shavian" = -40;
+};
+"yew-shavian" = {
+"age-shavian" = -25;
+"ah-shavian" = -25;
+"bib-shavian" = -50;
+"church-shavian" = -50;
+"dead-shavian" = -50;
+"ear-shavian" = -50;
+"eat-shavian" = -25;
+"egg-shavian" = -50;
+"err-shavian" = -100;
+"gag-shavian" = 25;
+"haha-shavian" = -50;
+"ian-shavian" = -50;
+"ice-shavian" = -50;
+"measure-shavian" = -80;
+"nun-shavian" = -100;
+"oak-shavian" = -50;
+"oil-shavian" = -50;
+"on-shavian" = -80;
+"or-shavian" = -50;
+"out-shavian" = -50;
+"peep-shavian" = -120;
+"roar-shavian" = -50;
+"thigh-shavian" = -25;
+"tot-shavian" = -80;
+"up-shavian" = -50;
+"woe-shavian" = -25;
+"wool-shavian" = -80;
+"yea-shavian" = -50;
+"yew-shavian" = -80;
+"zoo-shavian" = -50;
+};
+"zoo-shavian" = {
+"air-shavian" = -25;
+"bib-shavian" = -25;
+"dead-shavian" = -50;
+"ear-shavian" = -25;
+"eat-shavian" = -25;
+"err-shavian" = -25;
+"haha-shavian" = -25;
+"ian-shavian" = -25;
+"measure-shavian" = -25;
+"nun-shavian" = -25;
+"oil-shavian" = -25;
+"on-shavian" = -25;
+"out-shavian" = -25;
+"peep-shavian" = -25;
+"up-shavian" = -25;
+"vow-shavian" = -40;
+"woe-shavian" = 100;
+"wool-shavian" = -25;
+"yew-shavian" = -80;
+};
+};
+};
+manufacturer = Shavian.info;
+manufacturerURL = "https://www.shavian.info";
+unitsPerEm = 1000;
+userData = {
+GSDimensionPlugin.Dimensions = {
+"C031F9FA-A6EF-4931-8223-9B74B76ACA31" = {
+};
+};
+};
+versionMajor = 0;
+versionMinor = 1;
+}

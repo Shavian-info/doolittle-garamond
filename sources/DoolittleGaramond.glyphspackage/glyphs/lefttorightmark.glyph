@@ -1,0 +1,15 @@
+{
+glyphname = lefttorightmark;
+layers = (
+{
+layerId = "C031F9FA-A6EF-4931-8223-9B74B76ACA31";
+width = 333;
+},
+{
+layerId = m002;
+width = 303;
+}
+);
+note = uni200E;
+unicode = 200E;
+}

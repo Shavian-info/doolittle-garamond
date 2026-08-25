@@ -1,0 +1,15 @@
+{
+glyphname = emspace;
+layers = (
+{
+layerId = "C031F9FA-A6EF-4931-8223-9B74B76ACA31";
+width = 1000;
+},
+{
+layerId = m002;
+width = 910;
+}
+);
+note = uni2003;
+unicode = 2003;
+}

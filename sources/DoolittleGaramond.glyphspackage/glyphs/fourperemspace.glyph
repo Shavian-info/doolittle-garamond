@@ -1,0 +1,15 @@
+{
+glyphname = fourperemspace;
+layers = (
+{
+layerId = "C031F9FA-A6EF-4931-8223-9B74B76ACA31";
+width = 250;
+},
+{
+layerId = m002;
+width = 227;
+}
+);
+note = uni2005;
+unicode = 2005;
+}

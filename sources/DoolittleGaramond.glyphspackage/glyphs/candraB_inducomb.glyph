@@ -1,0 +1,143 @@
+{
+glyphname = candraBinducomb;
+layers = (
+{
+hints = (
+{
+horizontal = 1;
+place = "{461, 48}";
+type = Stem;
+},
+{
+horizontal = 1;
+place = "{560, 91}";
+type = Stem;
+},
+{
+place = "{120, 91}";
+type = Stem;
+}
+);
+layerId = "C031F9FA-A6EF-4931-8223-9B74B76ACA31";
+paths = (
+{
+closed = 1;
+nodes = (
+"83 562 OFFCURVE",
+"69 568 OFFCURVE",
+"59 568 CURVE SMOOTH",
+"49 568 OFFCURVE",
+"32 557 OFFCURVE",
+"32 544 CURVE SMOOTH",
+"32 519 OFFCURVE",
+"66 461 OFFCURVE",
+"161 461 CURVE SMOOTH",
+"252 461 OFFCURVE",
+"294 536 OFFCURVE",
+"294 551 CURVE SMOOTH",
+"294 560 OFFCURVE",
+"293 564 OFFCURVE",
+"287 564 CURVE SMOOTH",
+"278 564 OFFCURVE",
+"277 564 OFFCURVE",
+"265 553 CURVE SMOOTH",
+"243 533 OFFCURVE",
+"208 509 OFFCURVE",
+"172 509 CURVE SMOOTH",
+"143 509 OFFCURVE",
+"103 527 OFFCURVE",
+"91 547 CURVE"
+);
+},
+{
+closed = 1;
+nodes = (
+"120 580 OFFCURVE",
+"140 560 OFFCURVE",
+"165 560 CURVE SMOOTH",
+"190 560 OFFCURVE",
+"211 580 OFFCURVE",
+"211 605 CURVE SMOOTH",
+"211 630 OFFCURVE",
+"190 651 OFFCURVE",
+"165 651 CURVE SMOOTH",
+"140 651 OFFCURVE",
+"120 630 OFFCURVE",
+"120 605 CURVE SMOOTH"
+);
+}
+);
+width = 0;
+},
+{
+hints = (
+{
+horizontal = 1;
+place = "{461, 48}";
+type = Stem;
+},
+{
+horizontal = 1;
+place = "{560, 91}";
+type = Stem;
+},
+{
+place = "{120, 91}";
+type = Stem;
+}
+);
+layerId = m002;
+paths = (
+{
+closed = 1;
+nodes = (
+"83 562 OFFCURVE",
+"69 568 OFFCURVE",
+"59 568 CURVE SMOOTH",
+"49 568 OFFCURVE",
+"32 557 OFFCURVE",
+"32 544 CURVE SMOOTH",
+"32 519 OFFCURVE",
+"66 461 OFFCURVE",
+"161 461 CURVE SMOOTH",
+"252 461 OFFCURVE",
+"294 536 OFFCURVE",
+"294 551 CURVE SMOOTH",
+"294 560 OFFCURVE",
+"293 564 OFFCURVE",
+"287 564 CURVE SMOOTH",
+"278 564 OFFCURVE",
+"277 564 OFFCURVE",
+"265 553 CURVE SMOOTH",
+"243 533 OFFCURVE",
+"208 509 OFFCURVE",
+"172 509 CURVE SMOOTH",
+"143 509 OFFCURVE",
+"103 527 OFFCURVE",
+"91 547 CURVE"
+);
+},
+{
+closed = 1;
+nodes = (
+"120 580 OFFCURVE",
+"140 560 OFFCURVE",
+"165 560 CURVE SMOOTH",
+"190 560 OFFCURVE",
+"211 580 OFFCURVE",
+"211 605 CURVE SMOOTH",
+"211 630 OFFCURVE",
+"190 651 OFFCURVE",
+"165 651 CURVE SMOOTH",
+"140 651 OFFCURVE",
+"120 630 OFFCURVE",
+"120 605 CURVE SMOOTH"
+);
+}
+);
+width = 0;
+}
+);
+note = uni0310;
+unicode = 0310;
+}

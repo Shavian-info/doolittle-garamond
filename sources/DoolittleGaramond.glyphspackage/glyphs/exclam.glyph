@@ -1,0 +1,134 @@
+{
+glyphname = exclam;
+layers = (
+{
+hints = (
+{
+horizontal = 1;
+place = "{-14, 120}";
+type = Stem;
+},
+{
+place = "{114, 92}";
+type = Stem;
+},
+{
+place = "{100, 120}";
+type = Stem;
+}
+);
+layerId = "C031F9FA-A6EF-4931-8223-9B74B76ACA31";
+paths = (
+{
+closed = 1;
+nodes = (
+"114 535 OFFCURVE",
+"128 358 OFFCURVE",
+"140 244 CURVE SMOOTH",
+"143 215 OFFCURVE",
+"148 205 OFFCURVE",
+"158 205 CURVE SMOOTH",
+"168 205 OFFCURVE",
+"173.68 221.92 OFFCURVE",
+"176 244 CURVE SMOOTH",
+"187.92 357.38 OFFCURVE",
+"206 535 OFFCURVE",
+"206 598 CURVE SMOOTH",
+"206 625 OFFCURVE",
+"188 649 OFFCURVE",
+"161 649 CURVE SMOOTH",
+"134 649 OFFCURVE",
+"114 625 OFFCURVE",
+"114 598 CURVE SMOOTH"
+);
+},
+{
+closed = 1;
+nodes = (
+"127 106 OFFCURVE",
+"100 79 OFFCURVE",
+"100 46 CURVE SMOOTH",
+"100 13 OFFCURVE",
+"127 -14 OFFCURVE",
+"160 -14 CURVE SMOOTH",
+"193 -14 OFFCURVE",
+"220 13 OFFCURVE",
+"220 46 CURVE SMOOTH",
+"220 79 OFFCURVE",
+"193 106 OFFCURVE",
+"160 106 CURVE SMOOTH"
+);
+}
+);
+width = 285;
+},
+{
+hints = (
+{
+horizontal = 1;
+place = "{-14, 111}";
+type = Stem;
+},
+{
+place = "{189, 34}";
+type = Stem;
+},
+{
+place = "{260, 97}";
+type = Stem;
+},
+{
+place = "{92, 103}";
+type = Stem;
+}
+);
+layerId = m002;
+paths = (
+{
+closed = 1;
+nodes = (
+"241 510 OFFCURVE",
+"213 358 OFFCURVE",
+"189 244 CURVE SMOOTH",
+"183 215 OFFCURVE",
+"185 205 OFFCURVE",
+"194 205 CURVE SMOOTH",
+"203 205 OFFCURVE",
+"213 222 OFFCURVE",
+"223 244 CURVE SMOOTH",
+"272 358 OFFCURVE",
+"330 488 OFFCURVE",
+"357 575 CURVE SMOOTH",
+"368 612 OFFCURVE",
+"364 649 OFFCURVE",
+"332 649 CURVE SMOOTH",
+"298 649 OFFCURVE",
+"272 612 OFFCURVE",
+"260 573 CURVE SMOOTH"
+);
+},
+{
+closed = 1;
+nodes = (
+"120 97 OFFCURVE",
+"92 68 OFFCURVE",
+"92 33 CURVE SMOOTH",
+"92 9 OFFCURVE",
+"108 -14 OFFCURVE",
+"132 -14 CURVE SMOOTH",
+"167 -14 OFFCURVE",
+"195 16 OFFCURVE",
+"195 51 CURVE SMOOTH",
+"195 75 OFFCURVE",
+"179 97 OFFCURVE",
+"155 97 CURVE SMOOTH"
+);
+}
+);
+width = 248;
+}
+);
+leftKerningGroup = exclam;
+note = exclam;
+unicode = 0021;
+}

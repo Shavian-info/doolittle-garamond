@@ -1,0 +1,116 @@
+{
+glyphname = dieresiscomb.sc;
+layers = (
+{
+hints = (
+{
+horizontal = 1;
+place = "{474, 100}";
+type = Stem;
+},
+{
+place = "{14, 100}";
+type = Stem;
+},
+{
+place = "{191, 100}";
+type = Stem;
+}
+);
+layerId = "C031F9FA-A6EF-4931-8223-9B74B76ACA31";
+paths = (
+{
+closed = 1;
+nodes = (
+"39 574 OFFCURVE",
+"14 549 OFFCURVE",
+"14 524 CURVE SMOOTH",
+"14 499 OFFCURVE",
+"39 474 OFFCURVE",
+"64 474 CURVE SMOOTH",
+"89 474 OFFCURVE",
+"114 499 OFFCURVE",
+"114 524 CURVE SMOOTH",
+"114 549 OFFCURVE",
+"89 574 OFFCURVE",
+"64 574 CURVE SMOOTH"
+);
+},
+{
+closed = 1;
+nodes = (
+"216 574 OFFCURVE",
+"191 549 OFFCURVE",
+"191 524 CURVE SMOOTH",
+"191 499 OFFCURVE",
+"216 474 OFFCURVE",
+"241 474 CURVE SMOOTH",
+"266 474 OFFCURVE",
+"291 499 OFFCURVE",
+"291 524 CURVE SMOOTH",
+"291 549 OFFCURVE",
+"266 574 OFFCURVE",
+"241 574 CURVE SMOOTH"
+);
+}
+);
+width = 0;
+},
+{
+hints = (
+{
+horizontal = 1;
+place = "{524, 100}";
+type = Stem;
+},
+{
+place = "{10, 90}";
+type = Stem;
+},
+{
+place = "{161, 90}";
+type = Stem;
+}
+);
+layerId = m002;
+paths = (
+{
+closed = 1;
+nodes = (
+"34 624 OFFCURVE",
+"10 595 OFFCURVE",
+"10 563 CURVE SMOOTH",
+"10 543 OFFCURVE",
+"25 524 OFFCURVE",
+"45 524 CURVE SMOOTH",
+"75 524 OFFCURVE",
+"100 551 OFFCURVE",
+"100 581 CURVE SMOOTH",
+"100 602 OFFCURVE",
+"87 624 OFFCURVE",
+"66 624 CURVE SMOOTH"
+);
+},
+{
+closed = 1;
+nodes = (
+"185 624 OFFCURVE",
+"161 595 OFFCURVE",
+"161 563 CURVE SMOOTH",
+"161 543 OFFCURVE",
+"176 524 OFFCURVE",
+"196 524 CURVE SMOOTH",
+"226 524 OFFCURVE",
+"251 551 OFFCURVE",
+"251 581 CURVE SMOOTH",
+"251 602 OFFCURVE",
+"238 624 OFFCURVE",
+"217 624 CURVE SMOOTH"
+);
+}
+);
+width = 0;
+}
+);
+note = uni0308.sc;
+}

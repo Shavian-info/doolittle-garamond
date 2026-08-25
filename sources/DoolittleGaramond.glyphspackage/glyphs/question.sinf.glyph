@@ -1,0 +1,184 @@
+{
+glyphname = question.sinf;
+layers = (
+{
+hints = (
+{
+horizontal = 1;
+place = "{-152, 78}";
+type = Stem;
+},
+{
+horizontal = 1;
+place = "{189, 64}";
+type = Stem;
+},
+{
+place = "{62, 35}";
+type = Stem;
+},
+{
+place = "{168, 33}";
+type = Stem;
+},
+{
+place = "{53, 78}";
+type = Stem;
+}
+);
+layerId = "C031F9FA-A6EF-4931-8223-9B74B76ACA31";
+paths = (
+{
+closed = 1;
+nodes = (
+"59 253 OFFCURVE",
+"44 242 OFFCURVE",
+"44 231 CURVE SMOOTH",
+"44 215 OFFCURVE",
+"58 189 OFFCURVE",
+"72 189 CURVE SMOOTH",
+"127 189 OFFCURVE",
+"168 164 OFFCURVE",
+"168 131 CURVE SMOOTH",
+"168 114 OFFCURVE",
+"146 96 OFFCURVE",
+"128 88 CURVE SMOOTH",
+"88 69 OFFCURVE",
+"62 55 OFFCURVE",
+"62 34 CURVE SMOOTH",
+"62 7 OFFCURVE",
+"69 -5 OFFCURVE",
+"73 -18 CURVE SMOOTH",
+"76 -28 OFFCURVE",
+"82 -35 OFFCURVE",
+"87 -35 CURVE SMOOTH",
+"93 -35 OFFCURVE",
+"97 -28 OFFCURVE",
+"97 -22 CURVE",
+"98 -3 OFFCURVE",
+"100 15 OFFCURVE",
+"118 26 CURVE SMOOTH",
+"139 39 OFFCURVE",
+"145 42 OFFCURVE",
+"174 56 CURVE",
+"187 63 OFFCURVE",
+"201 78 OFFCURVE",
+"201 107 CURVE SMOOTH",
+"201 164 OFFCURVE",
+"142 253 OFFCURVE",
+"70 253 CURVE SMOOTH"
+);
+},
+{
+closed = 1;
+nodes = (
+"70 -74 OFFCURVE",
+"53 -91 OFFCURVE",
+"53 -113 CURVE SMOOTH",
+"53 -135 OFFCURVE",
+"70 -152 OFFCURVE",
+"92 -152 CURVE SMOOTH",
+"114 -152 OFFCURVE",
+"131 -135 OFFCURVE",
+"131 -113 CURVE SMOOTH",
+"131 -91 OFFCURVE",
+"114 -74 OFFCURVE",
+"92 -74 CURVE SMOOTH"
+);
+}
+);
+width = 230;
+},
+{
+hints = (
+{
+horizontal = 1;
+place = "{-152, 72}";
+type = Stem;
+},
+{
+horizontal = 1;
+place = "{200, 53}";
+type = Stem;
+},
+{
+place = "{62, 21}";
+type = Stem;
+},
+{
+place = "{17, 72}";
+type = Stem;
+}
+);
+layerId = m002;
+paths = (
+{
+closed = 1;
+nodes = (
+"132 253 OFFCURVE",
+"114 242 OFFCURVE",
+"111 231 CURVE",
+"106 215 OFFCURVE",
+"113 197 OFFCURVE",
+"126 197 CURVE SMOOTH",
+"137 197 OFFCURVE",
+"144 200 OFFCURVE",
+"155 200 CURVE SMOOTH",
+"196 199 OFFCURVE",
+"207 171 OFFCURVE",
+"195 131 CURVE SMOOTH",
+"190 114 OFFCURVE",
+"164 96 OFFCURVE",
+"145 88 CURVE SMOOTH",
+"100 68 OFFCURVE",
+"72 54 OFFCURVE",
+"67 32 CURVE SMOOTH",
+"61 4 OFFCURVE",
+"63 -4 OFFCURVE",
+"62 -18 CURVE",
+"62 -28 OFFCURVE",
+"64 -35 OFFCURVE",
+"69 -35 CURVE SMOOTH",
+"75 -35 OFFCURVE",
+"81 -28 OFFCURVE",
+"83 -22 CURVE SMOOTH",
+"90 -3 OFFCURVE",
+"97 15 OFFCURVE",
+"117 26 CURVE SMOOTH",
+"141 39 OFFCURVE",
+"147 42 OFFCURVE",
+"178 56 CURVE",
+"192 63 OFFCURVE",
+"210 78 OFFCURVE",
+"219 107 CURVE SMOOTH",
+"228 138 OFFCURVE",
+"221 189 OFFCURVE",
+"198 223 CURVE SMOOTH",
+"185 243 OFFCURVE",
+"162 253 OFFCURVE",
+"142 253 CURVE SMOOTH"
+);
+},
+{
+closed = 1;
+nodes = (
+"44 -80 OFFCURVE",
+"23 -96 OFFCURVE",
+"17 -116 CURVE SMOOTH",
+"11 -136 OFFCURVE",
+"22 -152 OFFCURVE",
+"42 -152 CURVE SMOOTH",
+"62 -152 OFFCURVE",
+"83 -136 OFFCURVE",
+"89 -116 CURVE SMOOTH",
+"95 -96 OFFCURVE",
+"84 -80 OFFCURVE",
+"64 -80 CURVE SMOOTH"
+);
+}
+);
+width = 230;
+}
+);
+note = question.sinf;
+}

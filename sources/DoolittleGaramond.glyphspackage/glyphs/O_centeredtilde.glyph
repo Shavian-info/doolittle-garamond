@@ -1,0 +1,152 @@
+{
+glyphname = Ocenteredtilde;
+layers = (
+{
+hints = (
+{
+horizontal = 1;
+place = "{-14, 39}";
+type = Stem;
+},
+{
+horizontal = 1;
+place = "{301, 70}";
+type = Stem;
+},
+{
+horizontal = 1;
+place = "{625, 39}";
+type = Stem;
+},
+{
+place = "{45, 100}";
+type = Stem;
+},
+{
+place = "{621, 96}";
+type = Stem;
+}
+);
+layerId = "C031F9FA-A6EF-4931-8223-9B74B76ACA31";
+paths = (
+{
+closed = 1;
+nodes = (
+"621 301 LINE",
+"620 132 OFFCURVE",
+"544 25 OFFCURVE",
+"395 25 CURVE SMOOTH",
+"261 25 OFFCURVE",
+"163 151 OFFCURVE",
+"145 301 CURVE"
+);
+},
+{
+closed = 1;
+nodes = (
+"143 371 LINE",
+"151 503 OFFCURVE",
+"234 625 OFFCURVE",
+"375 625 CURVE SMOOTH",
+"516 625 OFFCURVE",
+"599 524 OFFCURVE",
+"617 371 CURVE"
+);
+},
+{
+closed = 1;
+nodes = (
+"45 130 OFFCURVE",
+"205 -14 OFFCURVE",
+"382 -14 CURVE SMOOTH",
+"601 -14 OFFCURVE",
+"717 155 OFFCURVE",
+"717 335 CURVE SMOOTH",
+"717 532 OFFCURVE",
+"564 664 OFFCURVE",
+"390 664 CURVE SMOOTH",
+"166 664 OFFCURVE",
+"45 501 OFFCURVE",
+"45 320 CURVE SMOOTH"
+);
+}
+);
+width = 763;
+},
+{
+hints = (
+{
+horizontal = 1;
+place = "{-14, 39}";
+type = Stem;
+},
+{
+horizontal = 1;
+place = "{301, 70}";
+type = Stem;
+},
+{
+horizontal = 1;
+place = "{625, 39}";
+type = Stem;
+},
+{
+place = "{45, 100}";
+type = Stem;
+},
+{
+place = "{621, 96}";
+type = Stem;
+}
+);
+layerId = m002;
+paths = (
+{
+closed = 1;
+nodes = (
+"621 301 LINE",
+"620 132 OFFCURVE",
+"544 25 OFFCURVE",
+"395 25 CURVE SMOOTH",
+"261 25 OFFCURVE",
+"163 151 OFFCURVE",
+"145 301 CURVE"
+);
+},
+{
+closed = 1;
+nodes = (
+"143 371 LINE",
+"151 503 OFFCURVE",
+"234 625 OFFCURVE",
+"375 625 CURVE SMOOTH",
+"516 625 OFFCURVE",
+"599 524 OFFCURVE",
+"617 371 CURVE"
+);
+},
+{
+closed = 1;
+nodes = (
+"45 130 OFFCURVE",
+"205 -14 OFFCURVE",
+"382 -14 CURVE SMOOTH",
+"601 -14 OFFCURVE",
+"717 155 OFFCURVE",
+"717 335 CURVE SMOOTH",
+"717 532 OFFCURVE",
+"564 664 OFFCURVE",
+"390 664 CURVE SMOOTH",
+"166 664 OFFCURVE",
+"45 501 OFFCURVE",
+"45 320 CURVE SMOOTH"
+);
+}
+);
+width = 763;
+}
+);
+note = uni019F;
+rightKerningGroup = D;
+unicode = 019F;
+}

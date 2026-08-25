@@ -1,0 +1,128 @@
+{
+glyphname = seven.sinf;
+layers = (
+{
+hints = (
+{
+horizontal = 1;
+place = "{-154, 21}";
+type = Stem;
+},
+{
+horizontal = 1;
+place = "{140, 50}";
+type = Stem;
+},
+{
+place = "{17, 266}";
+type = Stem;
+}
+);
+layerId = "C031F9FA-A6EF-4931-8223-9B74B76ACA31";
+paths = (
+{
+closed = 1;
+nodes = (
+"88 -94 LINE SMOOTH",
+"75 -115 OFFCURVE",
+"67 -133 OFFCURVE",
+"67 -137 CURVE SMOOTH",
+"67 -148 OFFCURVE",
+"76 -154 OFFCURVE",
+"91 -154 CURVE SMOOTH",
+"98 -154 OFFCURVE",
+"105 -138 OFFCURVE",
+"111 -127 CURVE SMOOTH",
+"260 128 LINE",
+"269 145 OFFCURVE",
+"283 164 OFFCURVE",
+"283 180 CURVE SMOOTH",
+"283 187 OFFCURVE",
+"276 190 OFFCURVE",
+"269 190 CURVE SMOOTH",
+"50 190 LINE SMOOTH",
+"41 190 OFFCURVE",
+"38 187 OFFCURVE",
+"36 179 CURVE",
+"34 173 OFFCURVE",
+"17 125 OFFCURVE",
+"17 103 CURVE SMOOTH",
+"17 97 OFFCURVE",
+"22 91 OFFCURVE",
+"26 91 CURVE SMOOTH",
+"35 91 OFFCURVE",
+"60 140 OFFCURVE",
+"79 140 CURVE SMOOTH",
+"212 140 LINE SMOOTH",
+"227 140 OFFCURVE",
+"224 135 OFFCURVE",
+"222 131 CURVE"
+);
+}
+);
+width = 300;
+},
+{
+hints = (
+{
+horizontal = 1;
+place = "{-154, 21}";
+type = Stem;
+},
+{
+horizontal = 1;
+place = "{140, 50}";
+type = Stem;
+},
+{
+place = "{24, 288}";
+type = Stem;
+}
+);
+layerId = m002;
+paths = (
+{
+closed = 1;
+nodes = (
+"48 -100 LINE SMOOTH",
+"38 -112 OFFCURVE",
+"25 -128 OFFCURVE",
+"24 -132 CURVE",
+"19 -147 OFFCURVE",
+"24 -154 OFFCURVE",
+"38 -154 CURVE SMOOTH",
+"42 -154 OFFCURVE",
+"55 -138 OFFCURVE",
+"64 -127 CURVE SMOOTH",
+"273 128 LINE SMOOTH",
+"291 149 OFFCURVE",
+"300 158 OFFCURVE",
+"314 176 CURVE",
+"316 180 OFFCURVE",
+"316 190 OFFCURVE",
+"312 190 CURVE SMOOTH",
+"101 190 LINE SMOOTH",
+"98 190 OFFCURVE",
+"93 188 OFFCURVE",
+"88 179 CURVE SMOOTH",
+"84 172 OFFCURVE",
+"34 93 OFFCURVE",
+"49 93 CURVE SMOOTH",
+"58 93 OFFCURVE",
+"72 110 OFFCURVE",
+"77 117 CURVE",
+"88 134 OFFCURVE",
+"96 140 OFFCURVE",
+"116 140 CURVE SMOOTH",
+"240 140 LINE SMOOTH",
+"254 140 OFFCURVE",
+"249 135 OFFCURVE",
+"246 131 CURVE"
+);
+}
+);
+width = 300;
+}
+);
+note = seven.sinf;
+}

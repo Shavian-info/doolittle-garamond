@@ -1,0 +1,141 @@
+{
+glyphname = exclamdown;
+layers = (
+{
+hints = (
+{
+horizontal = 1;
+place = "{-180, 21}";
+target = up;
+type = BottomGhost;
+},
+{
+horizontal = 1;
+place = "{374, 120}";
+type = Stem;
+},
+{
+place = "{74, 100}";
+type = Stem;
+},
+{
+place = "{97, 50}";
+type = Stem;
+},
+{
+place = "{65, 120}";
+type = Stem;
+}
+);
+layerId = "C031F9FA-A6EF-4931-8223-9B74B76ACA31";
+paths = (
+{
+closed = 1;
+nodes = (
+"159 -180 OFFCURVE",
+"174 -144 OFFCURVE",
+"174 -108 CURVE SMOOTH",
+"174 -21 OFFCURVE",
+"159 95 OFFCURVE",
+"147 211 CURVE SMOOTH",
+"145 233 OFFCURVE",
+"135 263 OFFCURVE",
+"125 263 CURVE SMOOTH",
+"110 263 OFFCURVE",
+"99 234 OFFCURVE",
+"97 205 CURVE SMOOTH",
+"87 87 OFFCURVE",
+"74 -43 OFFCURVE",
+"74 -106 CURVE SMOOTH",
+"74 -145 OFFCURVE",
+"90 -180 OFFCURVE",
+"126 -180 CURVE SMOOTH"
+);
+},
+{
+closed = 1;
+nodes = (
+"158 374 OFFCURVE",
+"185 401 OFFCURVE",
+"185 434 CURVE SMOOTH",
+"185 467 OFFCURVE",
+"158 494 OFFCURVE",
+"125 494 CURVE SMOOTH",
+"92 494 OFFCURVE",
+"65 467 OFFCURVE",
+"65 434 CURVE SMOOTH",
+"65 401 OFFCURVE",
+"92 374 OFFCURVE",
+"125 374 CURVE SMOOTH"
+);
+}
+);
+width = 275;
+},
+{
+hints = (
+{
+horizontal = 1;
+place = "{-180, 21}";
+target = up;
+type = BottomGhost;
+},
+{
+horizontal = 1;
+place = "{374, 120}";
+type = Stem;
+},
+{
+place = "{176, 48}";
+type = Stem;
+}
+);
+layerId = m002;
+paths = (
+{
+closed = 1;
+nodes = (
+"117 -180 OFFCURVE",
+"141 -144 OFFCURVE",
+"152 -108 CURVE SMOOTH",
+"179 -21 OFFCURVE",
+"200 95 OFFCURVE",
+"224 211 CURVE SMOOTH",
+"229 233 OFFCURVE",
+"229 263 OFFCURVE",
+"220 263 CURVE SMOOTH",
+"206 263 OFFCURVE",
+"187 234 OFFCURVE",
+"176 205 CURVE SMOOTH",
+"131 87 OFFCURVE",
+"79 -43 OFFCURVE",
+"60 -106 CURVE SMOOTH",
+"48 -145 OFFCURVE",
+"52 -180 OFFCURVE",
+"86 -180 CURVE SMOOTH"
+);
+},
+{
+closed = 1;
+nodes = (
+"285 374 OFFCURVE",
+"318 401 OFFCURVE",
+"328 434 CURVE SMOOTH",
+"338 467 OFFCURVE",
+"322 494 OFFCURVE",
+"291 494 CURVE SMOOTH",
+"260 494 OFFCURVE",
+"226 467 OFFCURVE",
+"216 434 CURVE SMOOTH",
+"206 401 OFFCURVE",
+"223 374 OFFCURVE",
+"254 374 CURVE SMOOTH"
+);
+}
+);
+width = 259;
+}
+);
+note = exclamdown;
+unicode = 00A1;
+}

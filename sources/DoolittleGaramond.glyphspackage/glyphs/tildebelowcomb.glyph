@@ -1,0 +1,109 @@
+{
+glyphname = tildebelowcomb;
+layers = (
+{
+hints = (
+{
+horizontal = 1;
+place = "{-172, 73}";
+type = Stem;
+},
+{
+place = "{50, 260}";
+type = Stem;
+},
+{
+horizontal = 1;
+place = "{-156, 73}";
+type = Stem;
+}
+);
+layerId = "C031F9FA-A6EF-4931-8223-9B74B76ACA31";
+paths = (
+{
+closed = 1;
+nodes = (
+"292 -60 OFFCURVE",
+"278 -99 OFFCURVE",
+"240 -99 CURVE SMOOTH",
+"186 -99 OFFCURVE",
+"183 -83 OFFCURVE",
+"137 -83 CURVE SMOOTH",
+"84 -83 OFFCURVE",
+"50 -166 OFFCURVE",
+"50 -170 CURVE SMOOTH",
+"50 -181 OFFCURVE",
+"55 -189 OFFCURVE",
+"63 -189 CURVE SMOOTH",
+"69 -189 OFFCURVE",
+"82 -156 OFFCURVE",
+"120 -156 CURVE SMOOTH",
+"174 -156 OFFCURVE",
+"182 -172 OFFCURVE",
+"228 -172 CURVE SMOOTH",
+"281 -172 OFFCURVE",
+"310 -84 OFFCURVE",
+"310 -80 CURVE SMOOTH",
+"310 -69 OFFCURVE",
+"306 -60 OFFCURVE",
+"300 -60 CURVE SMOOTH"
+);
+}
+);
+width = 0;
+},
+{
+hints = (
+{
+horizontal = 1;
+place = "{-195, 61}";
+type = Stem;
+},
+{
+place = "{26, 268}";
+type = Stem;
+},
+{
+horizontal = 1;
+place = "{-202, 60}";
+type = Stem;
+}
+);
+layerId = m002;
+paths = (
+{
+closed = 1;
+nodes = (
+"48 -232 OFFCURVE",
+"72 -195 OFFCURVE",
+"97 -195 CURVE SMOOTH",
+"122 -195 OFFCURVE",
+"184 -202 OFFCURVE",
+"209 -202 CURVE SMOOTH",
+"234 -202 OFFCURVE",
+"294 -135 OFFCURVE",
+"294 -125 CURVE SMOOTH",
+"294 -115 OFFCURVE",
+"288 -108 OFFCURVE",
+"278 -108 CURVE SMOOTH",
+"270 -108 OFFCURVE",
+"256 -142 OFFCURVE",
+"221 -142 CURVE SMOOTH",
+"196 -142 OFFCURVE",
+"139 -134 OFFCURVE",
+"114 -134 CURVE SMOOTH",
+"89 -134 OFFCURVE",
+"26 -202 OFFCURVE",
+"26 -212 CURVE SMOOTH",
+"26 -222 OFFCURVE",
+"30 -232 OFFCURVE",
+"40 -232 CURVE SMOOTH"
+);
+}
+);
+width = 0;
+}
+);
+note = uni0330;
+unicode = 0330;
+}

@@ -1,0 +1,15 @@
+{
+glyphname = figurespace;
+layers = (
+{
+layerId = "C031F9FA-A6EF-4931-8223-9B74B76ACA31";
+width = 528;
+},
+{
+layerId = m002;
+width = 480;
+}
+);
+note = uni2007;
+unicode = 2007;
+}

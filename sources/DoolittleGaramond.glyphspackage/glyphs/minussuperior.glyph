@@ -1,0 +1,75 @@
+{
+glyphname = minussuperior;
+layers = (
+{
+hints = (
+{
+horizontal = 1;
+place = "{567, 45}";
+type = Stem;
+},
+{
+place = "{32, 311}";
+type = Stem;
+}
+);
+layerId = "C031F9FA-A6EF-4931-8223-9B74B76ACA31";
+paths = (
+{
+closed = 1;
+nodes = (
+"48 612 LINE SMOOTH",
+"34 612 OFFCURVE",
+"32 585 OFFCURVE",
+"32 580 CURVE SMOOTH",
+"32 576 OFFCURVE",
+"35 567 OFFCURVE",
+"42 567 CURVE SMOOTH",
+"322 567 LINE SMOOTH",
+"337 567 OFFCURVE",
+"343 586 OFFCURVE",
+"343 599 CURVE SMOOTH",
+"343 603 OFFCURVE",
+"339 612 OFFCURVE",
+"334 612 CURVE SMOOTH"
+);
+}
+);
+width = 379;
+},
+{
+hints = (
+{
+horizontal = 1;
+place = "{222, 60}";
+type = Stem;
+}
+);
+layerId = m002;
+paths = (
+{
+closed = 1;
+nodes = (
+"519 222 LINE SMOOTH",
+"541 222 OFFCURVE",
+"544 247 OFFCURVE",
+"550 268 CURVE SMOOTH",
+"552 275 OFFCURVE",
+"544 282 OFFCURVE",
+"537 282 CURVE SMOOTH",
+"74 282 LINE SMOOTH",
+"53 282 OFFCURVE",
+"50 243 OFFCURVE",
+"50 234 CURVE SMOOTH",
+"50 228 OFFCURVE",
+"57 222 OFFCURVE",
+"64 222 CURVE SMOOTH"
+);
+}
+);
+width = 600;
+}
+);
+note = uni207B;
+unicode = 207B;
+}

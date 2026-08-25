@@ -1,0 +1,142 @@
+{
+glyphname = l.sinf;
+layers = (
+{
+hints = (
+{
+horizontal = 1;
+place = "{-144, 25}";
+type = Stem;
+},
+{
+horizontal = 1;
+place = "{235, 22}";
+type = Stem;
+},
+{
+horizontal = 1;
+place = "{261, 20}";
+type = Stem;
+},
+{
+place = "{54, 54}";
+type = Stem;
+}
+);
+layerId = "C031F9FA-A6EF-4931-8223-9B74B76ACA31";
+paths = (
+{
+closed = 1;
+nodes = (
+"108 195 LINE SMOOTH",
+"108 249 OFFCURVE",
+"112 270 OFFCURVE",
+"112 277 CURVE SMOOTH",
+"112 279 OFFCURVE",
+"105 281 OFFCURVE",
+"101 281 CURVE SMOOTH",
+"99 281 LINE",
+"78 274 OFFCURVE",
+"57 264 OFFCURVE",
+"24 257 CURVE",
+"20 256 OFFCURVE",
+"17 251 OFFCURVE",
+"17 246 CURVE SMOOTH",
+"17 241 OFFCURVE",
+"20 236 OFFCURVE",
+"24 235 CURVE",
+"45 231 OFFCURVE",
+"54 213 OFFCURVE",
+"54 191 CURVE SMOOTH",
+"54 -97 LINE SMOOTH",
+"54 -113 OFFCURVE",
+"39 -115 OFFCURVE",
+"26 -119 CURVE SMOOTH",
+"15 -122 OFFCURVE",
+"11 -128 OFFCURVE",
+"11 -134 CURVE SMOOTH",
+"11 -140 OFFCURVE",
+"19 -144 OFFCURVE",
+"26 -144 CURVE SMOOTH",
+"136 -144 LINE SMOOTH",
+"143 -144 OFFCURVE",
+"151 -140 OFFCURVE",
+"151 -134 CURVE SMOOTH",
+"151 -128 OFFCURVE",
+"147 -122 OFFCURVE",
+"136 -119 CURVE SMOOTH",
+"123 -115 OFFCURVE",
+"108 -113 OFFCURVE",
+"108 -97 CURVE SMOOTH"
+);
+}
+);
+width = 154;
+},
+{
+hints = (
+{
+horizontal = 1;
+place = "{-144, 25}";
+type = Stem;
+},
+{
+horizontal = 1;
+place = "{261, 20}";
+type = Stem;
+},
+{
+place = "{-37, 213}";
+type = Stem;
+}
+);
+layerId = m002;
+paths = (
+{
+closed = 1;
+nodes = (
+"148 195 LINE SMOOTH",
+"165 249 OFFCURVE",
+"174 270 OFFCURVE",
+"176 277 CURVE",
+"177 279 OFFCURVE",
+"171 281 OFFCURVE",
+"168 281 CURVE SMOOTH",
+"166 281 LINE",
+"146 274 OFFCURVE",
+"124 264 OFFCURVE",
+"93 257 CURVE",
+"92 255 OFFCURVE",
+"87 237 OFFCURVE",
+"87 235 CURVE",
+"104 231 OFFCURVE",
+"103 200 OFFCURVE",
+"100 191 CURVE SMOOTH",
+"12 -97 LINE SMOOTH",
+"7 -113 OFFCURVE",
+"-7 -115 OFFCURVE",
+"-20 -119 CURVE SMOOTH",
+"-27 -121 OFFCURVE",
+"-35 -128 OFFCURVE",
+"-37 -134 CURVE SMOOTH",
+"-39 -140 OFFCURVE",
+"-31 -144 OFFCURVE",
+"-28 -144 CURVE SMOOTH",
+"68 -144 LINE SMOOTH",
+"71 -144 OFFCURVE",
+"82 -140 OFFCURVE",
+"84 -134 CURVE SMOOTH",
+"86 -128 OFFCURVE",
+"81 -121 OFFCURVE",
+"76 -119 CURVE SMOOTH",
+"66 -115 OFFCURVE",
+"54 -113 OFFCURVE",
+"59 -97 CURVE SMOOTH"
+);
+}
+);
+width = 154;
+}
+);
+note = l.sinf;
+}

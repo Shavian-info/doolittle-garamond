@@ -1,0 +1,95 @@
+{
+glyphname = caroncomb.alt1;
+layers = (
+{
+hints = (
+{
+horizontal = 1;
+place = "{535, 170}";
+type = Stem;
+},
+{
+place = "{34, 45}";
+type = Stem;
+}
+);
+layerId = "C031F9FA-A6EF-4931-8223-9B74B76ACA31";
+paths = (
+{
+closed = 1;
+nodes = (
+"26.99 637.68 OFFCURVE",
+"34 624 OFFCURVE",
+"34 611 CURVE SMOOTH",
+"34 591 OFFCURVE",
+"26.31 574.31 OFFCURVE",
+"15 563 CURVE SMOOTH",
+"8.64 556.64 OFFCURVE",
+"0 550 OFFCURVE",
+"0 543 CURVE SMOOTH",
+"0 536 OFFCURVE",
+"4 535 OFFCURVE",
+"14 535 CURVE SMOOTH",
+"29 535 OFFCURVE",
+"79 582 OFFCURVE",
+"79 644 CURVE SMOOTH",
+"79 674 OFFCURVE",
+"63 705 OFFCURVE",
+"34 705 CURVE SMOOTH",
+"16 705 OFFCURVE",
+"0 693 OFFCURVE",
+"0 675 CURVE SMOOTH",
+"0 662 OFFCURVE",
+"7.78 653.68 OFFCURVE",
+"17 646 CURVE SMOOTH"
+);
+}
+);
+width = 0;
+},
+{
+hints = (
+{
+horizontal = 1;
+place = "{529, 23}";
+type = Stem;
+},
+{
+place = "{231, 46}";
+type = Stem;
+}
+);
+layerId = m002;
+paths = (
+{
+closed = 1;
+nodes = (
+"207 653 OFFCURVE",
+"231 645 OFFCURVE",
+"231 621 CURVE SMOOTH",
+"231 580 OFFCURVE",
+"201.97 560.31 OFFCURVE",
+"186 552 CURVE SMOOTH",
+"178.07 547.87 OFFCURVE",
+"169 546 OFFCURVE",
+"169 537 CURVE SMOOTH",
+"169 531 OFFCURVE",
+"177 529 OFFCURVE",
+"183 529 CURVE SMOOTH",
+"208 529 OFFCURVE",
+"277 555 OFFCURVE",
+"277 651 CURVE SMOOTH",
+"277 678 OFFCURVE",
+"263 707 OFFCURVE",
+"236 707 CURVE SMOOTH",
+"220 707 OFFCURVE",
+"207 693 OFFCURVE",
+"207 677 CURVE SMOOTH"
+);
+}
+);
+width = 0;
+}
+);
+note = uni030C.alt1;
+}

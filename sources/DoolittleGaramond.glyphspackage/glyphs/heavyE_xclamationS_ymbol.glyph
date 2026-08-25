@@ -1,0 +1,141 @@
+{
+glyphname = heavyExclamationSymbol;
+layers = (
+{
+hints = (
+{
+horizontal = 1;
+place = "{-29, 150}";
+type = Stem;
+},
+{
+horizontal = 1;
+place = "{651, -20}";
+target = down;
+type = TopGhost;
+},
+{
+place = "{86, 134}";
+type = Stem;
+},
+{
+place = "{78, 150}";
+type = Stem;
+}
+);
+layerId = "C031F9FA-A6EF-4931-8223-9B74B76ACA31";
+paths = (
+{
+closed = 1;
+nodes = (
+"86 496 OFFCURVE",
+"106 371 OFFCURVE",
+"118 255 CURVE SMOOTH",
+"120 232 OFFCURVE",
+"123 203 OFFCURVE",
+"150 203 CURVE SMOOTH",
+"176 203 OFFCURVE",
+"180 234 OFFCURVE",
+"183 255 CURVE SMOOTH",
+"198 367 OFFCURVE",
+"220 471 OFFCURVE",
+"220 562 CURVE SMOOTH",
+"220 598 OFFCURVE",
+"204 651 OFFCURVE",
+"154 651 CURVE SMOOTH",
+"105 651 OFFCURVE",
+"86 603 OFFCURVE",
+"86 560 CURVE SMOOTH"
+);
+},
+{
+closed = 1;
+nodes = (
+"113 121 OFFCURVE",
+"78 90 OFFCURVE",
+"78 46 CURVE SMOOTH",
+"78 7 OFFCURVE",
+"108 -29 OFFCURVE",
+"152 -29 CURVE SMOOTH",
+"191 -29 OFFCURVE",
+"228 2 OFFCURVE",
+"228 46 CURVE SMOOTH",
+"228 85 OFFCURVE",
+"196 121 OFFCURVE",
+"152 121 CURVE SMOOTH"
+);
+}
+);
+width = 285;
+},
+{
+hints = (
+{
+horizontal = 1;
+place = "{-29, 150}";
+type = Stem;
+},
+{
+horizontal = 1;
+place = "{651, -20}";
+target = down;
+type = TopGhost;
+},
+{
+place = "{86, 134}";
+type = Stem;
+},
+{
+place = "{78, 150}";
+type = Stem;
+}
+);
+layerId = m002;
+paths = (
+{
+closed = 1;
+nodes = (
+"86 496 OFFCURVE",
+"106 371 OFFCURVE",
+"118 255 CURVE SMOOTH",
+"120 232 OFFCURVE",
+"123 203 OFFCURVE",
+"150 203 CURVE SMOOTH",
+"176 203 OFFCURVE",
+"180 234 OFFCURVE",
+"183 255 CURVE SMOOTH",
+"198 367 OFFCURVE",
+"220 471 OFFCURVE",
+"220 562 CURVE SMOOTH",
+"220 598 OFFCURVE",
+"204 651 OFFCURVE",
+"154 651 CURVE SMOOTH",
+"105 651 OFFCURVE",
+"86 603 OFFCURVE",
+"86 560 CURVE SMOOTH"
+);
+},
+{
+closed = 1;
+nodes = (
+"113 121 OFFCURVE",
+"78 90 OFFCURVE",
+"78 46 CURVE SMOOTH",
+"78 7 OFFCURVE",
+"108 -29 OFFCURVE",
+"152 -29 CURVE SMOOTH",
+"191 -29 OFFCURVE",
+"228 2 OFFCURVE",
+"228 46 CURVE SMOOTH",
+"228 85 OFFCURVE",
+"196 121 OFFCURVE",
+"152 121 CURVE SMOOTH"
+);
+}
+);
+width = 285;
+}
+);
+note = uni2757;
+unicode = 2757;
+}

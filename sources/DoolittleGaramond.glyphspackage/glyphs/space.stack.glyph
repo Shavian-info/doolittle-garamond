@@ -1,0 +1,14 @@
+{
+glyphname = space.stack;
+layers = (
+{
+layerId = "C031F9FA-A6EF-4931-8223-9B74B76ACA31";
+width = 330;
+},
+{
+layerId = m002;
+width = 0;
+}
+);
+note = space.stack;
+}

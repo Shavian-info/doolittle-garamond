@@ -1,0 +1,78 @@
+{
+glyphname = macroncomb.stacksc;
+layers = (
+{
+hints = (
+{
+horizontal = 1;
+place = "{490, 50}";
+type = Stem;
+},
+{
+place = "{50, 260}";
+type = Stem;
+}
+);
+layerId = "C031F9FA-A6EF-4931-8223-9B74B76ACA31";
+paths = (
+{
+closed = 1;
+nodes = (
+"74 540 LINE SMOOTH",
+"56 540 OFFCURVE",
+"50 511 OFFCURVE",
+"50 502 CURVE SMOOTH",
+"50 496 OFFCURVE",
+"57 490 OFFCURVE",
+"64 490 CURVE SMOOTH",
+"279 490 LINE SMOOTH",
+"298 490 OFFCURVE",
+"310 506 OFFCURVE",
+"310 528 CURVE SMOOTH",
+"310 534 OFFCURVE",
+"303 540 OFFCURVE",
+"297 540 CURVE SMOOTH"
+);
+}
+);
+width = 0;
+},
+{
+hints = (
+{
+horizontal = 1;
+place = "{490, 50}";
+type = Stem;
+},
+{
+place = "{50, 260}";
+type = Stem;
+}
+);
+layerId = m002;
+paths = (
+{
+closed = 1;
+nodes = (
+"74 540 LINE SMOOTH",
+"56 540 OFFCURVE",
+"50 511 OFFCURVE",
+"50 502 CURVE SMOOTH",
+"50 496 OFFCURVE",
+"57 490 OFFCURVE",
+"64 490 CURVE SMOOTH",
+"279 490 LINE SMOOTH",
+"298 490 OFFCURVE",
+"310 506 OFFCURVE",
+"310 528 CURVE SMOOTH",
+"310 534 OFFCURVE",
+"303 540 OFFCURVE",
+"297 540 CURVE SMOOTH"
+);
+}
+);
+width = 0;
+}
+);
+note = uni0304.stacksc;
+}

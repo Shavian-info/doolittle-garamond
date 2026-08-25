@@ -1,0 +1,101 @@
+{
+glyphname = commareversedabovecomb.grkstack;
+layers = (
+{
+hints = (
+{
+horizontal = 1;
+place = "{456, 22}";
+type = Stem;
+},
+{
+horizontal = 1;
+place = "{560, 60}";
+type = Stem;
+},
+{
+place = "{0, 47}";
+type = Stem;
+}
+);
+layerId = "C031F9FA-A6EF-4931-8223-9B74B76ACA31";
+paths = (
+{
+closed = 1;
+nodes = (
+"103 561 OFFCURVE",
+"120 572 OFFCURVE",
+"120 594 CURVE SMOOTH",
+"120 610 OFFCURVE",
+"102 620 OFFCURVE",
+"73 620 CURVE SMOOTH",
+"33 620 OFFCURVE",
+"0 588 OFFCURVE",
+"0 547 CURVE SMOOTH",
+"0 492 OFFCURVE",
+"53 456 OFFCURVE",
+"92 456 CURVE SMOOTH",
+"104 456 OFFCURVE",
+"110 461 OFFCURVE",
+"110 466 CURVE SMOOTH",
+"110 470 OFFCURVE",
+"105 475 OFFCURVE",
+"96 478 CURVE SMOOTH",
+"67 488 OFFCURVE",
+"47 503 OFFCURVE",
+"47 526 CURVE SMOOTH",
+"47 546 OFFCURVE",
+"64 559 OFFCURVE",
+"84 560 CURVE SMOOTH"
+);
+}
+);
+width = 0;
+},
+{
+hints = (
+{
+horizontal = 1;
+place = "{426, 21}";
+type = Stem;
+},
+{
+horizontal = 1;
+place = "{568, 78}";
+type = Stem;
+}
+);
+layerId = m002;
+paths = (
+{
+closed = 1;
+nodes = (
+"322 568 OFFCURVE",
+"344 588 OFFCURVE",
+"351 610 CURVE SMOOTH",
+"356 626 OFFCURVE",
+"346 646 OFFCURVE",
+"319 646 CURVE SMOOTH",
+"274 646 OFFCURVE",
+"214 605 OFFCURVE",
+"197 549 CURVE SMOOTH",
+"176 479 OFFCURVE",
+"220 426 OFFCURVE",
+"267 426 CURVE SMOOTH",
+"289 426 OFFCURVE",
+"297 443 OFFCURVE",
+"279 447 CURVE SMOOTH",
+"242 456 OFFCURVE",
+"227 488 OFFCURVE",
+"236 518 CURVE SMOOTH",
+"243 540 OFFCURVE",
+"276 568 OFFCURVE",
+"295 568 CURVE SMOOTH"
+);
+}
+);
+width = 0;
+}
+);
+note = uni0314.grkstack;
+}

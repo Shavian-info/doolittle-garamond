@@ -1,0 +1,126 @@
+{
+glyphname = exclam.sups;
+layers = (
+{
+hints = (
+{
+horizontal = 1;
+place = "{432, 72}";
+type = Stem;
+},
+{
+place = "{55, 78}";
+type = Stem;
+}
+);
+layerId = "C031F9FA-A6EF-4931-8223-9B74B76ACA31";
+paths = (
+{
+closed = 1;
+nodes = (
+"94 829 LINE",
+"71 828 OFFCURVE",
+"60 807 OFFCURVE",
+"60 784 CURVE SMOOTH",
+"60 746 OFFCURVE",
+"73 654 OFFCURVE",
+"81 586 CURVE SMOOTH",
+"83 569 OFFCURVE",
+"87 563 OFFCURVE",
+"93 563 CURVE SMOOTH",
+"99 563 OFFCURVE",
+"103 573 OFFCURVE",
+"105 586 CURVE SMOOTH",
+"115 654 OFFCURVE",
+"128 733 OFFCURVE",
+"128 785 CURVE SMOOTH",
+"128 807 OFFCURVE",
+"117 829 OFFCURVE",
+"95 829 CURVE SMOOTH"
+);
+},
+{
+closed = 1;
+nodes = (
+"73 504 OFFCURVE",
+"55 488 OFFCURVE",
+"55 468 CURVE SMOOTH",
+"55 448 OFFCURVE",
+"73 432 OFFCURVE",
+"94 432 CURVE SMOOTH",
+"115 432 OFFCURVE",
+"133 448 OFFCURVE",
+"133 468 CURVE SMOOTH",
+"133 488 OFFCURVE",
+"115 504 OFFCURVE",
+"94 504 CURVE SMOOTH"
+);
+}
+);
+width = 175;
+},
+{
+hints = (
+{
+horizontal = 1;
+place = "{432, 72}";
+type = Stem;
+},
+{
+place = "{254, 22}";
+type = Stem;
+},
+{
+place = "{194, 72}";
+type = Stem;
+}
+);
+layerId = m002;
+paths = (
+{
+closed = 1;
+nodes = (
+"340 829 LINE",
+"318 828 OFFCURVE",
+"302 807 OFFCURVE",
+"295 784 CURVE SMOOTH",
+"283 746 OFFCURVE",
+"267 654 OFFCURVE",
+"254 586 CURVE SMOOTH",
+"251 569 OFFCURVE",
+"252 563 OFFCURVE",
+"258 563 CURVE SMOOTH",
+"264 563 OFFCURVE",
+"270 573 OFFCURVE",
+"276 586 CURVE SMOOTH",
+"306 654 OFFCURVE",
+"342 733 OFFCURVE",
+"358 785 CURVE SMOOTH",
+"365 807 OFFCURVE",
+"362 829 OFFCURVE",
+"342 829 CURVE SMOOTH"
+);
+},
+{
+closed = 1;
+nodes = (
+"221 504 OFFCURVE",
+"200 488 OFFCURVE",
+"194 468 CURVE SMOOTH",
+"188 448 OFFCURVE",
+"199 432 OFFCURVE",
+"219 432 CURVE SMOOTH",
+"239 432 OFFCURVE",
+"260 448 OFFCURVE",
+"266 468 CURVE SMOOTH",
+"272 488 OFFCURVE",
+"261 504 OFFCURVE",
+"241 504 CURVE SMOOTH"
+);
+}
+);
+width = 175;
+}
+);
+note = exclam.sups;
+}

@@ -1,0 +1,62 @@
+{
+glyphname = slash.sinf;
+layers = (
+{
+hints = (
+{
+place = "{20, 234}";
+type = Stem;
+}
+);
+layerId = "C031F9FA-A6EF-4931-8223-9B74B76ACA31";
+paths = (
+{
+closed = 1;
+nodes = (
+"20 -172 LINE",
+"18 -177 OFFCURVE",
+"25 -181 OFFCURVE",
+"30 -181 CURVE SMOOTH",
+"43 -181 OFFCURVE",
+"56 -183 OFFCURVE",
+"61 -172 CURVE SMOOTH",
+"254 245 LINE",
+"256 250 OFFCURVE",
+"251 255 OFFCURVE",
+"246 255 CURVE SMOOTH",
+"233 255 OFFCURVE",
+"219 257 OFFCURVE",
+"213 245 CURVE SMOOTH"
+);
+}
+);
+width = 259;
+},
+{
+layerId = m002;
+paths = (
+{
+closed = 1;
+nodes = (
+"-34 -172 LINE",
+"-37 -177 OFFCURVE",
+"-34 -181 OFFCURVE",
+"-28 -181 CURVE SMOOTH",
+"-19 -181 OFFCURVE",
+"-10 -180 OFFCURVE",
+"-4 -172 CURVE SMOOTH",
+"303 245 LINE",
+"306 250 OFFCURVE",
+"304 255 OFFCURVE",
+"299 255 CURVE SMOOTH",
+"289 255 OFFCURVE",
+"280 254 OFFCURVE",
+"273 245 CURVE SMOOTH"
+);
+}
+);
+width = 259;
+}
+);
+note = slash.sinf;
+}
