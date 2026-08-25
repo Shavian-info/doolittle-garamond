@@ -1,11 +1,5 @@
 # Doolittle Garamond
 
-[![][Fontspector]](https://Shavian-info.github.io/doolittle-garamond.git/fontspector/fontspector-report.html)
-[![][OpenType]](https://Shavian-info.github.io/doolittle-garamond.git/fontspector/fontspector-report.html)
-[![][Universal]](https://Shavian-info.github.io/doolittle-garamond.git/fontspector/fontspector-report.html)
-[![][Google Fonts]](https://Shavian-info.github.io/doolittle-garamond.git/fontspector/fontspector-report.html)
-[![][Glyphset]](https://Shavian-info.github.io/doolittle-garamond.git/fontspector/fontspector-report.html)
-
 [Fontspector]: https://img.shields.io/endpoint?url=https%3A%2F%2FShavian-info.github.io%2Fdoolittle-garamond.git%2Fbadges%2FFontspectorQA.json
 [OpenType]: https://img.shields.io/endpoint?url=https%3A%2F%2FShavian-info.github.io%2Fdoolittle-garamond.git%2Fbadges%2FOpentypeSpecificationChecks.json
 [Universal]: https://img.shields.io/endpoint?url=https%3A%2F%2FShavian-info.github.io%2Fdoolittle-garamond.git%2Fbadges%2FUniversalProfileChecks.json
