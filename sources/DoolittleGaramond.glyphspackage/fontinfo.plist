@@ -212,6 +212,16 @@ xHeight = 400;
 );
 instances = (
 {
+customParameters = (
+{
+name = winAscent;
+value = 1147;
+},
+{
+name = winDescent;
+value = 433;
+}
+);
 interpolationWeight = 400;
 interpolationWidth = 5;
 instanceInterpolations = {
@@ -220,12 +230,23 @@ instanceInterpolations = {
 name = Regular;
 },
 {
+customParameters = (
+{
+name = winAscent;
+value = 1147;
+},
+{
+name = winDescent;
+value = 433;
+}
+);
 interpolationCustom = 1;
 interpolationWeight = 400;
 interpolationWidth = 5;
 instanceInterpolations = {
 m002 = 1;
 };
+isItalic = 1;
 name = Italic;
 }
 );
